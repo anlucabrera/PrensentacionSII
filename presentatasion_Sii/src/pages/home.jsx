@@ -1,11 +1,9 @@
-
 const images = [
-  '/imagen2.jpg',
-  '/imagen3.jpg',
-  '/imagen4.jpg',
-  '/imagen5.jpg',
-  '/img5.jpg',
-  '/img6.jpg',
+  '/Imagen2.jpg',
+  '/Imagen3.jpg',
+  '/Imagen4.jpg',
+  '/Imagen5.jpg',
+  '/Imagen1.jpg',
 ];
 
 export default function Home() {
@@ -15,7 +13,6 @@ export default function Home() {
         <div style={styles.textContainer}>
           <img src="/Logo_UTXJ.png" alt="UTXJ Logo" style={styles.logo} />
           <h1 style={styles.title}>Sistema Integral de Información</h1>
-          <h2 style={styles.subtitle}>UTXJ SII</h2>
           <p style={styles.description}>
             El SII es una herramienta digital destinada a centralizar y organizar todos los procesos académicos y administrativos de la institución. Su objetivo es que aspirantes, estudiantes, personal, docentes y administrativos interactúen con un sistema unificado para gestionar trámites, información y documentación.
           </p>
@@ -58,6 +55,7 @@ const styles = {
   logo: {
     width: 320,
     marginBottom: '1rem',
+    backgroundColor:'#235B4E'
   },
   title: {
     fontSize: '2rem',
@@ -73,7 +71,7 @@ const styles = {
     marginBottom: '1.5rem',
   },
   button: {
-    padding: '0.75rem 1.5rem',
+    padding: '0.55rem 1.5rem',
     fontSize: '1rem',
     border: '2px solid #000',
     background: 'transparent',
