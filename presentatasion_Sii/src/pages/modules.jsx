@@ -1,6 +1,6 @@
 import React from 'react';
 import './modules.css';
-
+import { Link } from 'react-router-dom';
 const modulos = [
   'Módulo 1', 'Módulo 2', 'Módulo 3', 'Módulo 4', 'Módulo 5',
   'Módulo 6', 'Módulo 7', 'Módulo 8', 'Módulo 9', 'Módulo 10',
@@ -10,6 +10,9 @@ const modulos = [
 export default function Modulos() {
   return (
     <section style={styles.section}>
+         <Link to="/" style={{ ...styles.button, textDecoration: 'none' }}>
+                    Leer más
+          </Link>
       <h1 style={styles.title}>Módulos del Sistema</h1>
       <div style={styles.grid}>
         {modulos.map((modulo, idx) => (
@@ -67,5 +70,14 @@ const styles = {
     fontSize: '1rem',
     color: '#424242',
   },
+   button: {
+    padding: '0.55rem 1.5rem',
+    fontSize: '1rem',
+    border: '2px solid #000',
+    background: 'transparent',
+    color: '#000',
+    borderRadius: 4,
+    cursor: 'pointer',
+  }
 };
 

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 const images = [
   '/Imagen2.jpg',
   '/Imagen3.jpg',
@@ -16,7 +17,9 @@ export default function Home() {
           <p style={styles.description}>
             El SII es una herramienta digital destinada a centralizar y organizar todos los procesos académicos y administrativos de la institución. Su objetivo es que aspirantes, estudiantes, personal, docentes y administrativos interactúen con un sistema unificado para gestionar trámites, información y documentación.
           </p>
-          <button style={styles.button}>Leer más</button>
+          <Link to="/modules" style={{ ...styles.button, textDecoration: 'none' }}>
+            Leer más
+          </Link>
         </div>
         <div style={styles.imagesGrid}>
           {images.map((src, idx) => (
