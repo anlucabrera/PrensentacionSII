@@ -1,4 +1,3 @@
-// src/pages/Modulos.jsx
 import React from 'react';
 import './modules.css';
 
