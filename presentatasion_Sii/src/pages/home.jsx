@@ -77,7 +77,7 @@ const styles = {
     padding: '0.55rem 1.5rem',
     fontSize: '1rem',
     border: '2px solid #000',
-    background: 'transparent',
+    background: '#fff',
     color: '#000',
     borderRadius: 4,
     cursor: 'pointer',

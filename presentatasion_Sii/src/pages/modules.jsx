@@ -6,9 +6,6 @@ import modulosData from './modules.json';
 export default function Modulos() {
   return (
     <section style={styles.section}>
-      <Link to="/home" style={{ ...styles.button, textDecoration: 'none' }}>
-        Leer más
-      </Link>
       <h1 style={styles.title}>Módulos del Sistema</h1>
       <div style={styles.grid}>
         {modulosData.map(({ id, modulo, descripcion, imagen }) => (
@@ -30,28 +27,27 @@ export default function Modulos() {
 const styles = {
   section: {
     minHeight: '100vh',
+    width: '100%',
     background: '#235B4E',
-    padding: '2rem',
+    padding: '1rem',
     boxSizing: 'border-box',
   },
   title: {
     textAlign: 'center',
-    fontSize: '2.5rem',
-    marginBottom: '2rem',
-    color: '#1b5e20',
+    fontSize: '2rem',
+    color: '#fff',
   },
   grid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
-    gap: '1.5rem',
-    maxWidth: '1200px',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
+    gap: '2rem',
+    maxWidth: '1500px',
     margin: '0 auto',
   },
   card: {
     background: '#ffffffc7',
     borderRadius: '16px',
     boxShadow: '0 8px 20px rgba(0, 0, 0, 0.12)',
-    padding: '2rem 1rem',
     textAlign: 'center',
     cursor: 'pointer',
     transition: 'transform 0.3s ease, box-shadow 0.3s ease',
@@ -84,7 +80,7 @@ const styles = {
     padding: '0.55rem 1.5rem',
     fontSize: '1rem',
     border: '2px solid #000',
-    background: 'transparent',
+    background: '#fff',
     color: '#000',
     borderRadius: 4,
     cursor: 'pointer',
