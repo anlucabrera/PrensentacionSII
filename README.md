@@ -18,6 +18,7 @@ Frente a esta situación, surge la necesidad de modernizar y optimizar la forma 
 
 ---
 ### Propuesta
+<p align="justify">se propone como solución la creación de un sitio web informativo, diseñado específicamente para describir de forma organizada, comprensible y visualmente atractiva los componentes del SII. Este sitio no incluirá datos confidenciales ni comprometerá la seguridad del sistema, ya que su contenido estará basado en la información previamente contenida en las presentaciones compartidas. Además, será de “acceso libre” para facilitar la consulta por parte de cualquier interesado, sin restricciones, cumpliendo así con el objetivo de ofrecer una alternativa profesional, transparente y de fácil difusión.</p>
 
 ---
 ### Justificacion

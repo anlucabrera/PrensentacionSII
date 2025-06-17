@@ -1,25 +1,25 @@
 import React from 'react';
 import './modules.css';
 import { Link } from 'react-router-dom';
-const modulos = [
-  'Módulo 1', 'Módulo 2', 'Módulo 3', 'Módulo 4', 'Módulo 5',
-  'Módulo 6', 'Módulo 7', 'Módulo 8', 'Módulo 9', 'Módulo 10',
-  'Módulo 11', 'Módulo 12', 'Módulo 13'
-];
+import modulosData from './modules.json';
 
 export default function Modulos() {
   return (
     <section style={styles.section}>
-         <Link to="/" style={{ ...styles.button, textDecoration: 'none' }}>
-                    Leer más
-          </Link>
+      <Link to="/home" style={{ ...styles.button, textDecoration: 'none' }}>
+        Leer más
+      </Link>
       <h1 style={styles.title}>Módulos del Sistema</h1>
       <div style={styles.grid}>
-        {modulos.map((modulo, idx) => (
-          <div key={idx} style={styles.card} className="modulo-card">
-            <div style={styles.icon}>🧩</div>
+        {modulosData.map(({ id, modulo, descripcion, imagen }) => (
+          <div key={id} style={styles.card}>
+            <img
+              src={imagen}
+              alt={modulo}
+              style={styles.cardImage}
+            />
             <h2 style={styles.cardTitle}>{modulo}</h2>
-            <p style={styles.cardText}>Accede a las herramientas del {modulo.toLowerCase()}.</p>
+            <p style={styles.cardText}>{descripcion}</p>
           </div>
         ))}
       </div>
@@ -60,6 +60,14 @@ const styles = {
     fontSize: '2.5rem',
     marginBottom: '0.75rem',
   },
+    cardImage: {
+    width: '100%',
+    height: '150px',
+    objectFit: 'cover',
+    borderTopLeftRadius: '16px',
+    borderTopRightRadius: '16px',
+    marginBottom: '1rem',
+  },
   cardTitle: {
     fontSize: '1.4rem',
     marginBottom: '0.5rem',
@@ -70,7 +78,9 @@ const styles = {
     fontSize: '1rem',
     color: '#424242',
   },
-   button: {
+  button: {
+    display: 'inline-block',
+    marginTop: '1rem',
     padding: '0.55rem 1.5rem',
     fontSize: '1rem',
     border: '2px solid #000',
@@ -78,6 +88,5 @@ const styles = {
     color: '#000',
     borderRadius: 4,
     cursor: 'pointer',
-  }
+  },
 };
-

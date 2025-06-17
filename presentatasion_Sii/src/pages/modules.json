@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "modulo": "Capital Humano",
+    "descripcion": "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
+    "imagen": "/Imagen2.jpg"
+  },
+  {
+    "id": 2,
+    "modulo": "Documentos para correspondencia",
+    "descripcion": "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
+    "imagen": "/Imagen3.jpg"
+ 
+  },
+  {
+    "id":3,
+    "modulo": "Sistema de gestion integral",
+    "descripcion": "A través de este módulo se registran de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
+    "imagen": "/Imagen4.jpg"
+  
+  },
+  {
+    "id": 4,
+    "modulo": "Control escolar",
+    "descripcion": "Este módulo brinda a las y los estudiante y a las áreas de la Universidad involucradas en su formación académica, las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas,  desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
+    "imagen": "/Imagen5.jpg"
+  },
+  {
+    "id":5,
+    "modulo": "Programa anuel de trabajo",
+    "descripcion": "A través de este módulo las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso, las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimento de actividades institucional y por área.",
+    "imagen": "/Imagen2.jpg"
+  }
+]
