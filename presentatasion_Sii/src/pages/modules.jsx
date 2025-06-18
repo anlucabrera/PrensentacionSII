@@ -6,6 +6,9 @@ import modulosData from './modules.json';
 export default function Modulos() {
   return (
     <section style={styles.section}>
+      <Link to="/home" style={{ ...styles.button, textDecoration: 'none' }}>
+          Leer más
+      </Link>
       <h1 style={styles.title}>Módulos del Sistema</h1>
       <div style={styles.grid}>
         {modulosData.map(({ id, modulo, descripcion, imagen }) => (
@@ -45,6 +48,7 @@ const styles = {
   card: {
     background: '#ffffffc7',
     borderRadius: '16px',
+    minHeight:'450px',
     boxShadow: '0 8px 20px rgba(0, 0, 0, 0.12)',
     textAlign: 'center',
     cursor: 'pointer',

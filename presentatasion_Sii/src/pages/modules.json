@@ -8,12 +8,22 @@
       {
         "title": "Plantilla personal",
         "descripcion": "Este conjunto de herramientas permiten al Departamento de Personal administrar la plantilla laboral de la institución, áreas, categorías y fotografías del personal. Además valida incidencias, consulta curriculum vitae, beneficiario y contactos de emergencia registrados previamente por el personal que labora en la institución.",
-        "imagen": "/Plantilla_personal.png"
+        "imagen": "/plantilla.png"
       },
       {
         "title": "Perfil del personal",
         "descripcion": "El personal que labora en la institución cuenta con las herramientas para consultar la información registrada en su perfil personal, la cual incluye datos personales y académicos, funciones, registro de contacto de emergencia, cambio de contraseña y accesos directos para otras herramientas. Para el personal que es o ha sido docente, se habilita un apartado en el que visualiza el historial de carga académica por periodo escolar.",
         "imagen": "/Plantilla_personal.png"
+      },
+      {
+        "title": "Curriculum vitae",
+        "descripcion": "Este submódulo proporciona al personal de la institución, las herramientas para integrar, actualizar, generar e imprimir su curriculum vitae. Puede subir sus documentos personales y los documentos que comprueben su formación académica, experiencia laboral, actualización profesional, reconocimientos obtenidos y en caso de que aplique desarrollos de software, innovaciones creadas e información relacionada con cuerpos académicos y/o trabajos personales con la educación basados en el formato de CONACYT.",
+        "imagen": "/plantilla.png"
+      },
+      {
+        "title": "Cuestionario autodiagnostico",
+        "descripcion": "Esta herramienta permite que el personal responda el Cuestionario de Autodiagnóstico el cual tiene como objetivo: recabar información para identificar el estado de vulnerabilidad existente en la Comunidad Universitaria y permita establecer acciones responsables para un retorno seguro a las actividades académicas prácticas.",
+        "imagen": "/plantilla.png"
       }
     ]
   },
