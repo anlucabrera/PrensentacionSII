@@ -1,0 +1,106 @@
+/* tools.css */
+.tools-section {
+  min-height: 100vh;
+  background: #235B4E;
+  padding: 2rem;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.tools-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Imagen grande a la izquierda */
+.tools-image-container {
+  flex: 2;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.tools-image-container img {
+  width: 100%;
+  display: block;
+}
+
+/* Contenido central: título + descripción */
+.tools-content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.tools-title {
+  font-size: 1.75rem;
+  margin: 0;
+  color: #fff;
+  text-align: center;
+}
+.tools-desc {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #fff;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Sidebar derecho con lista */
+.tools-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+.tools-sidebar h3 {
+  margin: 0 0 .5rem;
+  font-size: 1.25rem;
+}
+.tools-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.tools-sidebar li {
+  margin-bottom: .75rem;
+  line-height: 1.4;
+}
+
+/* Paginación inferior */
+.tools-pagination {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+}
+.tools-pagination button,
+.tools-pagination span {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #fff;
+  color: #235B4E;
+  border: none;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.tools-pagination button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.tools-pagination .arrow {
+  background: transparent;
+  font-size: 2rem;
+  color: #fff;
+  border-radius: 0;
+}

@@ -9,15 +9,13 @@ export default function Modulos() {
       <h1 style={styles.title}>Módulos del Sistema</h1>
       <div style={styles.grid}>
         {modulosData.map(({ id, modulo, descripcion, imagen }) => (
-          <div key={id} style={styles.card}>
-            <img
-              src={imagen}
-              alt={modulo}
-              style={styles.cardImage}
-            />
+         <Link key={id} to={`/tools/${id}`} style={{ textDecoration: 'none' }}>
+          <div key={id} className="modulo-card" style={styles.card}>
+            <img src={imagen} alt={modulo} style={styles.cardImage}/>
             <h2 style={styles.cardTitle}>{modulo}</h2>
             <p style={styles.cardText}>{descripcion}</p>
           </div>
+        </Link>
         ))}
       </div>
     </section>
@@ -51,38 +49,27 @@ const styles = {
     textAlign: 'center',
     cursor: 'pointer',
     transition: 'transform 0.3s ease, box-shadow 0.3s ease',
+   
   },
-  icon: {
-    fontSize: '2.5rem',
-    marginBottom: '0.75rem',
-  },
-    cardImage: {
+  cardImage: {
     width: '100%',
     height: '150px',
     objectFit: 'cover',
     borderTopLeftRadius: '16px',
     borderTopRightRadius: '16px',
-    marginBottom: '1rem',
+    display: 'block',
   },
   cardTitle: {
     fontSize: '1.4rem',
-    marginBottom: '0.5rem',
+    margin: '1rem 0 0.5rem',  // margen superior para separar del imagen
     fontWeight: 'bold',
     color: '#2e7d32',
   },
   cardText: {
     fontSize: '1rem',
     color: '#424242',
-  },
-  button: {
-    display: 'inline-block',
-    marginTop: '1rem',
-    padding: '0.55rem 1.5rem',
-    fontSize: '1rem',
-    border: '2px solid #000',
-    background: '#fff',
-    color: '#000',
-    borderRadius: 4,
-    cursor: 'pointer',
+    margin: 0,
+    lineHeight: 1.5,
+    padding: '1rem 1rem 1rem'
   },
 };

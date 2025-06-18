@@ -3,14 +3,32 @@
     "id": 1,
     "modulo": "Capital Humano",
     "descripcion": "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
-    "imagen": "/Imagen2.jpg"
+    "imagen": "/Imagen2.jpg",
+    "tools": [
+      {
+        "title": "Plantilla personal",
+        "descripcion": "Este conjunto de herramientas permiten al Departamento de Personal administrar la plantilla laboral de la institución, áreas, categorías y fotografías del personal. Además valida incidencias, consulta curriculum vitae, beneficiario y contactos de emergencia registrados previamente por el personal que labora en la institución.",
+        "imagen": "/Plantilla_personal.png"
+      },
+      {
+        "title": "Perfil del personal",
+        "descripcion": "El personal que labora en la institución cuenta con las herramientas para consultar la información registrada en su perfil personal, la cual incluye datos personales y académicos, funciones, registro de contacto de emergencia, cambio de contraseña y accesos directos para otras herramientas. Para el personal que es o ha sido docente, se habilita un apartado en el que visualiza el historial de carga académica por periodo escolar.",
+        "imagen": "/Plantilla_personal.png"
+      }
+    ]
   },
   {
     "id": 2,
     "modulo": "Documentos para correspondencia",
     "descripcion": "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
-    "imagen": "/Imagen3.jpg"
- 
+    "imagen": "/Imagen3.jpg",
+    "tools": [
+      {
+        "title": "Documentos para correspondencia",
+        "descripcion": "Este conjunto de herramientas permite a todas las áreas que integran la universidad el registro de los diferentes tipos de documentos expedidos con folio de rectoría y la carga del acuse correspondiente. Rectoría valida  o cancela acuses y captura comentarios en caso de ser requerido. Los documentos registrados se pueden consultar y descargar por: periodo, ejercicio fiscal o área.",
+        "imagen": "/Plantilla_personal.png"
+      }
+    ]
   },
   {
     "id":3,
