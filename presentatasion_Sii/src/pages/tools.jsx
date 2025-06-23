@@ -22,10 +22,11 @@ export default function Tools() {
 
   return (
     <div className="tools-page">
-      <header className="hero" style={{ backgroundImage: `url(${tools[current].imagen})` }}>
+      {/* Hero showing module info */}
+      <header className="hero" style={{ backgroundImage: `url(${modulo.imagen})` }}>
         <div className="overlay">
-          <h1 className="hero-title">{tools[current].title}</h1>
-          <p className="hero-description">{tools[current].descripcion}</p>
+          <h1 className="hero-title">{modulo.modulo}</h1>
+          <p className="hero-description">{modulo.descripcion}</p>
         </div>
       </header>
 

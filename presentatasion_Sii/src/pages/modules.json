@@ -24,6 +24,31 @@
         "title": "Cuestionario autodiagnostico",
         "descripcion": "Esta herramienta permite que el personal responda el Cuestionario de Autodiagnóstico el cual tiene como objetivo: recabar información para identificar el estado de vulnerabilidad existente en la Comunidad Universitaria y permita establecer acciones responsables para un retorno seguro a las actividades académicas prácticas.",
         "imagen": "/plantilla.png"
+      },
+      {
+        "title":"Entradas y salidas",
+        "descripcion":"",
+        "imagen":""
+      },
+      {
+        "title":"Justificacion incidencias",
+        "descripcion":"",
+        "imagen":""
+      },
+      {
+        "title":"Funciones y organigramas",
+        "descripcion":"",
+        "imagen":""
+      },
+      {
+        "title":"Herramientas para directivos",
+        "descripcion":"",
+        "imagen":""
+      },
+      {
+        "title":"Evaluaciones a personal",
+        "descripcion":"",
+        "imagen":""
       }
     ]
   },
