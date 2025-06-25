@@ -51,6 +51,8 @@
   width: 25%;
   background: #235B4E;
   color: #ffffff;
+  max-height: calc(100vh - 14rem);
+  overflow-y: auto;
 }
 
 .sidebar ul {
