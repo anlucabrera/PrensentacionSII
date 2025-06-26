@@ -2,6 +2,7 @@ import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Pagination, Autoplay } from 'swiper/modules';
 
+
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -10,13 +11,6 @@ import 'swiper/css/autoplay';
 {/*import './Carousel.css';*/}
 
 const slides = [
-  {
-    image: '/Imagen1.jpg',
-    title: 'Sistema Integral de Información',
-    description:
-      'SII es una herramienta digital destinada a centralizar y organizar todos los procesos académicos y administrativos de la institución. Su objetivo es que aspirantes, estudiantes, personal, docentes y administrativos interactúen con un sistema unificado para gestionar trámites, información y documentación.',
-    backgroundColor: '#235B4E',
-  },
   {
     image: '/Imagen3.jpg',
     title: 'Capital humano',
@@ -32,7 +26,7 @@ const slides = [
     backgroundColor: '#e8f5e9',
   },
   {
-    image: '/Imagen5.jpg',
+    image: '/Imagen2.jpg',
     title: 'Sistema de gestión integral',
     description:
       'Registra procesos institucionales, asigna auditores, administra normas, acciones y sus seguimientos, así como diagnósticos de evaluación.',
@@ -60,7 +54,7 @@ export default function Carousel() {
         display: 'flex',
         alignItems: 'flex-start',
         justifyContent: 'center',
-        paddingTop: '5rem', // separación desde la parte superior
+        paddingTop: '5rem', 
       }}
     >
       <Swiper
