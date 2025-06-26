@@ -1,4 +1,3 @@
-// src/App.jsx
 import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
@@ -9,8 +8,6 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* Agrega más rutas aquí si tienes otras páginas */}
-        {/* <Route path="/about" element={<About />} /> */}
       </Routes>
     </BrowserRouter>
   );

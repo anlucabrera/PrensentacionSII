@@ -7,7 +7,7 @@ import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import 'swiper/css/autoplay';
 
-import './Carousel.css';
+{/*import './Carousel.css';*/}
 
 const slides = [
   {
@@ -49,7 +49,20 @@ const slides = [
 
 export default function Carousel() {
   return (
-    <div style={{ width: '100vw', height: '100vh', backgroundColor: '#000' }}>
+    <div
+      style={{
+        width: '100vw',
+        height: '100vh',
+        backgroundImage: 'url(/campus-universitario-2000x1200.jpg)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat',
+        display: 'flex',
+        alignItems: 'flex-start',
+        justifyContent: 'center',
+        paddingTop: '5rem', // separación desde la parte superior
+      }}
+    >
       <Swiper
         modules={[Navigation, Pagination, Autoplay]}
         navigation
@@ -59,7 +72,10 @@ export default function Carousel() {
         spaceBetween={20}
         slidesPerView={1.2}
         centeredSlides
-        style={{ width: '100%', height: '100%' }}
+        style={{
+          width: '100%',
+          height: '90%',
+        }}
       >
         {slides.map((slide, i) => (
           <SwiperSlide key={i} style={{ display: 'flex', justifyContent: 'center' }}>
@@ -75,7 +91,7 @@ export default function Carousel() {
                 backgroundColor: slide.backgroundColor,
                 borderRadius: '1rem',
                 padding: '2rem',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.1)',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.3)',
               }}
             >
               <img
@@ -89,8 +105,8 @@ export default function Carousel() {
                   marginBottom: '1.5rem',
                 }}
               />
-              <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color:'#000' }}>{slide.title}</h2>
-              <p style={{ fontSize: '1rem', maxWidth: '90%', color:'#000' }}>{slide.description}</p>
+              <h2 style={{ fontSize: '3rem', marginBottom: '1rem', color: '#000' }}>{slide.title}</h2>
+              <p style={{ fontSize: '2rem', maxWidth: '90%', color: '#000' }}>{slide.description}</p>
             </div>
           </SwiperSlide>
         ))}
