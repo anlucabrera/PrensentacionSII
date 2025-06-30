@@ -1,13 +1,17 @@
 // src/App.jsx
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Home from './components/Home';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import ModuloPage from "./pages/ModuloPage";
+import HerramientaPage from "./pages/HerramientaPage";
 
 export default function App() {
   return (
-    <Router>
+    <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/modulo/:modId" element={<ModuloPage />} />
+        <Route path="/herramienta/:toolId" element={<HerramientaPage />} />
       </Routes>
-    </Router>
+    </BrowserRouter>
   );
 }
