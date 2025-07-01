@@ -7,101 +7,107 @@ export default function HerramientaPage() {
   const { toolId } = useParams();
   const navigate = useNavigate();
 
-  const herramienta = modulos
-    .flatMap((m) => m.herramientas)
-    .find((h) => h.id === toolId);
+  // Encuentra el módulo y sus herramientas
+  const currentModule = modulos.find((m) =>
+    m.herramientas.some((h) => h.id === toolId)
+  );
+  if (!currentModule) return <p>Herramienta no encontrada</p>;
 
-  if (!herramienta) {
-    return (
-      <motion.div
-        className="flex items-center justify-center h-screen bg-mint"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5 }}
-      >
-        <p className="text-grayDark/70">Herramienta no encontrada</p>
-      </motion.div>
-    );
-  }
+  const tools = currentModule.herramientas;
+  const idx = tools.findIndex((h) => h.id === toolId);
+  const h = tools[idx];
 
-  const funcionalidades = [
-    "Activo",
-    "Altas y bajas",
-    "Configuración",
-    "Administración de incidencias",
-    "Beneficiarios y contacto de emergencia",
-    "Reporte de registros",
-  ];
+  const handleBack = () =>
+    tools.length > 3 ? navigate(`/modulo/${currentModule.id}`) : navigate(`/`);
+  const handlePrev = () => idx > 0 && navigate(`/herramienta/${tools[idx - 1].id}`);
+  const handleNext = () =>
+    idx < tools.length - 1 && navigate(`/herramienta/${tools[idx + 1].id}`);
 
   return (
-    <motion.div
-      className="min-h-screen bg-mint py-12 px-4"
-      initial={{ scale: 0.9, opacity: 0 }}
-      animate={{ scale: 1, opacity: 1 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
-    >
-      <div className="max-w-5xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden">
-        <button
-          onClick={() => navigate(-1)}
-          className="text-grayDark/50 hover:text-grayDark text-2xl p-4"
+    <div className="min-h-screen bg-mint flex items-center justify-center p-4">
+      <div className="w-full max-w-5xl bg-white rounded-2xl shadow-xl overflow-hidden">
+        {/* Header pintado con el background del módulo */}
+        <div
+          className="flex items-center gap-4 p-4"
+          style={{ background: currentModule.background }}
         >
-          ←
-        </button>
-
-        <div className="lg:flex lg:items-stretch">
-          <div className="lg:w-1/2 bg-grayLight flex items-center justify-center p-6">
-            <motion.img
-              src={herramienta.imagen}
-              alt={herramienta.titulo}
-              className="w-full h-auto object-cover rounded-lg shadow-md max-h-[500px]"
-              initial={{ scale: 0.8, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ delay: 0.3 }}
+          <button
+            onClick={handleBack}
+            className="p-2 rounded-full hover:brightness-90 transition"
+          >
+            <img
+              src="/flecha-apunta-a-la-izquierda.png"
+              alt="Volver"
+              className="w-5 h-5"
             />
-          </div>
+          </button>
+          <h2 className="text-xl font-semibold text-white">{currentModule.nombre}</h2>
+        </div>
 
-          <div className="lg:w-1/2 p-6 flex flex-col">
-            <motion.div
-              className="bg-primary text-white px-4 py-2 rounded-t"
-              initial={{ x: -20, opacity: 0 }}
-              animate={{ x: 0, opacity: 1 }}
-              transition={{ delay: 0.4 }}
-            >
-              <h1 className="text-2xl font-semibold">{herramienta.titulo}</h1>
-            </motion.div>
+        {/* Cuerpo */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 p-6">
+          <motion.div
+            className="bg-gray-50 flex items-center justify-center rounded-lg p-4"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.4 }}
+          >
+            <img
+              src={h.imagen}
+              alt={h.titulo}
+              className="w-full h-auto object-contain rounded-md"
+            />
+          </motion.div>
 
-            <motion.p
-              className="mt-4 text-grayDark leading-relaxed flex-1"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.5 }}
-            >
-              {herramienta.descripcion}
-            </motion.p>
-
-            <div className="my-6 border-t border-grayDark/20"></div>
-
-            <motion.h2
-              className="text-xl font-bold text-secondary mb-4"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.6 }}
-            >
-              Herramientas
-            </motion.h2>
-            <motion.ol
-              className="list-decimal list-inside space-y-2 text-grayDark"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.7 }}
-            >
-              {funcionalidades.map((f, i) => (
+          <div className="flex flex-col">
+            <p className="text-grayDark mb-4 leading-relaxed">{h.descripcion}</p>
+            <h3 className="text-lg font-bold text-secondary mb-2">Funcionalidades</h3>
+            <ul className="list-decimal list-inside space-y-1 text-grayDark">
+              {h.features.map((f, i) => (
                 <li key={i}>{f}</li>
               ))}
-            </motion.ol>
+            </ul>
           </div>
         </div>
+
+        {/* Footer de navegación */}
+        <div className="flex justify-between bg-gray-50 p-4 border-t">
+          <motion.button
+            onClick={handlePrev}
+            disabled={idx === 0}
+            whileHover={idx > 0 ? { scale: 1.05 } : {}}
+            className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition ${
+              idx === 0
+                ? "bg-gray-200 text-gray-400 cursor-not-allowed"
+                : "bg-primary text-white hover:bg-primary/90"
+            }`}
+          >
+            <img
+              src="/flecha-apunta-a-la-izquierda.png"
+              alt="Anterior"
+              className="w-4 h-4"
+            />
+            Anterior
+          </motion.button>
+          <motion.button
+            onClick={handleNext}
+            disabled={idx === tools.length - 1}
+            whileHover={idx < tools.length - 1 ? { scale: 1.05 } : {}}
+            className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition ${
+              idx === tools.length - 1
+                ? "bg-gray-200 text-gray-400 cursor-not-allowed"
+                : "bg-primary text-white hover:bg-primary/90"
+            }`}
+          >
+            Siguiente
+            <img
+              src="/flecha-apunta-a-la-derecha.png"
+              alt="Siguiente"
+              className="w-4 h-4"
+            />
+          </motion.button>
+        </div>
       </div>
-    </motion.div>
+    </div>
   );
 }

@@ -1,4 +1,5 @@
-import { useState, useEffect } from "react";
+// src/Pages/Home.jsx
+import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import modulos from "../data/modulos";
@@ -6,35 +7,61 @@ import modulos from "../data/modulos";
 export default function Home() {
   const [activeIndex, setActiveIndex] = useState(0);
   const navigate = useNavigate();
+  const timerRef = useRef(null);
 
-  // Cambia de slide cada 6s
-  useEffect(() => {
-    const timer = setInterval(
+  // Función para (re)iniciar el intervalo
+  const startTimer = () => {
+    // Limpia cualquier intervalo previo
+    if (timerRef.current) clearInterval(timerRef.current);
+
+    // Crea uno nuevo
+    timerRef.current = setInterval(
       () => setActiveIndex((i) => (i + 1) % modulos.length),
       6000
     );
-    return () => clearInterval(timer);
+  };
+
+  // Arranca el timer al montar
+  useEffect(() => {
+    startTimer();
+    return () => clearInterval(timerRef.current);
   }, []);
 
   const slide = modulos[activeIndex];
 
-  const handleClick = () => {
-    if (slide.herramientas.length === 0) return; // Intro no redirige
-    if (slide.herramientas.length === 1) {
+   const handleClick = () => {
+    const n = slide.herramientas.length;
+
+    // 1) Si no tiene herramientas, no hace nada
+    if (n === 0) return;
+
+    // 2) Si tiene 1–3 herramientas (pequeño módulo), voy directo a la 1ª
+    if (n <= 3) {
       navigate(`/herramienta/${slide.herramientas[0].id}`);
-    } else {
-      navigate(`/modulo/${slide.id}`);
+      return;
     }
+
+    // 3) Si tiene más de 3 (tu gigante o los dos de >5), muestro lista de módulo
+    navigate(`/modulo/${slide.id}`);
   };
+
 
   const handlePrev = (e) => {
     e.stopPropagation();
-    setActiveIndex((i) => (i - 1 + modulos.length) % modulos.length);
+    setActiveIndex((i) => {
+      const next = (i - 1 + modulos.length) % modulos.length;
+      return next;
+    });
+    startTimer(); // reinicia el intervalo
   };
 
   const handleNext = (e) => {
     e.stopPropagation();
-    setActiveIndex((i) => (i + 1) % modulos.length);
+    setActiveIndex((i) => {
+      const next = (i + 1) % modulos.length;
+      return next;
+    });
+    startTimer(); // reinicia el intervalo
   };
 
   const renderContent = () => {
@@ -67,12 +94,12 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ delay: 0.6, duration: 0.8 }}
             >
-              Una plataforma que centraliza y organiza todos los procesos académicos y administrativos.
+              Una plataforma que centraliza y organiza todos los procesos académicos
+              y administrativos.
             </motion.p>
           </>
         );
-
-      case 1:
+        case 1:
         return (
           <>
             <motion.img
@@ -85,7 +112,7 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-gray-800 mb-2"
+              className="text-3xl font-bold text-grayDark mb-2"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -94,17 +121,17 @@ export default function Home() {
               Capital humano
             </motion.h2>
             <motion.p
-              className="text-gray-700 max-w-lg text-center"
+              className="text-grayDark max-w-lg text-center"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Este módulo permite al Departamento de Personal administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal.
+              Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla
+              laboral, además de la consulta e integración del curriculum vitae del personal de la institución.
             </motion.p>
           </>
         );
-
       case 2:
         return (
           <>
@@ -118,7 +145,7 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-gray-800 mb-2"
+              className="text-3xl font-bold text-grayDark mb-2"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -127,17 +154,18 @@ export default function Home() {
               Documentos para correspondencia
             </motion.h2>
             <motion.p
-              className="text-gray-700 max-w-lg text-center"
+              className="text-grayDark max-w-lg text-center"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Registro y seguimiento de documentos expedidos con folio de rectoría; consulta y descarga.
+              A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos
+              expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos
+              registrados se pueden consultar y descargar en un reporte.
             </motion.p>
           </>
         );
-
       case 3:
         return (
           <>
@@ -151,7 +179,7 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-gray-800 mb-2"
+              className="text-3xl font-bold text-grayDark mb-2"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -160,17 +188,19 @@ export default function Home() {
               Sistema de gestión integral
             </motion.h2>
             <motion.p
-              className="text-gray-700 max-w-lg text-center"
+              className="text-grayDark max-w-lg text-center"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Registro de procesos institucionales, asignación de auditores, administración de normas y seguimiento.
+              A través de este módulo se registran de los procesos institucionales de la universidad y 
+              sus responsables, la asignación de auditores institucionales, administración de normas, el 
+              levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico 
+              obtenido a partir de la evaluación de la aplicación de acciones para su solución.
             </motion.p>
           </>
         );
-
       case 4:
         return (
           <>
@@ -184,7 +214,7 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-gray-800 mb-2"
+              className="text-3xl font-bold text-grayDark mb-2"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -193,17 +223,18 @@ export default function Home() {
               Control escolar
             </motion.h2>
             <motion.p
-              className="text-gray-700 max-w-lg text-center"
+              className="text-grayDark max-w-lg text-center"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Control, consulta y seguimiento de trayectorias académicas desde admisión hasta titulación.
+              Este módulo brinda a las y los estudiante y a las áreas de la Universidad involucradas en 
+              su formación académica, las herramientas necesarias para el control, consulta y seguimiento 
+              de las trayectorias académicas,  desde el inicio del proceso de admisión hasta la conclusión de su titulación.
             </motion.p>
           </>
         );
-
       default:
         return null;
     }

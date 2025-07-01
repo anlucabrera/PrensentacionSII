@@ -1,11 +1,11 @@
-/* src/pages/ModuloPage.css */
+
 .modulo-list-container {
   padding: 2rem;
 }
 .modulo-title {
   font-size: 2rem;
   margin-bottom: 1.5rem;
-  color: #21584B; /* primary */
+  color: #21584B;  
 }
 .modulo-tools-list {
   display: flex;
@@ -16,12 +16,12 @@
   display: flex;
   justify-content: space-between;
   padding: 0.75rem 1rem;
-  background: #2E2E2E; /* grayDark */
+  background: #2E2E2E;  
   color: white;
   border-radius: 6px;
   cursor: pointer;
   transition: background 0.2s;
 }
 .modulo-tool-row:hover {
-  background: rgba(46,46,46,0.9); /* grayDark/90% */
+  background: rgba(46,46,46,0.9); 
 }
