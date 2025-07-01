@@ -1,4 +1,4 @@
-// src/Pages/Home.jsx
+// src/pages/Home.jsx
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -9,19 +9,14 @@ export default function Home() {
   const navigate = useNavigate();
   const timerRef = useRef(null);
 
-  // Función para (re)iniciar el intervalo
   const startTimer = () => {
-    // Limpia cualquier intervalo previo
     if (timerRef.current) clearInterval(timerRef.current);
-
-    // Crea uno nuevo
     timerRef.current = setInterval(
       () => setActiveIndex((i) => (i + 1) % modulos.length),
-      6000
+      10000
     );
   };
 
-  // Arranca el timer al montar
   useEffect(() => {
     startTimer();
     return () => clearInterval(timerRef.current);
@@ -29,39 +24,26 @@ export default function Home() {
 
   const slide = modulos[activeIndex];
 
-   const handleClick = () => {
+  const handleClick = () => {
     const n = slide.herramientas.length;
-
-    // 1) Si no tiene herramientas, no hace nada
     if (n === 0) return;
-
-    // 2) Si tiene 1–3 herramientas (pequeño módulo), voy directo a la 1ª
     if (n <= 3) {
       navigate(`/herramienta/${slide.herramientas[0].id}`);
       return;
     }
-
-    // 3) Si tiene más de 3 (tu gigante o los dos de >5), muestro lista de módulo
     navigate(`/modulo/${slide.id}`);
   };
 
-
   const handlePrev = (e) => {
     e.stopPropagation();
-    setActiveIndex((i) => {
-      const next = (i - 1 + modulos.length) % modulos.length;
-      return next;
-    });
-    startTimer(); // reinicia el intervalo
+    setActiveIndex((i) => (i - 1 + modulos.length) % modulos.length);
+    startTimer();
   };
 
   const handleNext = (e) => {
     e.stopPropagation();
-    setActiveIndex((i) => {
-      const next = (i + 1) % modulos.length;
-      return next;
-    });
-    startTimer(); // reinicia el intervalo
+    setActiveIndex((i) => (i + 1) % modulos.length);
+    startTimer();
   };
 
   const renderContent = () => {
@@ -72,14 +54,14 @@ export default function Home() {
             <motion.img
               src="/logoOficialUTXJ.png"
               alt="UTXJ Logo"
-              className="w-48 mb-6"
+              className="w-72 mb-10"
               initial={{ opacity: 0, y: -30 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 30 }}
               transition={{ duration: 1 }}
             />
             <motion.h1
-              className="text-5xl font-extrabold text-white mb-4"
+              className="text-6xl font-extrabold text-accent mb-6"
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.8 }}
@@ -88,7 +70,7 @@ export default function Home() {
               Sistema Integral de Información
             </motion.h1>
             <motion.p
-              className="text-lg text-white max-w-xl text-center"
+              className="text-lg text-black max-w-xl text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -99,20 +81,20 @@ export default function Home() {
             </motion.p>
           </>
         );
-        case 1:
+      case 1:
         return (
           <>
             <motion.img
               src="/Imagen3.jpg"
               alt="Capital humano"
-              className="w-full max-w-md object-cover rounded-lg shadow-lg mb-6"
+              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-grayDark mb-2"
+              className="text-4xl font-bold text-accent mb-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -121,7 +103,7 @@ export default function Home() {
               Capital humano
             </motion.h2>
             <motion.p
-              className="text-grayDark max-w-lg text-center"
+              className="text-grayDark max-w-lg text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -138,14 +120,14 @@ export default function Home() {
             <motion.img
               src="/Imagen4.jpg"
               alt="Documentos para correspondencia"
-              className="w-full max-w-md object-cover rounded-lg shadow-lg mb-6"
+              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-grayDark mb-2"
+              className="text-4xl font-bold text-accent mb-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -154,7 +136,7 @@ export default function Home() {
               Documentos para correspondencia
             </motion.h2>
             <motion.p
-              className="text-grayDark max-w-lg text-center"
+              className="text-grayDark max-w-lg text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -172,14 +154,14 @@ export default function Home() {
             <motion.img
               src="/Imagen2.jpg"
               alt="Sistema de gestión integral"
-              className="w-full max-w-md object-cover rounded-lg shadow-lg mb-6"
+              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-grayDark mb-2"
+              className="text-4xl font-bold text-accent mb-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -188,7 +170,7 @@ export default function Home() {
               Sistema de gestión integral
             </motion.h2>
             <motion.p
-              className="text-grayDark max-w-lg text-center"
+              className="text-grayDark max-w-lg text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -207,14 +189,14 @@ export default function Home() {
             <motion.img
               src="/Imagen5.jpg"
               alt="Control escolar"
-              className="w-full max-w-md object-cover rounded-lg shadow-lg mb-6"
+              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.8 }}
             />
             <motion.h2
-              className="text-3xl font-bold text-grayDark mb-2"
+              className="text-4xl font-bold text-accent mb-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -223,7 +205,7 @@ export default function Home() {
               Control escolar
             </motion.h2>
             <motion.p
-              className="text-grayDark max-w-lg text-center"
+              className="text-grayDark max-w-lg text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -255,7 +237,6 @@ export default function Home() {
         >
           {renderContent()}
 
-          {/* Botones de navegación */}
           <div className="absolute bottom-10 flex space-x-4">
             <button
               onClick={handlePrev}

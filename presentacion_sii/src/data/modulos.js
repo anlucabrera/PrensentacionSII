@@ -10,7 +10,8 @@ const modulos = [
   {
     id: 1,
     nombre: "Capital humano",
-    background: "#FFCA28",
+    background: "#89C1B0",
+    descripcion: "Una plataforma que centraliza y organiza todos los procesos académicos y administrativos.",
     herramientas: [
       { id: "plantilla-personal", 
         titulo: "Plantilla personal",
@@ -40,7 +41,8 @@ const modulos = [
   {
     id: 2,
     nombre: "Documentos para correspondencia",
-    background: "#FF7043",
+    background: "#89C1B0",
+    descripcion: "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
     herramientas: [
       { id: "documentos-correspondencia", 
         titulo: "Documentos para correspondencia",
@@ -57,7 +59,8 @@ const modulos = [
   {
     id: 3,
     nombre: "Sistema de gestión integral",
-    background: "#26C6DA",
+    background: "#AEDDE6",
+    descripcion: "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
     herramientas: [
       { id: "sistema-gestion-integral", 
         titulo: "Sistema de gestión integral",
@@ -74,7 +77,8 @@ const modulos = [
   {
     id: 4,
     nombre: "Control escolar",
-    background: "#5C6BC0",
+    background: "#C0EBF9",
+    
     herramientas: [
       // Ejemplo de 40 herramientas, aquí sólo pongo 5
       { id: "ce-001",

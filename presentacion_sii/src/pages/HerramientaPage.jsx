@@ -41,7 +41,7 @@ export default function HerramientaPage() {
               className="w-5 h-5"
             />
           </button>
-          <h2 className="text-xl font-semibold text-white">{currentModule.nombre}</h2>
+          <h2 className="text-xl font-semibold text-white">{h.titulo}</h2>
         </div>
 
         {/* Cuerpo */}

@@ -29,7 +29,7 @@ export default function ModuloPage() {
           src="/circulo-de-flecha (izquierda).png"
           alt="Volver"
           className="w-10 h-10 inline-block align-middle mr-2"
-        /> Regresar
+        /> Regresar 
       </motion.button>
 
       {/* Título */}
