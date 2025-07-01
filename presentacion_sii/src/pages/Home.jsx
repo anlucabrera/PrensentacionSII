@@ -1,4 +1,3 @@
-// src/pages/Home.jsx
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -11,7 +10,7 @@ export default function Home() {
   // Cambia de slide cada 6s
   useEffect(() => {
     const timer = setInterval(
-      () => setActiveIndex(i => (i + 1) % modulos.length),
+      () => setActiveIndex((i) => (i + 1) % modulos.length),
       6000
     );
     return () => clearInterval(timer);
@@ -20,7 +19,7 @@ export default function Home() {
   const slide = modulos[activeIndex];
 
   const handleClick = () => {
-    if (slide.herramientas.length === 0) return;                // Intro no redirige
+    if (slide.herramientas.length === 0) return; // Intro no redirige
     if (slide.herramientas.length === 1) {
       navigate(`/herramienta/${slide.herramientas[0].id}`);
     } else {
@@ -28,7 +27,16 @@ export default function Home() {
     }
   };
 
-  // Renderiza el contenido de cada slide según su id
+  const handlePrev = (e) => {
+    e.stopPropagation();
+    setActiveIndex((i) => (i - 1 + modulos.length) % modulos.length);
+  };
+
+  const handleNext = (e) => {
+    e.stopPropagation();
+    setActiveIndex((i) => (i + 1) % modulos.length);
+  };
+
   const renderContent = () => {
     switch (slide.id) {
       case 0:
@@ -63,6 +71,7 @@ export default function Home() {
             </motion.p>
           </>
         );
+
       case 1:
         return (
           <>
@@ -95,6 +104,7 @@ export default function Home() {
             </motion.p>
           </>
         );
+
       case 2:
         return (
           <>
@@ -127,6 +137,7 @@ export default function Home() {
             </motion.p>
           </>
         );
+
       case 3:
         return (
           <>
@@ -159,6 +170,7 @@ export default function Home() {
             </motion.p>
           </>
         );
+
       case 4:
         return (
           <>
@@ -191,6 +203,7 @@ export default function Home() {
             </motion.p>
           </>
         );
+
       default:
         return null;
     }
@@ -210,6 +223,22 @@ export default function Home() {
           onClick={handleClick}
         >
           {renderContent()}
+
+          {/* Botones de navegación */}
+          <div className="absolute bottom-10 flex space-x-4">
+            <button
+              onClick={handlePrev}
+              className="bg-primary text-white px-4 py-2 rounded-lg shadow hover:bg-primary/80 transition"
+            >
+              Anterior
+            </button>
+            <button
+              onClick={handleNext}
+              className="bg-primary text-white px-4 py-2 rounded-lg shadow hover:bg-primary/80 transition"
+            >
+              Siguiente
+            </button>
+          </div>
         </motion.div>
       </AnimatePresence>
     </div>

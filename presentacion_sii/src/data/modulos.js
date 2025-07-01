@@ -10,7 +10,7 @@ const modulos = [
   {
     id: 1,
     nombre: "Capital humano",
-    background: "#fff3e0",
+    background: "#FFCA28",
     herramientas: [
       { id: "plantilla-personal", 
         titulo: "Plantilla personal",
@@ -27,7 +27,7 @@ const modulos = [
   {
     id: 2,
     nombre: "Documentos para correspondencia",
-    background: "#e8f5e9",
+    background: "#FF7043",
     herramientas: [
       { id: "documentos-correspondencia", 
         titulo: "Documentos para correspondencia",
@@ -39,7 +39,7 @@ const modulos = [
   {
     id: 3,
     nombre: "Sistema de gestión integral",
-    background: "#fce4ec",
+    background: "#26C6DA",
     herramientas: [
       { id: "sistema-gestion-integral", 
         titulo: "Sistema de gestión integral",
@@ -51,7 +51,7 @@ const modulos = [
   {
     id: 4,
     nombre: "Control escolar",
-    background: "#ede7f6",
+    background: "#5C6BC0",
     herramientas: [
       // Ejemplo de 40 herramientas, aquí sólo pongo 5
       { id: "ce-001", titulo: "Planes de estudio" },
