@@ -24,12 +24,11 @@ export default function HerramientaPage() {
     idx < tools.length - 1 && navigate(`/herramienta/${tools[idx + 1].id}`);
 
   return (
-    <div className="min-h-screen bg-mint flex items-center justify-center p-4">
+    <div className="min-h-screen flex items-center justify-center p-4" style={{ background: currentModule.background }}>
       <div className="w-full max-w-5xl bg-white rounded-2xl shadow-xl overflow-hidden">
         {/* Header pintado con el background del módulo */}
         <div
-          className="flex items-center gap-4 p-4"
-          style={{ background: currentModule.background }}
+          className="flex items-center gap-4 bg-primary p-4 "
         >
           <button
             onClick={handleBack}
@@ -60,7 +59,7 @@ export default function HerramientaPage() {
           </motion.div>
 
           <div className="flex flex-col">
-            <p className="text-grayDark mb-4 leading-relaxed">{h.descripcion}</p>
+            <p className="text-grayDark mb-4 leading-relaxed text-justify">{h.descripcion}</p>
             <h3 className="text-lg font-bold text-secondary mb-2">Funcionalidades</h3>
             <ul className="list-decimal list-inside space-y-1 text-grayDark">
               {h.features.map((f, i) => (

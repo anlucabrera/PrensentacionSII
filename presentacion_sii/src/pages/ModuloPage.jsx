@@ -17,7 +17,7 @@ export default function ModuloPage() {
   }
 
   return (
-    <div className="min-h-screen bg-mint p-8">
+    <div className="min-h-screen p-8" style={{ background: modulo.background}}>
       {/* Botón regresar */}
       <motion.button
         onClick={() => navigate(`/`)}

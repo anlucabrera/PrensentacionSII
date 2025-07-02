@@ -29,9 +29,9 @@ export default function Home() {
     if (n === 0) return;
     if (n <= 3) {
       navigate(`/herramienta/${slide.herramientas[0].id}`);
-      return;
+    } else {
+      navigate(`/modulo/${slide.id}`);
     }
-    navigate(`/modulo/${slide.id}`);
   };
 
   const handlePrev = (e) => {
@@ -51,15 +51,18 @@ export default function Home() {
       case 0:
         return (
           <>
-            <motion.img
-              src="/logoOficialUTXJ.png"
-              alt="UTXJ Logo"
-              className="w-72 mb-10"
-              initial={{ opacity: 0, y: -30 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 30 }}
-              transition={{ duration: 1 }}
-            />
+            <div className="relative mb-20 flex justify-center items-center">
+              <div className="absolute w-80 h-80 rounded-full bg-gradient-to-tr from-green-300 to-green-600 filter blur-3xl" />
+              <motion.img
+                src="/logoOficialUTXJ.png"
+                alt="UTXJ Logo"
+                className="relative w-72"
+                initial={{ opacity: 0, y: -30 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 30 }}
+                transition={{ duration: 1 }}
+              />
+            </div>
             <motion.h1
               className="text-6xl font-extrabold text-accent mb-6"
               initial={{ opacity: 0, scale: 0.8 }}
@@ -76,8 +79,7 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ delay: 0.6, duration: 0.8 }}
             >
-              Una plataforma que centraliza y organiza todos los procesos académicos
-              y administrativos.
+              Una plataforma que centraliza y organiza todos los procesos académicos y administrativos.
             </motion.p>
           </>
         );
@@ -109,8 +111,7 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla
-              laboral, además de la consulta e integración del curriculum vitae del personal de la institución.
+              Este módulo permite al Departamento de Personal administrar la plantilla laboral e integrar el curriculum vitae.
             </motion.p>
           </>
         );
@@ -142,9 +143,7 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos
-              expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos
-              registrados se pueden consultar y descargar en un reporte.
+              Registra y consulta documentos expedidos con folio de rectoría y genera reportes descargables.
             </motion.p>
           </>
         );
@@ -176,10 +175,7 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              A través de este módulo se registran de los procesos institucionales de la universidad y 
-              sus responsables, la asignación de auditores institucionales, administración de normas, el 
-              levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico 
-              obtenido a partir de la evaluación de la aplicación de acciones para su solución.
+              Administra procesos institucionales, auditores, normas y seguimiento de acciones.
             </motion.p>
           </>
         );
@@ -211,9 +207,7 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Este módulo brinda a las y los estudiante y a las áreas de la Universidad involucradas en 
-              su formación académica, las herramientas necesarias para el control, consulta y seguimiento 
-              de las trayectorias académicas,  desde el inicio del proceso de admisión hasta la conclusión de su titulación.
+              Herramientas para el seguimiento académico desde admisión hasta titulación.
             </motion.p>
           </>
         );
