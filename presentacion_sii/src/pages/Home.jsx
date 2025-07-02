@@ -1,4 +1,3 @@
-// src/pages/Home.jsx
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -13,7 +12,7 @@ export default function Home() {
     if (timerRef.current) clearInterval(timerRef.current);
     timerRef.current = setInterval(
       () => setActiveIndex((i) => (i + 1) % modulos.length),
-      10000
+      80000
     );
   };
 
@@ -24,7 +23,7 @@ export default function Home() {
 
   const slide = modulos[activeIndex];
 
-  const handleClick = () => {
+  const handleSlideClick = () => {
     const n = slide.herramientas.length;
     if (n === 0) return;
     if (n <= 3) {
@@ -46,12 +45,18 @@ export default function Home() {
     startTimer();
   };
 
+  const handleDotClick = (e, index) => {
+    e.stopPropagation();
+    setActiveIndex(index);
+    startTimer();
+  };
+
   const renderContent = () => {
     switch (slide.id) {
       case 0:
         return (
           <>
-            <div className="relative mb-20 flex justify-center items-center">
+            <div className="relative mb-20 flex justify-center items-center pointer-events-none">
               <div className="absolute w-80 h-80 rounded-full bg-gradient-to-tr from-green-300 to-green-600 filter blur-3xl" />
               <motion.img
                 src="/logoOficialUTXJ.png"
@@ -73,13 +78,13 @@ export default function Home() {
               Sistema Integral de Información
             </motion.h1>
             <motion.p
-              className="text-lg text-black max-w-xl text-justify"
+              className="text-lg text-black max-w-x1 text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ delay: 0.6, duration: 0.8 }}
             >
-              Una plataforma que centraliza y organiza todos los procesos académicos y administrativos.
+               Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.
             </motion.p>
           </>
         );
@@ -87,9 +92,9 @@ export default function Home() {
         return (
           <>
             <motion.img
-              src="/Imagen3.jpg"
+              src="/capital-humano.jpg"
               alt="Capital humano"
-              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
+              className="w-full max-w-lg object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
@@ -111,7 +116,9 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Este módulo permite al Departamento de Personal administrar la plantilla laboral e integrar el curriculum vitae.
+              Este módulo permite al Departamento de Personal, a través de un conjunto de 
+              herramientas administrar la plantilla laboral, además de la consulta e 
+              integración del curriculum vitae del personal de la institución.
             </motion.p>
           </>
         );
@@ -119,9 +126,9 @@ export default function Home() {
         return (
           <>
             <motion.img
-              src="/Imagen4.jpg"
+              src="/capital-humano.jpg"
               alt="Documentos para correspondencia"
-              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
+              className="w-full max-w-lg object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
@@ -143,7 +150,9 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Registra y consulta documentos expedidos con folio de rectoría y genera reportes descargables.
+              A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos
+              expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos 
+              registrados se pueden consultar y descargar en un reporte.
             </motion.p>
           </>
         );
@@ -151,9 +160,9 @@ export default function Home() {
         return (
           <>
             <motion.img
-              src="/Imagen2.jpg"
+              src="/capital-humano.jpg"
               alt="Sistema de gestión integral"
-              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
+              className="w-full max-w-lg object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
@@ -175,7 +184,11 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Administra procesos institucionales, auditores, normas y seguimiento de acciones.
+              A través de este módulo se registran de los procesos institucionales de la 
+              universidad y sus responsables, la asignación de auditores institucionales,
+              administración de normas, el levantamiento, atención y seguimiento de 
+              acciones. Así como el registro de diagnóstico obtenido a partir de la 
+              evaluación de la aplicación de acciones para su solución.
             </motion.p>
           </>
         );
@@ -183,9 +196,9 @@ export default function Home() {
         return (
           <>
             <motion.img
-              src="/Imagen5.jpg"
+              src="/capital-humano.jpg"
               alt="Control escolar"
-              className="w-full max-w-3xl object-cover rounded-lg shadow-lg mb-10"
+              className="w-full max-w-lg object-cover rounded-lg shadow-lg mb-10"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
@@ -207,10 +220,14 @@ export default function Home() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Herramientas para el seguimiento académico desde admisión hasta titulación.
+              Este módulo brinda a las y los estudiante y a las áreas de la Universidad 
+              involucradas en su formación académica, las herramientas necesarias para 
+              el control, consulta y seguimiento de las trayectorias académicas,  desde 
+              el inicio del proceso de admisión hasta la conclusión de su titulación.
             </motion.p>
           </>
         );
+      // Agrega tus otros casos igual que antes...
       default:
         return null;
     }
@@ -227,22 +244,43 @@ export default function Home() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 1.2, ease: "easeInOut" }}
-          onClick={handleClick}
         >
-          {renderContent()}
+          <div
+            className="flex flex-col items-center w-full h-full justify-center"
+            onClick={handleSlideClick}
+          >
+            {renderContent()}
+          </div>
 
-          <div className="absolute bottom-10 flex space-x-4">
+          {/* Controles inferiores */}
+          <div className="absolute bottom-10 flex items-center space-x-4">
             <button
               onClick={handlePrev}
-              className="bg-primary text-white px-4 py-2 rounded-lg shadow hover:bg-primary/80 transition"
+              className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-400 bg-opacity-60 hover:bg-opacity-80 transition"
             >
-              Anterior
+              &#8592;
             </button>
+
+            {/* Puntos indicadores */}
+            <div className="flex space-x-2">
+              {modulos.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={(e) => handleDotClick(e, index)}
+                  className={`w-3 h-3 rounded-full ${
+                    index === activeIndex
+                      ? "bg-white"
+                      : "bg-gray-300 opacity-60 hover:opacity-100"
+                  }`}
+                />
+              ))}
+            </div>
+
             <button
               onClick={handleNext}
-              className="bg-primary text-white px-4 py-2 rounded-lg shadow hover:bg-primary/80 transition"
+              className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-400 bg-opacity-60 hover:bg-opacity-80 transition"
             >
-              Siguiente
+              &#8594;
             </button>
           </div>
         </motion.div>
