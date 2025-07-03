@@ -1,3 +1,4 @@
+// src/pages/Home.jsx
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -24,13 +25,8 @@ export default function Home() {
   const slide = modulos[activeIndex];
 
   const handleSlideClick = () => {
-    const n = slide.herramientas.length;
-    if (n === 0) return;
-    if (n <= 3) {
-      navigate(`/herramienta/${slide.herramientas[0].id}`);
-    } else {
-      navigate(`/modulo/${slide.id}`);
-    }
+    // Siempre vamos a la página combinada del módulo
+    navigate(`/modulo/${slide.id}`);
   };
 
   const handlePrev = (e) => {
@@ -53,6 +49,8 @@ export default function Home() {
 
   const renderContent = () => {
     switch (slide.id) {
+      /* tu contenido de slides tal cual lo tienes ahora */
+      // ...
       case 0:
         return (
           <>
@@ -227,7 +225,6 @@ export default function Home() {
             </motion.p>
           </>
         );
-      // Agrega tus otros casos igual que antes...
       default:
         return null;
     }
