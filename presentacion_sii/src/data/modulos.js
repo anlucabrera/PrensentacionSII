@@ -337,6 +337,34 @@ const modulos = [
           "Justificaciones aperturas extemporaneas"
         ],
       },
+      { id: "ce-021", titulo: "Justificacion de Incidencias",
+        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de ficha de aspirante",
+          "Validacion de ficha de admicion",
+          "Carga de documentos",
+          "Consulta de documentos",
+          "Inscripcion",
+          "Reporte de aspitantes/estudiantes",
+          "Generacion de cita de aspirates",
+          "Justificaciones aperturas extemporaneas"
+        ],
+      },
+      { id: "ce-022", titulo: "Justificacion de Incidencias",
+        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de ficha de aspirante",
+          "Validacion de ficha de admicion",
+          "Carga de documentos",
+          "Consulta de documentos",
+          "Inscripcion",
+          "Reporte de aspitantes/estudiantes",
+          "Generacion de cita de aspirates",
+          "Justificaciones aperturas extemporaneas"
+        ],
+      },
       // … hasta completar tus 40 ids y títulos reales
     ]
   },

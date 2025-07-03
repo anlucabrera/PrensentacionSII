@@ -1,3 +1,4 @@
+// src/pages/ModuloHerramientaPage.jsx
 import { useParams, useNavigate } from "react-router-dom";
 import { useState, useEffect } from "react";
 import modulos from "../data/modulos";
@@ -11,7 +12,7 @@ export default function ModuloHerramientaPage() {
   const { nombre, herramientas } = module;
   const [selectedIdx, setSelectedIdx] = useState(0);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  const [showImageModal, setShowImageModal] = useState(false); // Nuevo estado para el modal
+  const [showImageModal, setShowImageModal] = useState(false);
 
   useEffect(() => {
     setSelectedIdx(0);
@@ -26,7 +27,7 @@ export default function ModuloHerramientaPage() {
 
   return (
     <div className="min-h-screen flex bg-[#F2E8CF] relative">
-      {/* Botón “Abrir Módulos” (móvil) */}
+      {/* Botón abrir módulos en móvil */}
       {!isSidebarOpen && (
         <button
           onClick={toggleSidebar}
@@ -36,15 +37,16 @@ export default function ModuloHerramientaPage() {
         </button>
       )}
 
-      {/* Sidebar / drawer */}
+      {/* Sidebar con scroll sólo en lista */}
       <aside
-        className={`
-          fixed inset-y-0 left-0 z-40 transform bg-[#386641]
-          p-6 w-3/4 max-w-xs transition-transform duration-300 ease-in-out
+        className={
+          `fixed top-0 left-0 h-screen z-40 transform bg-[#386641]
+          w-3/4 max-w-xs transition-transform duration-300 ease-in-out
           ${isSidebarOpen ? "translate-x-0" : "-translate-x-full"}
-          sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none
-        `}
+          sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col p-6`
+        }
       >
+        {/* Cerrar drawer (móvil) */}
         <button
           onClick={toggleSidebar}
           className="sm:hidden absolute top-4 right-4 p-2 bg-[#A7C957] text-[#386641] rounded-md shadow"
@@ -53,25 +55,27 @@ export default function ModuloHerramientaPage() {
         </button>
 
         <h2 className="text-2xl font-bold text-white mb-4">{nombre}</h2>
-        <ul className="space-y-2">
-          {herramientas.map((t, i) => (
-            <li key={t.id}>
-              <button
-                onClick={() => setSelectedIdx(i)}
-                className={`
-                  w-full text-left py-2 px-3 rounded-lg transition-all
-                  ${
-                    i === selectedIdx
+
+        {/* Lista con scroll independiente */}
+        <div className="flex-1 overflow-y-auto">
+          <ul className="space-y-2 pr-2">
+            {herramientas.map((t, i) => (
+              <li key={t.id}>
+                <button
+                  onClick={() => setSelectedIdx(i)}
+                  className={
+                    `w-full text-left py-2 px-3 rounded-lg transition-all
+                    ${i === selectedIdx
                       ? "bg-[#6A994E] text-white"
-                      : "text-white hover:bg-[#A7C957] hover:text-[#386641]"
+                      : "text-white hover:bg-[#A7C957] hover:text-[#386641]"}`
                   }
-                `}
-              >
-                {t.titulo}
-              </button>
-            </li>
-          ))}
-        </ul>
+                >
+                  {t.titulo}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
       </aside>
 
       {/* Overlay móvil */}
@@ -82,15 +86,15 @@ export default function ModuloHerramientaPage() {
         />
       )}
 
-      {/* Sección de detalle */}
+      {/* Contenido principal */}
       <main className="flex-1 p-4 sm:p-8 overflow-auto flex justify-center relative">
         <div className="w-full max-w-screen-sm sm:max-w-4xl">
           <div className="bg-white rounded-3xl shadow-xl p-6 sm:p-8">
             <h1 className="text-3xl sm:text-4xl font-extrabold text-[#386641] mb-4 text-center">
               {tool.titulo}
             </h1>
-            
-            {/* Imagen con Zoom */}
+
+            {/* Imagen con zoom */}
             <img
               src={tool.imagen}
               alt={tool.titulo}
@@ -101,19 +105,28 @@ export default function ModuloHerramientaPage() {
             <p className="text-gray-700 mb-6 text-base sm:text-lg text-justify">
               {tool.descripcion}
             </p>
-            <h3 className="text-xl sm:text-2xl font-semibold text-[#6A994E] mb-4">
+
+            <h3 className="text-xl sm:text-2xl font-semibold text-[#6A994E] mb-4 text-center">
               Funciones
             </h3>
-            <ul className="list-disc list-inside space-y-2 sm:space-y-4 text-base sm:text-lg text-[#386641]">
-              {tool.features.map((f, idx) => (
-                <li key={idx}>{f}</li>
-              ))}
-            </ul>
+            {/* Lista de funciones horizontal */}
+            <div className="flex flex-wrap justify-center gap-4">
+              { [...tool.features]
+                  .sort((a, b) => a.localeCompare(b))
+                  .map((f, idx) => (
+                <span
+                  key={idx}
+                  className="bg-[#E8F1E5] text-[#386641] px-3 py-1 rounded-full text-sm"
+                >
+                  {f}
+                </span>
+              )) }
+            </div>
           </div>
         </div>
       </main>
 
-      {/* Modal de imagen ampliada */}
+      {/* Modal zoom de imagen */}
       {showImageModal && (
         <div
           className="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50"
