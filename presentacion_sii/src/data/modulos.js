@@ -25,6 +25,9 @@ const modulos = [
           "Beneficiarios y contacto de emergencia",
           "Reporte de registros"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "perfil-personal",    
         titulo: "Perfil del personal",
@@ -34,6 +37,9 @@ const modulos = [
           "Ver datos personales",
           "Actualizar contactos de emergencia",
           "Historial académico",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
     ]
@@ -53,6 +59,9 @@ const modulos = [
           "Actualizar contactos de emergencia",
           "Historial académico",
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
        },
     ]
   },
@@ -71,6 +80,9 @@ const modulos = [
           "Actualizar contactos de emergencia",
           "Historial académico",
         ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
     ]
   },
@@ -92,6 +104,9 @@ const modulos = [
           "Competencias",
           "Alineacion educativa",
           "Niveles de desempeño"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ], 
       },
       { id: "ce-002",
@@ -107,6 +122,9 @@ const modulos = [
           "Datos de admicion",
           "Documentos de procesos",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ], 
       },
       { id: "ce-003", 
@@ -117,6 +135,9 @@ const modulos = [
           "Registro de eventos escolares",
           "Aperturas extemporaneas",
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-004", titulo: "Gestion de grupos",
         descripcion:"Este conjunto de herramientas permite que el Departamento de Servicios Escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un periodo escolar; posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo por parte de Dirección de Carrera. Una vez que el proceso de inscripción finaliza el Director de Carrera tiene la opción de realizar una fusión de grupos, es decir, cambiar de grupo a uno o más estudiantes, según se requiera.",
@@ -126,8 +147,11 @@ const modulos = [
           "Asignaciones de tutores de grupo y cordinador de tutores",
           "Fucion de grupo",
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
-      { id: "ce-005", titulo: "Incripcion a Ing o Lic",
+      { id: "ce-005", titulo: "Inscripcion a Ing o Lic",
         descripcion:"Este módulo permite a estudiantes egresados de T. S. U. realicen el registro de ficha de inscripción a nivel Ingeniería o Licenciatura. El Departamento de Servicios inscribe a los estudiantes en el grupo del programa educativo correspondiente. Para los estudiantes provenientes de otra UT o egresados de generaciones anteriores se habilita la carga de calificaciones para la generación de historial académico y/o certificado de estudios.",
         imagen:"/Datos.png",
         features: [
@@ -140,12 +164,15 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
-      { id: "ce-006", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "ce-006", titulo: "Gestion de grupos",
+        descripcion:"Este conjunto de herramientas permite que el Departamento de Servicios Escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un periodo escolar; posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo por parte de Dirección de Carrera. Una vez que el proceso de inscripción finaliza el Director de Carrera tiene la opción de realizar una fusión de grupos, es decir, cambiar de grupo a uno o más estudiantes, según se requiera.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
+          "Generacion de grupos",
           "Validacion de ficha de admicion",
           "Carga de documentos",
           "Consulta de documentos",
@@ -153,6 +180,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-008", titulo: "Justificacion de Incidencias",
@@ -168,6 +198,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-009", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -181,6 +214,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-010", titulo: "Justificacion de Incidencias",
@@ -196,6 +232,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-011", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -209,6 +248,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-012", titulo: "Justificacion de Incidencias",
@@ -224,6 +266,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-013", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -237,6 +282,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-014", titulo: "Justificacion de Incidencias",
@@ -252,6 +300,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-015", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -265,6 +316,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-016", titulo: "Justificacion de Incidencias",
@@ -280,6 +334,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-017", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -293,6 +350,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-018", titulo: "Justificacion de Incidencias",
@@ -308,6 +368,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-019", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -321,6 +384,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       { id: "ce-020", titulo: "Justificacion de Incidencias",
@@ -336,6 +402,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-021", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -350,6 +419,9 @@ const modulos = [
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
         ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
       },
       { id: "ce-022", titulo: "Justificacion de Incidencias",
         descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
@@ -363,6 +435,9 @@ const modulos = [
           "Reporte de aspitantes/estudiantes",
           "Generacion de cita de aspirates",
           "Justificaciones aperturas extemporaneas"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
         ],
       },
       // … hasta completar tus 40 ids y títulos reales
