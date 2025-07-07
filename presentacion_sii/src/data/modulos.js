@@ -3,9 +3,10 @@
 const modulos = [
   {
     id: 0,
-    nombre: "Intro",
+    nombre: "Sistema Integral de Informacion",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
-    descripcion: "Una plataforma que centraliza y organiza todos los procesos académicos y administrativos.",
+    descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
+    imagen:"/SLIDER-SITIO-WEB-2(2).jpg",
     herramientas: []
   },
   {
