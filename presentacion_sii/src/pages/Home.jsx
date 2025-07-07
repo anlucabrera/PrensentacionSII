@@ -99,6 +99,7 @@ export default function Home() {
       );
     }
 
+    
     // Slides 1–4 idénticos
     if (slide.id >= 1 && slide.id <= 4) {
       return (
