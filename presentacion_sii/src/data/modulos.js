@@ -3,7 +3,7 @@
 const modulos = [
   {
     id: 0,
-    nombre: "Sistema Integral de Informacion",
+    nombre: "Sistema Integral De Informacion",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
     descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
     imagen:"/SLIDER-SITIO-WEB-2(2).jpg",
@@ -11,7 +11,7 @@ const modulos = [
   },
   {
     id: 1,
-    nombre: "Capital humano",
+    nombre: "Capital Humano",
     background: "#286a5b",
     descripcion: "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
     imagen: "/ACCW-Business-TAM-team-1024x635.png",
@@ -49,7 +49,7 @@ const modulos = [
   },
   {
     id: 2,
-    nombre: "Documentos para correspondencia",
+    nombre: "Documentos Para Correspondencia",
     background: "#2f7d6b",
     descripcion: "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
     imagen: "/directivos-volver-oficina-empleados.jpg",
@@ -71,7 +71,7 @@ const modulos = [
   },
   {
     id: 3,
-    nombre: "Sistema de gestión integral",
+    nombre: "Sistema De Gestión Integral",
     background: "#36907b",
     descripcion: "A través de este módulo se registran de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
     imagen: "/negocios-trabajando-equipo-oficina.jpg",
@@ -93,7 +93,7 @@ const modulos = [
   },
   {
     id: 4,
-    nombre: "Control escolar",
+    nombre: "Control Escolar",
     background: "#3da38b",
     descripcion:"Este módulo brinda a las y los estudiante y a las áreas de la Universidad involucradas en su formación académica, las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas,  desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
     imagen: "/photo-1560264280-88b68371db39.jpg",

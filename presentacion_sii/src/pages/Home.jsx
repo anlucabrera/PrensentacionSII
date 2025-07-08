@@ -130,7 +130,7 @@ export default function Home() {
 
               {/* Centered Text with increased spacing */}
               <div className="relative inset-0 flex flex-col justify-center items-center h-full px-8 md:px-20">
-                <div className="rounded-lg max-w-lg w-full space-y-10">
+                <div className="rounded-lg max-w-lg w-full space-y-16">
                   <motion.h2
                     className="text-4xl md:text-6xl font-bold text-white text-center"
                     custom={0}
@@ -157,7 +157,7 @@ export default function Home() {
                 </div>
 
                   {/* Pagination under button, right-aligned */}
-                  <div className="flex justify-center mt-6">
+                  <div className="flex justify-center mt-16">
                     <div className="bg-white bg-opacity-90 p-3 rounded-full shadow flex items-center space-x-2">
                       <button onClick={handlePrev} className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition">
                         ←
@@ -192,4 +192,3 @@ current === p - 1
     </div>
   );
 }
-
