@@ -29,7 +29,6 @@ export default function ModuloHerramientaPage() {
   const tool = herramientas[selectedIdx];
   if (!tool) return <p className="p-6">⚠️ Herramienta indefinida</p>;
 
-  const handleBack = () => navigate("/");
   const toggleSidebar = () => setIsSidebarOpen((v) => !v);
 
   const contentVariants = {
@@ -38,17 +37,14 @@ export default function ModuloHerramientaPage() {
     exit: { opacity: 0, y: -20 },
   };
 
-  const goToNextImage = () => {
-    setCurrentImageIndex((prevIndex) =>
-      prevIndex === tool.imagenes.length - 1 ? 0 : prevIndex + 1
+  const goToNextImage = () =>
+    setCurrentImageIndex((i) =>
+      i === tool.imagenes.length - 1 ? 0 : i + 1
     );
-  };
-
-  const goToPrevImage = () => {
-    setCurrentImageIndex((prevIndex) =>
-      prevIndex === 0 ? tool.imagenes.length - 1 : prevIndex - 1
+  const goToPrevImage = () =>
+    setCurrentImageIndex((i) =>
+      i === 0 ? tool.imagenes.length - 1 : i - 1
     );
-  };
 
   return (
     <div className="min-h-screen flex bg-[#F2E8CF] relative">
@@ -61,6 +57,7 @@ export default function ModuloHerramientaPage() {
         </button>
       )}
 
+      {/* Barra izquierda sin cambios */}
       <aside
         className={`fixed top-0 left-0 h-screen z-40 bg-[#386641] w-3/4 max-w-xs 
            transform transition-transform duration-300 ease-in-out 
@@ -90,7 +87,10 @@ export default function ModuloHerramientaPage() {
                   <button
                     onClick={() => setSelectedIdx(idx)}
                     className={`w-full text-left py-2 px-3 rounded-lg transition-all 
-                       ${idx === selectedIdx ? "bg-[#6A994E] text-white" : "text-white hover:bg-[#A7C957] hover:text-[#386641]"}`}
+                       ${idx === selectedIdx
+                         ? "bg-[#6A994E] text-white"
+                         : "text-white hover:bg-[#A7C957] hover:text-[#386641]"}`
+                    }
                   >
                     {t.titulo}
                   </button>
@@ -107,7 +107,8 @@ export default function ModuloHerramientaPage() {
         />
       )}
 
-      <main className="flex-1 p-4 sm:p-8 overflow-auto flex justify-center">
+      {/* Parte derecha: contenido centrado y imagen más grande */}
+      <main className="flex-1 p-4 sm:p-8 overflow-auto flex justify-center items-center">
         <div className="w-full max-w-screen-sm sm:max-w-4xl flex justify-center items-center">
           <AnimatePresence mode="wait">
             <motion.div
@@ -117,10 +118,14 @@ export default function ModuloHerramientaPage() {
               animate="center"
               exit="exit"
               transition={{ duration: 0.3 }}
-              className="bg-white rounded-3xl shadow-xl p-6 sm:p-8 mx-auto"
+              className="
+                bg-white rounded-3xl shadow-xl p-6 sm:p-8 mx-auto
+                max-h-[90vh] overflow-y-auto
+                flex flex-col space-y-6
+              "
             >
               <motion.h1
-                className="text-3xl sm:text-4xl font-extrabold text-[#386641] mb-4 text-center"
+                className="text-3xl sm:text-4xl font-extrabold text-[#386641] text-center"
                 initial={{ scale: 0.8, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 transition={{ duration: 0.3 }}
@@ -137,29 +142,36 @@ export default function ModuloHerramientaPage() {
                 <img
                   src={tool.imagenes[currentImageIndex]}
                   alt={tool.titulo}
-                  className="rounded-xl w-full max-w-xs sm:max-w-md mx-auto h-auto shadow-lg mb-4 cursor-zoom-in"
+                  className="rounded-xl w-full max-w-sm sm:max-w-lg mx-auto h-auto shadow-lg mb-4 cursor-zoom-in"
                   onClick={() => setShowImageModal(true)}
                 />
 
                 <div className="flex justify-center items-center gap-4 sm:gap-0 sm:block sm:absolute sm:inset-y-1/2 sm:left-2 sm:right-2">
                   <button
                     onClick={goToPrevImage}
-                    className="bg-[#6A994E] text-white p-2 rounded-full sm:absolute sm:left-2 sm:transform sm:-translate-y-1/2"
+                    className="p-2 sm:absolute sm:left-2 sm:-translate-y-1/2"
                   >
-                    &#8592;
+                    <img
+                      src="/circulo-de-flecha (izquierda).png"
+                      alt="Anterior"
+                      className="h-16 w-16"
+                    />
                   </button>
-
                   <button
                     onClick={goToNextImage}
-                    className="bg-[#6A994E] text-white p-2 rounded-full sm:absolute sm:right-2 sm:transform sm:-translate-y-1/2"
+                    className="p-2 sm:absolute sm:right-2 sm:-translate-y-1/2"
                   >
-                    &#8594;
+                    <img
+                      src="/circulo-de-flecha(derecha).png"
+                      alt="Siguiente"
+                      className="h-16 w-16"
+                    />
                   </button>
                 </div>
               </motion.div>
 
               <motion.p
-                className="text-gray-700 mb-6 text-base sm:text-lg text-justify"
+                className="text-gray-700 text-base sm:text-lg text-justify"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3, duration: 0.4 }}
@@ -168,18 +180,18 @@ export default function ModuloHerramientaPage() {
               </motion.p>
 
               <motion.h3
-                className="text-xl sm:text-2xl font-semibold text-[#6A994E] mb-4 text-center"
+                className="text-xl sm:text-2xl font-semibold text-[#6A994E] text-center"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4, duration: 0.4 }}
               >
                 Funciones
               </motion.h3>
-
-              <ul className="list-disc list-inside space-y-2 text-base sm:text-lg text-[#386641]">
+              <ul className="list-disc list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4">
                 {tool.features.map((f, i) => (
                   <motion.li
                     key={i}
+                    className="break-inside-avoid"
                     initial={{ opacity: 0, x: -10 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.5 + i * 0.05, duration: 0.3 }}
