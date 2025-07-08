@@ -244,3 +244,4 @@ export default function ModuloHerramientaPage() {
     </motion.div>
   );
 }
+
