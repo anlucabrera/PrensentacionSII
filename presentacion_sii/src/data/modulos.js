@@ -6,7 +6,7 @@ const modulos = [
     nombre: "Sistema Integral De Informacion",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
     descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
-    imagen:"/SII.jpg",
+    imagen:"/SII(2).jpg",
     herramientas: []
   },
   {
@@ -14,7 +14,7 @@ const modulos = [
     nombre: "Capital Humano",
     background: "#2f7d6b",
     descripcion: "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
-    imagen: "/Cap-Humano2.jpg",
+    imagen: "/Cap-Humano(1).jpg",
     herramientas: [
       { id: "plantilla-personal", 
         titulo: "Plantilla personal",
@@ -52,7 +52,7 @@ const modulos = [
     nombre: "Documentos Para Correspondencia",
     background: "#2f7d6b",
     descripcion: "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
-    imagen: "doc-correspondenci-2.jpg",
+    imagen: "doc-correspondenci-2(2).jpg",
     herramientas: [
       { id: "documentos-correspondencia", 
         titulo: "Documentos para correspondencia",
@@ -74,7 +74,7 @@ const modulos = [
     nombre: "Sistema De Gestión Integral",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se registran de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-    imagen: "/SGI.jpg",
+    imagen: "/SGI(2).jpg",
     herramientas: [
       { id: "sistema-gestion-integral", 
         titulo: "Sistema de gestión integral",
