@@ -6,15 +6,15 @@ const modulos = [
     nombre: "Sistema Integral De Informacion",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
     descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
-    imagen:"/SLIDER-SITIO-WEB-2(2).jpg",
+    imagen:"/SII.jpg",
     herramientas: []
   },
   {
     id: 1,
     nombre: "Capital Humano",
-    background: "#286a5b",
+    background: "#2f7d6b",
     descripcion: "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
-    imagen: "/ACCW-Business-TAM-team-1024x635.png",
+    imagen: "/Cap-Humano2.jpg",
     herramientas: [
       { id: "plantilla-personal", 
         titulo: "Plantilla personal",
@@ -52,7 +52,7 @@ const modulos = [
     nombre: "Documentos Para Correspondencia",
     background: "#2f7d6b",
     descripcion: "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
-    imagen: "/directivos-volver-oficina-empleados.jpg",
+    imagen: "doc-correspondenci-2.jpg",
     herramientas: [
       { id: "documentos-correspondencia", 
         titulo: "Documentos para correspondencia",
@@ -72,9 +72,9 @@ const modulos = [
   {
     id: 3,
     nombre: "Sistema De Gestión Integral",
-    background: "#36907b",
+    background: "#2f7d6b",
     descripcion: "A través de este módulo se registran de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-    imagen: "/negocios-trabajando-equipo-oficina.jpg",
+    imagen: "/SGI.jpg",
     herramientas: [
       { id: "sistema-gestion-integral", 
         titulo: "Sistema de gestión integral",
@@ -94,9 +94,9 @@ const modulos = [
   {
     id: 4,
     nombre: "Control Escolar",
-    background: "#3da38b",
+    background: "#2f7d6b",
     descripcion:"Este módulo brinda a las y los estudiante y a las áreas de la Universidad involucradas en su formación académica, las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas,  desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
-    imagen: "/photo-1560264280-88b68371db39.jpg",
+    imagen: "/control-escolar-2v2.JPG",
     herramientas: [
       // Ejemplo de 40 herramientas, aquí sólo pongo 5
       { id: "ce-001",
@@ -449,7 +449,262 @@ const modulos = [
       // … hasta completar tus 40 ids y títulos reales
     ]
   },
-  // … los otros 8 módulos restantes
+  {
+    id: 5,
+    nombre: "Programa Anual De Trabajo",
+    background: "#2f7d6b",
+    descripcion: "A través de este módulo las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso, las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimento de actividades institucional y por área.",
+    imagen: "/PAT.JPG",
+    herramientas: [
+      { id: "Pat-Areas", 
+        titulo: "PAT Áreas",
+        descripcion:"Este submódulo brinda las herramientas para que cada área de la institución, calendarice registre las actividades que realizará durante el ejercicio fiscal, asigne y justifique el recursos que empleará para la ejecución de cada una de ellas. Durante el ejercicio fiscal, evaluará las actividades que registró y subirá evidencia que demuestre su realización. Podrá consultar los programas de trabajo de otros ejercicios fiscales y el avance de cumplimiento de actividades institucional y del área.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro",
+          "Recurso",
+          "Justificacion",
+          "Evaluacion",
+          "Consulta",
+          "CMI áreas",
+          "CMI institucional",
+          "Estatus"
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "Pat-Administrador", 
+        titulo: "PAT-Administrador",
+        descripcion:"A través de estas herramientas la Dirección de Planeación y Evaluación, valida el programa anual de trabajo de cada área, durante el ejercicio fiscal consulta las evidencias y la evaluación de cada actividad, asigna los responsables del proceso por área y registra el calendario de evaluación. La Subdirección de Recursos Financieros asigna, valida y aplica cambios al presupuesto, consulta informes y la justificación del recursos utilizado.",
+        imagen:"/Datos.png",
+        features: [
+          "Validacion programacion",
+          "Validación finanzas",
+          "Evaluación",
+          "Reportes",
+          "CMI admistrador",
+          "Administrador DPYE",
+          "Administrador SREFI",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+  {
+    id: 6,
+    nombre: "Módulos De Registro",
+    background: "#2f7d6b",
+    descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del programa operativo anual. Brinda las herramientas para gestionar los módulos que tendrá habilitadas las áreas y/o usuarios, cambiar de mes el registro en caso de ser requerido.",
+    imagen: "/mod-registro4.jpg",
+    herramientas: [
+      { id: "Eventos de registro", 
+        titulo: "Eventos De Registro",
+        descripcion:"Esta herramienta permite que el área encargada de evaluar el Programa Anual de Trabajo administre los eventos de registro en los módulo de información, puede dar de alta los eventos de cada ejercicio fiscal y actualizar las fechas de inicio y/o fin según se requiera.",
+        imagen:"/Datos.png",
+        features: [
+          "Administracion de eventos de registro",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "Gestion de usuarios", 
+        titulo: "Gestion De Usuarios",
+        descripcion:"A través de este submódulo el área encargada de evaluar el Programa Operativo Anual y usuarios administradores del sistema, habilitan o deshabilitan el acceso a los usuarios a los módulos de información por tipo de registro y/o seguimiento, además de consultar una lista de módulos que tiene asignados un usuario en específico. ",
+        imagen:"/Datos.png",
+        features: [
+          "Gestion de usuarios de modulos de registro",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+  {
+    id: 7,
+    nombre: "Trámites De Finanzas",
+    background: "#2f7d6b",
+    descripcion: "A través de este módulo el personal de la institución registra de manera electrónica los trámites de pago de viáticos,  lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
+    imagen: "/finanzas2.jpg",
+    herramientas: [
+      { id: "Trámites de finanzas", 
+        titulo: "Trámites De Finanzas",
+        descripcion:"Este conjunto de herramientas permiten el registro  de trámites referentes a comisiones institucionales así como la carga de evidencias que sustenten el desarrollo y aplicación de recurso. Los responsables de Área y el Departamento de Programación y Contabilidad validarán los trámites, consultarán evidencias y registrarán los comentarios pertinentes.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de tramites",
+          "Validacion de tramite",
+          "Validacion area presupuestaria",
+          "Validacion area fiscalizacion y pagos"
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+  {
+    id: 8,
+    nombre: "Sistema Para Control De Ingresos Propios",
+    background: "#2f7d6b",
+    descripcion: "El sistema permite que el personal designado de ingresos propios, registre y controle los pagos realizados por las y los estudiantes de la universidad.",
+    imagen: "/finanzas3.jpg",
+    herramientas: [
+      { id: "Control ingresos propios", 
+        titulo: "Control Ingresos Propios",
+        descripcion:"Esta herramienta permite la administración de conceptos de pago, el registro y consulta de los pagos de los estudiantes y personal externo que corresponden a ingresos propios de la universidad, se generan y descargan reportes por tipo y categoría.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro pagos de estudiantes",
+          "Registros pagos de aspirantes",
+          "Registro pagos de trabajadores y externos",
+          "Registros pagos referenciados",
+          "Consulta de pagos registrados",
+          "Administracion de conceptos",
+          "Reportes"
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+   {
+    id: 9,
+    nombre: "Prontuario Institucional",
+    background: "#2f7d6b",
+    descripcion: "El sistema permite la consulta histórica de los indicadores por eje de la institución, representados de forma tabular y gráfica.",
+    imagen: "/prontuario.jpg",
+    herramientas: [
+      { id: "Prontuario Institucional", 
+        titulo: "Prontuario Institucional",
+        descripcion:"Esta herramienta permite la consulta histórica de los indicadores por eje de la universidad, representados de forma tabular y gráfica, los cuales se pueden exportar en un archivo de Excel e imprimir.",
+        imagen:"/Datos.png",
+        features: [
+          "Estadística básica",
+          "Capital humano",
+          "Proceso administrativo",
+          "Calidad académica",
+          "Vinculación con enfoque global",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+  {
+    id: 10,
+    nombre: "Distribución De Horas",
+    background: "#2f7d6b",
+    descripcion: "En este módulo, el Departamento de Personal autoriza la asignación de cargas horarias cuatrimestrales del personal docente y laboratorista por las Direcciones de Carrera, mismas que son validadas por la Secretaría Académica. Se realiza con base en las horas y el perfil de contratación.",
+    imagen: "/distribucion_Horas.JPG",
+    herramientas: [
+      { id: "Planeacion Académica", 
+        titulo: "Planeacion Académica",
+        descripcion:"Este módulo permite, que cada cuatrimestre, las Direcciones de Carrera realicen una propuesta de asignación de carga horaria del personal docente y laboratorista que pertenece al Área Académica que tienen a su cargo, Secretaría Académica consulta y realiza una validación previa a la revisión final y el Departamento de Personal valida la asignación definitiva que se aplicará para el periodo escolar correspondiente.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de planeación cuatrimetral",
+          "Validacion de planeación de dirección de carrera",
+          "Validación planeación final",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+  {
+    id: 11,
+    nombre: "Informes Globales",
+    background: "#2f7d6b",
+    descripcion: "Este módulo permite generar un informe de resultados e informe integral del personal docente, que incluye los resultados de su evaluación de desempeño personal y docente, tutor y entre pares académicos.",
+    imagen: "/prontuario2.jpg",
+    herramientas: [
+      { id: "Informe de resultados", 
+        titulo: "Informe De Resultados",
+        descripcion:"Esta herramienta genera un informe de resultados por periodo escolar y personal docente sobre sus evaluaciones de desempeño personal, docente y tutor. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, se representan de forma tabular y gráfica.",
+        imagen:"/Datos.png",
+        features: [
+          "Consultar informe de resultados",
+          "Imprimir informe de resultados",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "Evaluacion integral del docente", 
+        titulo: "Evaluacion Integral Del Docente",
+        descripcion:"Esta herramienta genera un informe de evaluación integral docente por periodo escolar y personal docente sobre sus evaluaciones de desempeño personal, docente, tutor y entre pares. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, se representan de forma tabular y gráfica.",
+        imagen:"/Datos.png",
+        features: [
+          "Consultar evaluación integral de docente",
+          "Imprimir evaluación integral de docente",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+  {
+    id: 12,
+    nombre: "Comunicación Interna",
+    background: "#2f7d6b",
+    descripcion: "Con el objetivo de mantener una comunicación confiable y segura entre el personal de la institución, se generaron herramientas que permiten el intercambio de mensajes y la administración y visualización de eventos de interés para toda la comunidad universitaria.",
+    imagen: "/comunicacion-interna3.jpg",
+    herramientas: [
+      { id: "comunicacion-interna", 
+        titulo: "Comunicacion Interna",
+        descripcion:"Permite al personal de la institución el intercambio de mensajes entre sí, a través de una herramienta de mensajería en la plataforma.  También se administran los eventos de la universidad, los cuales visualiza el personal y los estudiantes en la página principal en su sesión, se muestra el nombre del evento, tipo, fecha, hora y lugar en el que se realizará.",
+        imagen:"/Datos.png",
+        features: [
+          "Mensajeria",
+          "Registro de notificaciones",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "Desarrollo de software", 
+        titulo: "Desarrollo de software",
+        descripcion:"Permite informar a la comunidad universitaria sobre los proyectos de desarrollo de software que el equipo de desarrollo libera mensualmente y/o por integrante.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de proyectos",
+          "Consulta de liberaciones",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
+   {
+    id: 13,
+    nombre: "Control De Documentos",
+    background: "#2f7d6b",
+    descripcion: "Este módulo brinda las herramientas para la administración de los documentos y formatos que se suben en la plataforma, los cuales están disponibles para que todo el personal de la institución los consulte y/o descargue.",
+    imagen: "/control-doc.jpg",
+    herramientas: [
+      { id: "Control De Documentos", 
+        titulo: "Control De Documentos",
+        descripcion:" A través de estas herramientas se registran los documentos o formatos de los procesos institucionales y los del Sistema de Gestión Integral. Permite todo tipo de archivo, los documentos están disponibles para su consulta y/o descarga para personal de la institución, permite gestionar también los que estarán disponibles en  periodo de veda electoral.",
+        imagen:"/Datos.png",
+        features: [
+          "Control de documentos",
+        ], 
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+    ]
+  },
 ];
 
 export default modulos;

@@ -66,7 +66,7 @@ export default function ModuloHerramientaPage() {
         initial={{ x: -300 }}
         animate={{ x: isSidebarOpen ? 0 : -300 }}
         transition={{ type: "spring", stiffness: 200, damping: 25 }}
-        className={`fixed top-0 left-0 h-screen z-40 bg-[#386641] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col p-6`}
+        className={`fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col p-6`}
       >
         <motion.button
           onClick={toggleSidebar}
