@@ -83,8 +83,7 @@ export default function Home() {
       <AnimatePresence mode="wait">
         <motion.div
           key={slide.id}
-          className="absolute inset-0 flex flex-col cursor-pointer"
-          onClick={handleSlideClick}
+          className="absolute inset-0 flex flex-col"
           variants={containerVariants}
           initial="initial"
           animate="animate"
@@ -146,12 +145,11 @@ export default function Home() {
                 />
               </div>
 
-              {/* Centered Text with increased spacing */}
-              <div className="relative inset-0 flex flex-col justify-center items-center h-full px-8 md:px-20">
-                <div className="rounded-lg max-w-lg w-full space-y-16">
+              {/* Centered Text with fluid typography & spacing */}
+              <div className="relative inset-0 flex flex-col justify-center items-center h-full px-4 md:px-12">
+                <div className="rounded-lg w-full max-w-3xl space-y-[clamp(1rem,2.5vw,2rem)]">
                   <motion.h2
-                    style={{ lineHeight: '4.5rem' }}
-                    className="text-4xl md:text-6xl font-bold text-white text-center"
+                    className="font-bold text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white"
                     custom={0}
                     variants={textVariants}
                   >
@@ -159,7 +157,7 @@ export default function Home() {
                   </motion.h2>
 
                   <motion.p
-                    className="text-lg md:text-xl leading-relaxed text-white text-justify"
+                    className="text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify"
                     custom={1}
                     variants={textVariants}
                   >
@@ -168,18 +166,23 @@ export default function Home() {
 
                   <div className="flex justify-center">
                     <motion.button
-                      onClick={handleSlideClick}
-                      className="mt-8 px-8 py-4 bg-white text-gray-800 rounded-full font-medium shadow hover:shadow-lg transition"
-                      custom={2}
-                      variants={textVariants}
-                    >
-                      Herramientas
-                    </motion.button>
+  onClick={(e) => { e.stopPropagation(); handleSlideClick(); }}
+  className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] text-[clamp(0.875rem,2vw,1.125rem)] bg-orange-500 text-white rounded-full font-medium shadow group"
+  custom={2}
+  variants={textVariants}
+>
+  {/* Background slide-in effect */}
+  <span className="absolute inset-0 bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out"></span>
+  {/* Text with color change on hover */}
+  <span className="relative z-10 group-hover:text-orange-500 transition-colors duration-300 ease-out">
+    Herramientas
+  </span>
+</motion.button>
                   </div>
                 </div>
               </div>
 
-              {/* Paginación fija dentro del panel derecho */}
+              {/* Pagination fixed inside right panel */}
               <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
                 <div className="bg-white bg-opacity-90 p-3 rounded-full shadow flex items-center space-x-2">
                   <button onClick={handlePrev}

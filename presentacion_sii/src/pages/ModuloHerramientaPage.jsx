@@ -31,9 +31,9 @@ export default function ModuloHerramientaPage() {
   const toggleSidebar = () => setIsSidebarOpen((v) => !v);
 
   const contentVariants = {
-    enter: { opacity: 0, y: 30, scale: 0.95 },
-    center: { opacity: 1, y: 0, scale: 1 },
-    exit: { opacity: 0, y: -30, scale: 0.95 },
+    enter: { opacity: 0, y: 30 },
+    center: { opacity: 1, y: 0 },
+    exit: { opacity: 0, y: -30 },
   };
 
   const goToNextImage = () =>
@@ -137,7 +137,7 @@ export default function ModuloHerramientaPage() {
         />
       )}
 
-      {/* Contenido principal con apariencia 3D estática */}
+      {/* Contenido principal */}
       <main className="flex-1 p-4 sm:p-8 overflow-auto flex justify-center items-center">
         <div className="w-full max-w-screen-sm sm:max-w-4xl flex justify-center items-center">
           <AnimatePresence mode="wait">
@@ -148,73 +148,69 @@ export default function ModuloHerramientaPage() {
               animate="center"
               exit="exit"
               transition={{ duration: 0.3 }}
-              className="bg-white rounded-3xl shadow-xl p-6 sm:p-8 mx-auto max-h-[90vh] overflow-y-auto flex flex-col space-y-6"
-              style={{ perspective: 1200 }}
-              whileHover={{ rotateY: 10, rotateX: -5, transition: { duration: 0.3 } }}
-              whileTap={{ rotateY: 0, rotateX: 0, scale: 0.98, transition: { duration: 0.2 } }}
+              className="bg-white rounded-3xl shadow-xl overflow-hidden mx-auto max-h-[90vh] w-full flex flex-col"
             >
-              <motion.h1
-                className="text-3xl sm:text-4xl font-extrabold text-[#386641] text-center"
-                initial={{ scale: 0.8, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ duration: 0.3 }}
-              >
-                {tool.titulo}
-              </motion.h1>
+              {/* Header con fondo verde completo */}
+              <div className="bg-[#2f7d6b] w-full py-4 px-6">
+                <motion.h1
+                  className="text-3xl sm:text-4xl font-extrabold text-white text-center"
+                  initial={{ opacity: 0, y: -10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.3 }}
+                >
+                  {tool.titulo}
+                </motion.h1>
+              </div>
 
-              <motion.div
-                className="flex flex-col sm:flex-row justify-center items-center relative"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.2, duration: 0.4 }}
-              >
-                <motion.img
-                  src={tool.imagenes[currentImageIndex]}
-                  alt={tool.titulo}
-                  className="rounded-xl w-full max-w-sm sm:max-w-lg mx-auto h-auto shadow-lg mb-4 cursor-zoom-in"
-                  onClick={() => setShowImageModal(true)}
-                  whileHover={{ scale: 1.05 }}
-                />
-                <div className="flex justify-center items-center gap-4 sm:gap-0 sm:block sm:absolute sm:inset-y-1/2 sm:left-2 sm:right-2">
-                  <motion.button onClick={goToPrevImage} className="p-2 sm:absolute sm:left-2 sm:-translate-y-1/2" whileTap={{ scale: 0.9 }}>
-                    <img src="/circulo-de-flecha (izquierda).png" alt="Anterior" className="h-16 w-16" />
-                  </motion.button>
-                  <motion.button onClick={goToNextImage} className="p-2 sm:absolute sm:right-2 sm:-translate-y-1/2" whileTap={{ scale: 0.9 }}>
-                    <img src="/circulo-de-flecha(derecha).png" alt="Siguiente" className="h-16 w-16" />
-                  </motion.button>
+              {/* Cuerpo del contenido */}
+              <div className="p-6 overflow-y-auto flex flex-col space-y-6">
+                {/* Carrusel animado */}
+                <div className="flex flex-col sm:flex-row justify-center items-center relative" style={{ minHeight: 300 }}>
+                  <AnimatePresence mode="wait">
+                    <motion.img
+                      key={currentImageIndex}
+                      src={tool.imagenes[currentImageIndex]}
+                      alt={tool.titulo}
+                      initial={{ opacity: 0, y: -10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 10 }}
+                      transition={{ duration: 0.4 }}
+                      className="rounded-xl w-full max-w-sm sm:max-w-lg mx-auto h-auto shadow-lg cursor-zoom-in"
+                      onClick={() => setShowImageModal(true)}
+                    />
+                  </AnimatePresence>
+                  <div className="flex justify-center items-center gap-4 sm:gap-0 sm:block sm:absolute sm:inset-y-1/2 sm:left-2 sm:right-2">
+                    <button onClick={goToPrevImage} className="p-2 sm:absolute sm:left-2 sm:-translate-y-1/2">
+                      <img src="/flecha-apunta-a-la-izquierda.png" alt="Anterior" className="h-16 w-16" />
+                    </button>
+                    <button onClick={goToNextImage} className="p-2 sm:absolute sm:right-2 sm:-translate-y-1/2">
+                      <img src="/flecha-apunta-a-la-derecha.png" alt="Siguiente" className="h-16 w-16" />
+                    </button>
+                  </div>
                 </div>
-              </motion.div>
 
-              <motion.p
-                className="text-gray-700 text-base sm:text-lg text-justify"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.3, duration: 0.4 }}
-              >
-                {tool.descripcion}
-              </motion.p>
+                {/* Descripción */}
+                <motion.p
+                  className="text-gray-700 text-base sm:text-lg text-justify"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 0.3, duration: 0.4 }}
+                >
+                  {tool.descripcion}
+                </motion.p>
 
-              <motion.h3
-                className="text-xl sm:text-2xl font-semibold text-[#6A994E] text-center"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.4, duration: 0.4 }}
-              >
-                Funciones
-              </motion.h3>
-              <ul className="list-disc list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4">
-                {tool.features.map((f, i) => (
-                  <motion.li
-                    key={i}
-                    className="break-inside-avoid"
-                    initial={{ opacity: 0, x: -10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.5 + i * 0.05, duration: 0.3 }}
-                  >
-                    {f}
-                  </motion.li>
-                ))}
-              </ul>
+                {/* Funciones */}
+                <motion.h3 className="text-xl sm:text-2xl font-semibold text-[#6A994E] text-center" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4, duration: 0.4 }}>
+                  Funciones
+                </motion.h3>
+                <ul className="list-disc list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4">
+                  {tool.features.map((f, i) => (
+                    <motion.li key={i} className="break-inside-avoid" initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.5 + i * 0.05, duration: 0.3 }}>
+                      {f}
+                    </motion.li>
+                  ))}
+                </ul>
+              </div>
             </motion.div>
           </AnimatePresence>
         </div>
@@ -244,4 +240,3 @@ export default function ModuloHerramientaPage() {
     </motion.div>
   );
 }
-
