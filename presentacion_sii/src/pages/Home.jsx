@@ -166,18 +166,18 @@ export default function Home() {
 
                   <div className="flex justify-center">
                     <motion.button
-  onClick={(e) => { e.stopPropagation(); handleSlideClick(); }}
-  className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] text-[clamp(0.875rem,2vw,1.125rem)] bg-orange-500 text-white rounded-full font-medium shadow group"
-  custom={2}
-  variants={textVariants}
->
-  {/* Background slide-in effect */}
-  <span className="absolute inset-0 bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out"></span>
-  {/* Text with color change on hover */}
-  <span className="relative z-10 group-hover:text-orange-500 transition-colors duration-300 ease-out">
-    Herramientas
-  </span>
-</motion.button>
+                      onClick={(e) => { e.stopPropagation(); handleSlideClick(); }}
+                      className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] text-[clamp(0.875rem,2vw,1.125rem)] bg-orange-500 text-white rounded-full font-medium shadow group"
+                      custom={2}
+                      variants={textVariants}
+                    >
+                      {/* Background slide-in effect */}
+                      <span className="absolute inset-0 bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out"></span>
+                      {/* Text with color change on hover */}
+                      <span className="relative z-10 group-hover:text-orange-500 transition-colors duration-300 ease-out">
+                        Herramientas
+                      </span>
+                    </motion.button>
                   </div>
                 </div>
               </div>
