@@ -1,3 +1,4 @@
+// src/pages/Home.jsx
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -111,7 +112,10 @@ export default function Home() {
 
           <div className="flex flex-col md:flex-row h-full">
             {/* Image Section */}
-            <motion.div className="relative w-full md:w-1/2 h-full" variants={slideVariants}>
+            <motion.div
+              className="relative w-full md:w-1/2 h-1/2 md:h-full"
+              variants={slideVariants}
+            >
               <img
                 src={slide.imagen}
                 alt={`Imagen de ${slide.nombre}`}
@@ -121,7 +125,7 @@ export default function Home() {
 
             {/* Content Section */}
             <motion.div
-              className="relative w-full md:w-1/2 h-full"
+              className="relative w-full md:w-1/2 h-1/2 md:h-full overflow-auto"
               style={{ background: slide.background }}
               variants={slideVariants}
             >
@@ -145,8 +149,8 @@ export default function Home() {
                 />
               </div>
 
-              {/* Centered Text with fluid typography & spacing */}
-              <div className="relative inset-0 flex flex-col justify-center items-center h-full px-4 md:px-12">
+              {/* Text: start at top on mobile, center on desktop */}
+              <div className="relative inset-0 flex flex-col justify-start md:justify-center items-center h-full px-4 md:px-12 py-6">
                 <div className="rounded-lg w-full max-w-3xl space-y-[clamp(1rem,2.5vw,2rem)]">
                   <motion.h2
                     className="font-bold text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white"
@@ -182,8 +186,8 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Pagination fixed inside right panel */}
-              <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
+              {/* Pagination */}
+              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 z-10">
                 <div className="bg-white bg-opacity-90 p-3 rounded-full shadow flex items-center space-x-2">
                   <button onClick={handlePrev}
                     className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition">
