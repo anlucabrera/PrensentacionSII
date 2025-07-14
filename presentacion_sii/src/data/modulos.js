@@ -59,9 +59,23 @@ const modulos = [
         descripcion:"Este conjunto de herramientas permite a todas las áreas que integran la universidad el registro de los diferentes tipos de documentos expedidos con folio de rectoría y la carga del acuse correspondiente. Rectoría valida  o cancela acuses y captura comentarios en caso de ser requerido. Los documentos registrados se pueden consultar y descargar por: periodo, ejercicio fiscal o área. ",
         imagen:"/Datos.png",
         features: [
-          "Ver datos personales",
-          "Actualizar contactos de emergencia",
-          "Historial académico",
+           {
+            title: "Registro de documentos",
+            items: [
+              "Oficio",
+              "Circular",
+              "Reconocimiento",
+              "Constancia",
+              "Oficio de comisión",
+              "Certificación",
+              "Memorándum",
+              "Nombramiento",
+              "Designación",
+              "Asignación",
+            ],
+          },
+          // Función sin subtítulos:
+          "Seguimiento",
         ],
         imagenes: [
           "/Datos.png", "/image.png"

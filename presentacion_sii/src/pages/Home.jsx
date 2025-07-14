@@ -1,4 +1,3 @@
-// src/pages/Home.jsx
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -90,12 +89,12 @@ export default function Home() {
           animate="animate"
           exit="exit"
         >
-          {/* Transparent mobile bar */}
+          {/* Mobile bar logos */}
           <div className="absolute top-0 left-0 w-full py-2 flex justify-center space-x-16 z-20 md:hidden bg-transparent">
             <motion.img
               src="/Tigrillos.png"
               alt="Tigrillos Logo"
-              className="h-24 w-auto"
+              className="h-16 w-auto"
               initial={{ scale: 0.8 }}
               animate={{ scale: 1 }}
               transition={{ duration: 0.5 }}
@@ -103,7 +102,7 @@ export default function Home() {
             <motion.img
               src="/logoOficialUTXJSombra.png"
               alt="UTXJ Logo"
-              className="h-24 w-auto"
+              className="h-16 w-auto"
               initial={{ scale: 0.8 }}
               animate={{ scale: 1 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -125,11 +124,11 @@ export default function Home() {
 
             {/* Content Section */}
             <motion.div
-              className="relative w-full md:w-1/2 h-1/2 md:h-full overflow-auto"
+              className="relative w-full md:w-1/2 h-1/2 md:h-full overflow-auto flex flex-col"
               style={{ background: slide.background }}
               variants={slideVariants}
             >
-              {/* Transparent desktop bar */}
+              {/* Desktop bar logos */}
               <div className="hidden md:flex absolute top-0 right-0 w-full py-2 justify-between px-16 z-10 bg-transparent">
                 <motion.img
                   src="/Tigrillos.png"
@@ -149,8 +148,8 @@ export default function Home() {
                 />
               </div>
 
-              {/* Text: start at top on mobile, center on desktop */}
-              <div className="relative inset-0 flex flex-col justify-start md:justify-center items-center h-full px-4 md:px-12 py-6">
+              {/* Text & Button */}
+              <div className="relative inset-0 flex-1 flex flex-col justify-start md:justify-center items-center px-4 md:px-12 py-6">
                 <div className="rounded-lg w-full max-w-3xl space-y-[clamp(1rem,2.5vw,2rem)]">
                   <motion.h2
                     className="font-bold text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white"
@@ -159,7 +158,6 @@ export default function Home() {
                   >
                     {slide.nombre}
                   </motion.h2>
-
                   <motion.p
                     className="text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify"
                     custom={1}
@@ -167,17 +165,14 @@ export default function Home() {
                   >
                     {slide.descripcion}
                   </motion.p>
-
-                  <div className="flex justify-center">
+                  <div className="w-full flex justify-center mt-4">
                     <motion.button
                       onClick={(e) => { e.stopPropagation(); handleSlideClick(); }}
-                      className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] text-[clamp(0.875rem,2vw,1.125rem)] bg-orange-500 text-white rounded-full font-medium shadow group"
+                      className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-medium shadow group"
                       custom={2}
                       variants={textVariants}
                     >
-                      {/* Background slide-in effect */}
-                      <span className="absolute inset-0 bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out"></span>
-                      {/* Text with color change on hover */}
+                      <span className="absolute inset-0 bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out" />
                       <span className="relative z-10 group-hover:text-orange-500 transition-colors duration-300 ease-out">
                         Herramientas
                       </span>
@@ -186,13 +181,10 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Pagination */}
-              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 z-10">
+              {/* Pagination: static on mobile, absolute on md+ */}
+              <div className="static md:absolute bottom-4 left-1/2 transform md:-translate-x-1/2 w-full md:w-auto flex justify-center md:justify-center pb-4 md:pb-0 z-10">
                 <div className="bg-white bg-opacity-90 p-3 rounded-full shadow flex items-center space-x-2">
-                  <button onClick={handlePrev}
-                    className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition">
-                    ←
-                  </button>
+                  <button onClick={handlePrev} className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition">←</button>
                   {pages.map((p, idx) =>
                     p === "..." ? (
                       <span key={idx} className="px-2 text-gray-600">…</span>
@@ -201,19 +193,12 @@ export default function Home() {
                         key={idx}
                         onClick={(e) => handleDotClick(e, p - 1)}
                         className={`w-6 h-6 flex items-center justify-center rounded-full text-sm font-medium ${
-                          current === p - 1
-                            ? "bg-primary text-white shadow"
-                            : "bg-gray-300 text-gray-700 hover:bg-gray-400"
+                          current === p - 1 ? "bg-primary text-white shadow" : "bg-gray-300 text-gray-700 hover:bg-gray-400"
                         }`}
-                      >
-                        {p}
-                      </button>
-                    )
+                      >{p}</button>
+                    ) 
                   )}
-                  <button onClick={handleNext}
-                    className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition">
-                    →
-                  </button>
+                  <button onClick={handleNext} className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition">→</button>
                 </div>
               </div>
             </motion.div>
