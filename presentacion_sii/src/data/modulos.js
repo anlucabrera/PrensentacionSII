@@ -3,7 +3,7 @@
 const modulos = [
   {
     id: 0,
-    nombre: "Sistema Integral De Informacion",
+    nombre: "Sistema Integral de Informacion",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
     descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
     imagen:"/SII(2).jpg",
@@ -49,7 +49,7 @@ const modulos = [
   },
   {
     id: 2,
-    nombre: "Documentos Para Correspondencia",
+    nombre: "Documentos para Correspondencia",
     background: "#2f7d6b",
     descripcion: "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
     imagen: "doc-correspondenci-2(2).jpg",
@@ -85,7 +85,7 @@ const modulos = [
   },
   {
     id: 3,
-    nombre: "Sistema De Gestión Integral",
+    nombre: "Sistema de Gestión Integral",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se registran de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
     imagen: "/SGI(2).jpg",
@@ -465,7 +465,7 @@ const modulos = [
   },
   {
     id: 5,
-    nombre: "Programa Anual De Trabajo",
+    nombre: "Programa Anual de Trabajo",
     background: "#2f7d6b",
     descripcion: "A través de este módulo las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso, las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimento de actividades institucional y por área.",
     imagen: "/PAT.JPG",
@@ -509,7 +509,7 @@ const modulos = [
   },
   {
     id: 6,
-    nombre: "Módulos De Registro",
+    nombre: "Módulos de Registro",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del programa operativo anual. Brinda las herramientas para gestionar los módulos que tendrá habilitadas las áreas y/o usuarios, cambiar de mes el registro en caso de ser requerido.",
     imagen: "/mod-registro4.jpg",
@@ -540,7 +540,7 @@ const modulos = [
   },
   {
     id: 7,
-    nombre: "Trámites De Finanzas",
+    nombre: "Trámites de Finanzas",
     background: "#2f7d6b",
     descripcion: "A través de este módulo el personal de la institución registra de manera electrónica los trámites de pago de viáticos,  lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
     imagen: "/finanzas2.jpg",
@@ -563,7 +563,7 @@ const modulos = [
   },
   {
     id: 8,
-    nombre: "Sistema Para Control De Ingresos Propios",
+    nombre: "Sistema para Control de Ingresos Propios",
     background: "#2f7d6b",
     descripcion: "El sistema permite que el personal designado de ingresos propios, registre y controle los pagos realizados por las y los estudiantes de la universidad.",
     imagen: "/finanzas3.jpg",
@@ -613,7 +613,7 @@ const modulos = [
   },
   {
     id: 10,
-    nombre: "Distribución De Horas",
+    nombre: "Distribución de Horas",
     background: "#2f7d6b",
     descripcion: "En este módulo, el Departamento de Personal autoriza la asignación de cargas horarias cuatrimestrales del personal docente y laboratorista por las Direcciones de Carrera, mismas que son validadas por la Secretaría Académica. Se realiza con base en las horas y el perfil de contratación.",
     imagen: "/distribucion_Horas.JPG",
@@ -701,13 +701,13 @@ const modulos = [
   },
    {
     id: 13,
-    nombre: "Control De Documentos",
+    nombre: "Control de Documentos",
     background: "#2f7d6b",
     descripcion: "Este módulo brinda las herramientas para la administración de los documentos y formatos que se suben en la plataforma, los cuales están disponibles para que todo el personal de la institución los consulte y/o descargue.",
     imagen: "/control-doc.jpg",
     herramientas: [
-      { id: "Control De Documentos", 
-        titulo: "Control De Documentos",
+      { id: "Control de Documentos", 
+        titulo: "Control de Documentos",
         descripcion:" A través de estas herramientas se registran los documentos o formatos de los procesos institucionales y los del Sistema de Gestión Integral. Permite todo tipo de archivo, los documentos están disponibles para su consulta y/o descarga para personal de la institución, permite gestionar también los que estarán disponibles en  periodo de veda electoral.",
         imagen:"/Datos.png",
         features: [
