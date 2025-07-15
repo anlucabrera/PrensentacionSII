@@ -1,23 +1,23 @@
 // src/pages/Home.jsx
-import { useState, useEffect, useRef } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { useNavigate, useLocation } from "react-router-dom";
-import modulos from "../data/modulos";
+import { useState, useEffect, useRef } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { useNavigate, useLocation } from 'react-router-dom';
+import modulos from '../data/modulos';
 
 // Framer Motion Variants
 const containerVariants = {
   initial: { opacity: 0 },
   animate: {
     opacity: 1,
-    transition: { when: "beforeChildren", staggerChildren: 0.2 },
+    transition: { when: 'beforeChildren', staggerChildren: 0.2 },
   },
-  exit: { opacity: 0, transition: { when: "afterChildren" } },
+  exit: { opacity: 0, transition: { when: 'afterChildren' } },
 };
 
 const slideVariants = {
   initial: { y: -100, opacity: 0 },
-  animate: { y: 0, opacity: 1, transition: { duration: 1, ease: "easeOut" } },
-  exit: { y: 100, opacity: 0, transition: { duration: 0.8, ease: "easeIn" } },
+  animate: { y: 0, opacity: 1, transition: { duration: 1, ease: 'easeOut' } },
+  exit: { y: 100, opacity: 0, transition: { duration: 0.8, ease: 'easeIn' } },
 };
 
 const textVariants = {
@@ -38,7 +38,7 @@ export default function Home() {
   // Inicializa activeIndex desde el parámetro ?slide
   const initialSlideFromURL = (() => {
     const params = new URLSearchParams(location.search);
-    const s = params.get("slide");
+    const s = params.get('slide');
     const idx = parseInt(s, 10);
     return !isNaN(idx) && idx >= 0 && idx < modulos.length ? idx : 0;
   })();
@@ -48,19 +48,19 @@ export default function Home() {
   // Limpia el parámetro ?slide después de inicializar
   useEffect(() => {
     const params = new URLSearchParams(location.search);
-    if (params.has("slide")) {
+    if (params.has('slide')) {
       navigate(location.pathname, { replace: true });
     }
   }, [location.search, location.pathname, navigate]);
 
-  // Arranca el autoplay
+  // Autoplay
   const startTimer = () => {
     if (timerRef.current) clearInterval(timerRef.current);
-    timerRef.current = setInterval(
-      () => setActiveIndex((i) => (i + 1) % modulos.length),
-      15000
-    );
+    timerRef.current = setInterval(() => {
+      setActiveIndex((i) => (i + 1) % modulos.length);
+    }, 15000);
   };
+
   useEffect(() => {
     startTimer();
     return () => clearInterval(timerRef.current);
@@ -73,11 +73,13 @@ export default function Home() {
     setActiveIndex((i) => (i - 1 + modulos.length) % modulos.length);
     startTimer();
   };
+
   const handleNext = (e) => {
     e.stopPropagation();
     setActiveIndex((i) => (i + 1) % modulos.length);
     startTimer();
   };
+
   const handleDotClick = (e, idx) => {
     e.stopPropagation();
     setActiveIndex(idx);
@@ -86,14 +88,10 @@ export default function Home() {
 
   const handleButtonClick = (e) => {
     e.stopPropagation();
-    if (slide.id === 0) {
-      navigate("/modulos");
-    } else {
-      navigate(`/modulo/${slide.id}`);
-    }
+    navigate(slide.id === 0 ? '/modulos' : `/modulo/${slide.id}`);
   };
 
-  // Paginación (numeritos y ...)
+  // Paginación
   const total = modulos.length;
   const current = activeIndex;
   const windowSize = 5;
@@ -109,12 +107,12 @@ export default function Home() {
     start = total - windowSize + 1;
   }
   const pages = [];
-  if (start > 1) pages.push(1, "...");
+  if (start > 1) pages.push(1, '...');
   for (let i = start; i <= end; i++) pages.push(i);
-  if (end < total) pages.push("...", total);
+  if (end < total) pages.push('...', total);
 
   return (
-    <div className="w-full h-screen relative overflow-hidden">
+    <div className="w-full h-screen relative overflow-hidden font-sans">
       <AnimatePresence mode="wait">
         <motion.div
           key={slide.id}
@@ -124,7 +122,7 @@ export default function Home() {
           animate="animate"
           exit="exit"
         >
-          {/* Logos móvil */}
+          {/* Mobile Logos */}
           <div className="absolute top-0 left-0 w-full py-2 flex justify-center space-x-16 z-20 md:hidden">
             <motion.img
               src="/Tigrillos.png"
@@ -145,7 +143,7 @@ export default function Home() {
           </div>
 
           <div className="flex flex-col md:flex-row h-full">
-            {/* Sección imagen */}
+            {/* Imagen */}
             <motion.div
               className="relative w-full md:w-1/2 h-1/2 md:h-full"
               variants={slideVariants}
@@ -157,13 +155,13 @@ export default function Home() {
               />
             </motion.div>
 
-            {/* Sección contenido */}
+            {/* Contenido */}
             <motion.div
               className="relative w-full md:w-1/2 h-1/2 md:h-full overflow-auto flex flex-col"
               style={{ background: slide.background }}
               variants={slideVariants}
             >
-              {/* Logos desktop */}
+              {/* Desktop Logos */}
               <div className="hidden md:flex absolute top-0 right-0 w-full py-2 justify-between px-16 z-10">
                 <motion.img
                   src="/Tigrillos.png"
@@ -186,28 +184,30 @@ export default function Home() {
               {/* Texto & Botón */}
               <div className="relative inset-0 flex-1 flex flex-col justify-start md:justify-center items-center px-4 md:px-12 py-6">
                 <motion.h2
-                  className="font-bold text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-4"
+                  className="font-heading text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,4vw,6rem)]"
                   custom={0}
                   variants={textVariants}
                 >
                   {slide.nombre}
                 </motion.h2>
+
                 <motion.p
-                  className="text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-6"
+                  className="font-sans text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-[clamp(1rem,3vw,5rem)]"
                   custom={1}
                   variants={textVariants}
                 >
                   {slide.descripcion}
                 </motion.p>
+
                 <motion.button
                   onClick={handleButtonClick}
-                  className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-medium shadow group"
+                  className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-heading font-medium shadow group"
                   custom={2}
                   variants={textVariants}
                 >
                   <span className="absolute inset-0 bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out" />
                   <span className="relative z-10 group-hover:text-orange-500 transition-colors duration-300 ease-out">
-                    {slide.id === 0 ? "Módulos" : "Herramientas"}
+                    {slide.id === 0 ? 'Módulos' : 'Herramientas'}
                   </span>
                 </motion.button>
               </div>
@@ -222,7 +222,7 @@ export default function Home() {
                     ←
                   </button>
                   {pages.map((p, idx) =>
-                    p === "..." ? (
+                    p === '...' ? (
                       <span key={idx} className="px-2 text-gray-600">
                         …
                       </span>
@@ -232,8 +232,8 @@ export default function Home() {
                         onClick={(e) => handleDotClick(e, p - 1)}
                         className={`w-6 h-6 flex items-center justify-center rounded-full text-sm font-medium ${
                           current === p - 1
-                            ? "bg-primary text-white shadow"
-                            : "bg-gray-300 text-gray-700 hover:bg-gray-400"
+                            ? 'bg-primary text-white shadow'
+                            : 'bg-gray-300 text-gray-700 hover:bg-gray-400'
                         }`}
                       >
                         {p}
