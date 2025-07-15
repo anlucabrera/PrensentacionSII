@@ -1,71 +1,45 @@
-import { useParams, useNavigate } from "react-router-dom";
-import { motion } from "framer-motion";
-import modulos from "../data/modulos";
+// src/pages/ModulesPage.jsx
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
+import modulos from '../data/modulos';
 
-export default function ModuloPage() {
-  const { modId } = useParams();
+export default function ModulesPage() {
   const navigate = useNavigate();
-  const modulo = modulos.find((m) => m.id === parseInt(modId, 10));
 
-  if (!modulo) {
-    return (
-      <div className="flex items-center justify-center h-screen bg-mint">
-        <p className="text-grayDark/70">Módulo no encontrado</p>
-      </div>
-    );
-  }
+  // Excluir el primer módulo (índice 0)
+  const listado = modulos.filter((_, idx) => idx !== 0);
 
   return (
-    <motion.div
-      className="min-h-screen p-8"
-      style={{ background: modulo.background }}
-      initial={{ opacity: 0, y: 30 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, ease: [0.83, 0, 0.17, 1] }}
+    <div
+      className="min-h-screen py-12"
+      style={{ backgroundColor: '#2f7d6b' }}
     >
-      {/* Botón regresar */}
-      <motion.button
-        onClick={() => navigate(`/`)}
-        whileHover={{ x: -4, scale: 1.05, transition: { duration: 0.1 } }}
-        className="inline-flex items-center text-grayDark/50 hover:text-grayDark mb-6 text-lg font-medium"
-        transition={{ type: "spring", stiffness: 300 }}
-      >
-        <img
-          src="/circulo-de-flecha (izquierda).png"
-          alt="Volver"
-          className="w-10 h-10 mr-2"
-        />
-        Regresar
-      </motion.button>
-
-      {/* Título */}
-      <motion.h1
-        className="text-4xl font-extrabold text-grayDark mb-6"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.3, duration: 0.5 }}
-      >
-        {modulo.nombre}
-      </motion.h1>
-
-      {/* Lista de herramientas */}
-      <div className="space-y-4">
-        {modulo.herramientas.map((tool, i) => (
-          <motion.button
-            key={tool.id}
-            onClick={() => navigate(`/herramienta/${tool.id}`)}
-            className="w-full flex justify-between items-center bg-grayDark text-white rounded-lg px-6 py-4 cursor-pointer"
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ delay: 0.5 + i * 0.1, type: "spring", stiffness: 200 }}
-            whileHover={{ scale: 1.02, transition: { duration: 0.1 } }}
-            whileTap={{ scale: 0.98 }}
+      <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {listado.map((m, idx) => (
+          <div
+            key={m.id}
+            onClick={() => navigate(`/?slide=${idx + 1}`, { replace: true })}
+            className="cursor-pointer rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 bg-white"
           >
-            <span>{tool.titulo}</span>
-            <span className="text-xl">→</span>
-          </motion.button>
+            <div className="h-48 w-full bg-gray-200">
+              <img
+                src={m.imagen}
+                alt={m.nombre}
+                className="w-full h-full object-cover"
+                onError={(e) => {
+                  e.currentTarget.src = '/placeholder.png';
+                }}
+              />
+            </div>
+            <div className="p-4">
+              <h3 className="text-xl font-semibold mb-2 text-gray-800 text-center">
+                {m.nombre}
+              </h3>
+            </div>
+          </div>
         ))}
       </div>
-    </motion.div>
+    </div>
   );
 }
+  
