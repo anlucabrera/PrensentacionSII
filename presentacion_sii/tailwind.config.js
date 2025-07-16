@@ -15,8 +15,26 @@
          grayLight: '#F5F5F5',
        },
       fontFamily: {
-        sans: ['Roboto', 'sans-serif'],       // cuerpo de texto
-        heading: ['Poppins', 'sans-serif'],   // títulos y botones
+        montserrat: ['Montserrat', 'sans-serif'],
+        openSans:   ['Open Sans', 'sans-serif'],
+        inter:      ['Inter', 'sans-serif'],
+        lato:       ['Lato', 'sans-serif'],
+        spaceGrotesk: ['Space Grotesk', 'sans-serif'],
+        ibmPlex:    ['IBM Plex Sans', 'sans-serif'],
+        oswald:     ['Oswald', 'sans-serif'],
+        bebas:      ['Bebas Neue', 'sans-serif'],
+        anton:      ['Anton', 'sans-serif'],
+        cinzel:     ['Cinzel', 'serif'],  
+        raleway:    ['Raleway', 'sans-serif'],
+        orbitron:   ['Orbitron', 'sans-serif'],
+        nunito:     ['Nunito', 'sans-serif'],
+        poppins:    ['Poppins', 'sans-serif'],
+        roboto :    ['Roboto',  'sans-serif'],
+        permanent: ['Permanent Marker', 'sans-serif'],
+        abril: ['Abril Fatface', 'cursive'],
+        bungee: ['Bungee', 'cursive'],
+        indie: ['Indie Flower', 'cursive'],
+        shadows: ['Shadows Into Light', 'cursive'],
       }
      },
    },

@@ -112,7 +112,7 @@ export default function Home() {
   if (end < total) pages.push('...', total);
 
   return (
-    <div className="w-full h-screen relative overflow-hidden font-sans">
+    <div className="w-full h-screen relative overflow-hidden font-montserrat">
       <AnimatePresence mode="wait">
         <motion.div
           key={slide.id}
@@ -184,7 +184,7 @@ export default function Home() {
               {/* Texto & Botón */}
               <div className="relative inset-0 flex-1 flex flex-col justify-start md:justify-center items-center px-4 md:px-12 py-6">
                 <motion.h2
-                  className="font-heading text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,4vw,6rem)]"
+                  className="font-permanent text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,4vw,6rem)]"
                   custom={0}
                   variants={textVariants}
                 >
@@ -192,7 +192,8 @@ export default function Home() {
                 </motion.h2>
 
                 <motion.p
-                  className="font-sans text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-[clamp(1rem,3vw,5rem)]"
+
+                  className="font-montserrat text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-[clamp(1rem,3vw,5rem)]"
                   custom={1}
                   variants={textVariants}
                 >
@@ -201,7 +202,7 @@ export default function Home() {
 
                 <motion.button
                   onClick={handleButtonClick}
-                  className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-heading font-medium shadow group"
+                  className="relative overflow-hidden px-[clamp(1.5rem,4vw,3rem)] py-[clamp(0.75rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-abril font-medium shadow group"
                   custom={2}
                   variants={textVariants}
                 >
