@@ -65,7 +65,7 @@ export default function ModuloHerramientaPage() {
           ✕
         </motion.button>
         <motion.h2
-          className="text-2xl font-bold text-white mb-4"
+          className="text-2xl font-bold text-white mb-4 font-permanent"
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
@@ -154,7 +154,7 @@ export default function ModuloHerramientaPage() {
                 </button>
                 {/* Título */}
                 <motion.h1
-                  className="text-3xl sm:text-4xl font-extrabold text-white text-center flex-1"
+                  className="text-3xl sm:text-4xl font-extrabold text-white text-center flex-1 font-permanent"
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
@@ -191,12 +191,12 @@ export default function ModuloHerramientaPage() {
                   </div>
                 </div>
 
-                <motion.p className="text-gray-700 text-base sm:text-lg text-justify" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 0.4 }}>
+                <motion.p className="font-montserrat text-gray-700 text-base sm:text-lg text-justify" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 0.4 }}>
                   {tool.descripcion}
                 </motion.p>
 
                 {/* Funciones */}
-                <motion.h3 className="text-xl sm:text-2xl font-semibold text-[#6A994E] text-center" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4, duration: 0.4 }}>
+                <motion.h3 className="font-permanent text-xl sm:text-2xl font-semibold text-[#6A994E] text-center" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4, duration: 0.4 }}>
                   Funciones
                 </motion.h3>
                 <ol className="list-decimal list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4">
@@ -206,7 +206,7 @@ export default function ModuloHerramientaPage() {
                         <> 
                           <span className="font-semibold">{f.title}:</span>
                           {Array.isArray(f.items) && f.items.length > 0 && (
-                            <ul className="list-disc list-inside ml-4 mt-1 space-y-1">
+                            <ul className="font-montserrat list-disc list-inside ml-4 mt-1 space-y-1">
                               {f.items.map((sub, j) => (
                                 <li key={j}>{sub}</li>
                               ))}

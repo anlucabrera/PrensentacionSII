@@ -25,7 +25,7 @@ export default function ModulesPage() {
       className="min-h-screen py-12"
       style={{ backgroundColor: '#2f7d6b' }}
     >
-      <h1 className="text-4xl font-heading text-mint text-center mb-10">
+      <h1 className="text-4xl font-heading text-mint text-center mb-10 font-permanent">
         Módulos
       </h1>
 
@@ -52,7 +52,7 @@ export default function ModulesPage() {
               />
             </div>
             <div className="p-4">
-              <h3 className="text-xl font-semibold mb-2 text-grayDark text-center font-heading">
+              <h3 className="text-xl font-semibold mb-2 text-grayDark text-center font-heading ">
                 {m.nombre}
               </h3>
             </div>
