@@ -45,6 +45,76 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
+      { id: "curriculim-vitae",    
+        titulo: "Curriculim Vitae",
+        descripcion:"Este submódulo proporciona al personal de la institución, las herramientas para integrar, actualizar, generar e imprimir su curriculum vitae. Puede subir sus documentos personales y los documentos que comprueben su formación académica, experiencia laboral, actualización profesional, reconocimientos obtenidos y en caso de que aplique desarrollos de software, innovaciones creadas e información relacionada con cuerpos académicos y/o trabajos personales con la educación basados en el formato de CONACYT.",
+        imagen:"/Datos.png",
+        features: [
+          "Datos personales",
+          "Educacion",
+          "Habilidades",
+          "Tecnologia",
+          "Premios",
+          "Produccion profesionals",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "cuestionario autodiagnostico",    
+        titulo: "Cuestionario Autodiagnostico",
+        descripcion:"Esta herramienta permite que el personal responda el Cuestionario de Autodiagnóstico el cual tiene como objetivo: recabar información para identificar el estado de vulnerabilidad existente en la Comunidad Universitaria y permita establecer acciones responsables para un retorno seguro a las actividades académicas prácticas.",
+        imagen:"/Datos.png",
+        features: [
+          "Cuestionario autodiagnostico",
+          "Seguimiento de Cuestionario de Autodiagnóstico - Trabajador",
+          "Seguimiento de Cuestionario de Autodiagnóstico - Estudiante",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "entradas y salidas",    
+        titulo: "Entradas y Salidas",
+        descripcion:"Esta herramienta permite el registro de ingreso y salida de los trabajadores por acceso peatonal y/o vehicular, el personal de vigilancia registrará el resultado de la toma de temperatura y síntomas presentados. También se registrarán las salidas intermedias y/o salidas con pase El Departamento de Personal pueden generar y descargar reportes quincenales o por periodo determinado.",
+        imagen:"/Datos.png",
+        features: [
+          "Control de acceso e instrumento de identificación de síntomas",
+          "Consulta de registros de entradas y salidas",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "justificacion-incidencias",    
+        titulo: "Justificacion Incidencias",
+        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+        imagen:"/Datos.png",
+        features: [
+          "Incidencias",
+          "Incapasidad",
+          "Cuidados",
+          "Actividades remotas",
+          "Validacion incidencias jefe inmediato y departamento de personal",
+          "Reportes de incidencias",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "funciones-y-orgnigramas",    
+        titulo: "Funciones y Orgnigramas",
+        descripcion:"El Departamento de Personal puede administrar (registrar, editar, eliminar y consultar) las funciones generales y específicas por puesto. Todo el personal que labora en la institución puede consultar sus funciones y la estructura orgánica de la universidad.",
+        imagen:"/Datos.png",
+        features: [
+          "Administración de funciones",
+          "Consulta de funciones",
+          "Organigrama operativo",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
     ]
   },
   {
