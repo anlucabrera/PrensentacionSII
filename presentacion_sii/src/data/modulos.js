@@ -527,12 +527,99 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "suspencion-de-cuentas", titulo: "Suspencion de Cuentas",
+      { id: "suspencion-de-cuentas", 
+        titulo: "Suspencion de Cuentas",
         descripcion:"La herramienta permite que el personal del Departamento de Servicios Escolares suspenda la cuenta de un estudiante para ingresar al sistema, la cual puede reactivar en cualquier momento. El registro requiere indicar el motivo y las observaciones de la suspensión. Por ejemplo: pendiente de entregar un documento, no ha realizado el examen institucional, etc.",
         imagen:"/Datos.png",
         features: [
           "Suspensión de cuentas de los  estudiantes - Departamento de Servicios Escolares",
           "Listado de estudiantes con cuenta suspendida - Dirección de Área Académica y Tutor.",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "cédula-de-identificación", 
+        titulo: "Cédula de Identificació",
+        descripcion:"Contiene datos personales y académicos de cada estudiante activo en la institución, que pueden ser consultados y retroalimentados por diferentes áreas, de acuerdo con los eventos que suceden a lo largo de su trayectoria escolar.",
+        imagen:"/Datos.png",
+        features: [
+          "Consulta de cédula de identificación (Tutor, Área de Psicopedagogía y Departamento de Servicios Escolares)",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "perfil-del-estudiante", 
+        titulo: "Perfil del Estudiante",
+        descripcion:"Es un conjunto de herramientas que permite a las y los estudiantes realizar tareas importantes como: consultar sus calificaciones, visualizar y actualizar sus datos personales y cambio de credenciales de acceso. De igual manera permite a los tutores y al Área de Psicopedagogía poder consultar información a fin de mantener un buen seguimiento de cada estudiante.",
+        imagen:"/Datos.png",
+        features: [
+          "Actualizar información",
+          "Consulta de calificaciones",
+          "Cambio de contraseña"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "seguro-facultativo", 
+        titulo: "Seguro Facultativo",
+        descripcion:"Permite que el estudiante registre su seguro facultativo y cargue los documentos oficiales del IMSS. El área o personal asignado para el seguimiento puede registrar, consultar y/o validar la información del estudiante. También podrá bloquear el acceso al sistema de los estudiantes que no tengan validado su registro.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro y consulta de seguro facultativo",
+          "Validación, consulta y descarga de registros de Seguros Facultativos",
+          "Consulta y descarga de Seguro Facultativo",
+          "Bloqueo de cuentas por Seguro Facultativo sin validar"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "expediente-clínico", 
+        titulo: "Expediente Clínico",
+        descripcion:"A través de esta herramienta se crea el expediente clínico de los estudiantes y del personal de la universidad, así como el registro de antecedentes heredo familiares, signos vitales y consultas médicas a las que acuda. Enfermería puede consultar y descargar un concentrado de expedientes registrados, así como generar el expediente individual en un archivo PDF .",
+        imagen:"/Datos.png",
+        features: [
+          "Expediente de estudiantes",
+          "Expediente de trabajadores",
+          "Reportes",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+       { id: "reportes-académicos", 
+        titulo: "Reportes Académicos",
+        descripcion:"Este submódulo permite que las Direcciones de Carrera den seguimiento en tiempo real a los eventos escolares de planeación docente y consultar estudiantes con situación irregular; así mismo, los Departamento de Servicios Escolares e Información y Estadística pueden consultar y descargar reportes de matrícula, aprovechamiento escolar, reprobación y deserción.",
+        imagen:"/Datos.png",
+        features: [
+          "Estudiantes irregulares",
+          "Planeación docente",
+          "Aprovechamiento escolar",
+          "Aprovechamiento escolar por estudiante",
+          "Reprobación por asignatura",
+          "Matrícula activa",
+          "Matrícula inicial",
+          "Distribución de matrícula",
+          "Deserción académica",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+       { id: "servicios-bibliotecarios", 
+        titulo: "Servicios Bibliotecarios",
+        descripcion:"La herramienta permite la administración del material bibliográfico y equipos portátiles disponibles en la biblioteca. Se registran los accesos de los estudiantes a las instalaciones de manera individual o grupal a través de la lectura del código de barras de su credencial estudiantil, también se gestionan los préstamos de equipos.  ",
+        imagen:"/Datos.png",
+        features: [
+          "Gestión de acceso (usuarios)",
+          "Registro de revistas, tesinas y libros",
+          "Registro de equipos portátiles",
+          "Préstamo de equipos",
+          "Gestión de accesos a biblioteca",
+          "Acceso a biblioteca",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
