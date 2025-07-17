@@ -102,14 +102,58 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "funciones-y-orgnigramas",    
-        titulo: "Funciones y Orgnigramas",
+      { id: "funciones-y-organigramas",    
+        titulo: "Funciones y Organigramas",
         descripcion:"El Departamento de Personal puede administrar (registrar, editar, eliminar y consultar) las funciones generales y específicas por puesto. Todo el personal que labora en la institución puede consultar sus funciones y la estructura orgánica de la universidad.",
         imagen:"/Datos.png",
         features: [
           "Administración de funciones",
           "Consulta de funciones",
           "Organigrama operativo",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "herramientas-para-directivos",    
+        titulo: "Herramientas para Directivos",
+        descripcion:"Permite a las y los directivos de las áreas, consultar información de su personal subordinado, tal como: curriculum vitae, datos personales, funciones, experiencia docente, historial de registro de incidencias y de avance de registro de curriculum vitae.",
+        imagen:"/Datos.png",
+        features: [
+          "Perfil de subordinados(as)",
+          "Reporte de registros",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "evaluaciones-a-personal",    
+        titulo: "Evaluaciones a Personal",
+        descripcion:"A través de estas herramientas se aplican cuestionarios con el objetivo de evaluar el desempeño laboral, habilidades, clima laboral del personal administrativo y docente de la institución.",
+        imagen:"/Datos.png",
+        features: [
+          "Evaluación y seguimiento clima laboral",
+          "Evaluación y seguimiento evaluación al desempeño personal",
+          "Evaluación y seguimiento evaluación personal 360°",
+          "Evaluación y seguimiento evaluación entre pares académicos",
+          "Evaluación conocimiento código de ética y conducta",
+          "Evaluación desempeño ambiental",
+          "Nominación y Elección miembros C.E.P.C.I",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "reportes-personal-activo",    
+        titulo: "Reportes Personal Activo",
+        descripcion:"A través de esta herramienta se puede consultar y descargar un listado de información, concentrados por edad, nivel educativo y antigüedad del personal activo. Los concentrados se generan por categoría oficial (profesor por asignatura, profesores de tiempo completo y personal administrativo), parámetro de filtro, total de mujeres y hombres.",
+        imagen:"/Datos.png",
+        features: [
+          "Listado de personal activo",
+          "Concentrado por edad",
+          "Concentrado por nivel educativo",
+          "4. Concentrado por antigüedad",
+          "Descarga masiva de fotografías en un archivo Zip.",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
@@ -183,7 +227,7 @@ const modulos = [
     imagen: "/control-escolar-2v2.JPG",
     herramientas: [
       // Ejemplo de 40 herramientas, aquí sólo pongo 5
-      { id: "ce-001",
+      { id: "planes-de-estudio",
         titulo: "Planes de estudio",
         descripcion:"Este submódulo proporciona las herramientas para que las Direcciones de Carrera registren los Planes de Estudio de los Programas Educativos que pertenecen a su área académica permitiendo su alineación a los Atributos de Egreso, Indicadores, Objetivos Educacionales, Criterios y Niveles de Desempeño.",
         imagen:"/Datos.png",
@@ -199,7 +243,7 @@ const modulos = [
           "/Datos.png", "/image.png"
         ], 
       },
-      { id: "ce-002",
+      { id: "administración-de-catálogos",
         titulo: "Administración de catálogos",
         descripcion:"Este submódulo permite que el Departamento de Servicios Escolares administre (registre, actualice, active/desactive o elimine) opciones de los catálogos como: ciclos y periodos escolares, generaciones, tipos de aspirante y estudiante, tipos y causas de baja, categorización de bajas, tipos de beca, datos del proceso de admisión, documentación para procesos escolares, justificaciones para aperturas extemporáneas, evidencias e instrumentos de evaluación por categoría para planeación cuatrimestral.",
         imagen:"/Datos.png",
@@ -211,13 +255,14 @@ const modulos = [
           "Becas",
           "Datos de admicion",
           "Documentos de procesos",
-          "Justificaciones aperturas extemporaneas"
+          "Justificaciones aperturas extemporaneas",
+          "Categorías, evidencias e instrumentos de evaluación",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ], 
       },
-      { id: "ce-003", 
+      { id: "eventos-escolares", 
         titulo: "Eventos Escolares",
         descripcion:"Este submódulo proporciona las herramientas para que el Departamento de Servicios Escolares registre los eventos escolares de inicio y fin de un periodo escolar, además pueden registrar aperturas extemporáneas por área o personal, según corresponda.",
         imagen:"/Datos.png",
@@ -229,7 +274,8 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-004", titulo: "Gestion de grupos",
+      { id: "gestion-de-grupos", 
+        titulo: "Gestion de Grupos",
         descripcion:"Este conjunto de herramientas permite que el Departamento de Servicios Escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un periodo escolar; posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo por parte de Dirección de Carrera. Una vez que el proceso de inscripción finaliza el Director de Carrera tiene la opción de realizar una fusión de grupos, es decir, cambiar de grupo a uno o más estudiantes, según se requiera.",
         imagen:"/Datos.png",
         features: [
@@ -241,7 +287,25 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-005", titulo: "Inscripcion a Ing o Lic",
+      { id: "proceso-de-inscripcion", 
+        titulo: "Proceso de Inscripcion",
+        descripcion:"Este módulo permite dar seguimiento a las y los aspirantes en ingresar a la universidad, desde el registro de su ficha de admisión  hasta su inscripción. Permite a las y los aspirantes registrar sus datos  para obtener su ficha, descargarla y conocer su estatus, así como subir los documentos necesarios para su inscripción o bien agendar una cita para acudir a la universidad y entregarlos. Además el área  encargada del proceso puede realizar la validación e inscripción  de las y los aspirantes, y puede consultar  la información  en tiempo real.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de ficha aspirante",
+          "Validación de ficha de admisión",
+          "Carga de documentos",
+          "Consulta de documentos",
+          "Inscripción",
+          "Reporte de aspirantes / estudiantes",
+          "Generación de cita de aspirantes"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "inscripcion-a-ing-o-lic", 
+        titulo: "Inscripcion a Ing o Lic",
         descripcion:"Este módulo permite a estudiantes egresados de T. S. U. realicen el registro de ficha de inscripción a nivel Ingeniería o Licenciatura. El Departamento de Servicios inscribe a los estudiantes en el grupo del programa educativo correspondiente. Para los estudiantes provenientes de otra UT o egresados de generaciones anteriores se habilita la carga de calificaciones para la generación de historial académico y/o certificado de estudios.",
         imagen:"/Datos.png",
         features: [
@@ -258,273 +322,217 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-006", titulo: "Gestion de grupos",
-        descripcion:"Este conjunto de herramientas permite que el Departamento de Servicios Escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un periodo escolar; posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo por parte de Dirección de Carrera. Una vez que el proceso de inscripción finaliza el Director de Carrera tiene la opción de realizar una fusión de grupos, es decir, cambiar de grupo a uno o más estudiantes, según se requiera.",
+      { id: "reinscripción-autónoma", 
+        titulo: "Reinscripción Autónoma",
+        descripcion:"Automatiza el proceso de reinscripción de estudiantes, una vez acreditadas todas sus materias del cuatrimestre anterior. Permite a las y los estudiantes conocer su nuevo grupo, materias y docentes que le impartirán clases, así como realizar la reinscripción de manera fácil y segura. De igual manera le permite al Departamento de Servicios Escolares reinscribir directamente a la o el estudiante que no lo haya realizado en tiempo y forma, consulta en tiempo real los reinscritos y la situación académica de los faltantes, para la toma de decisiones.",
         imagen:"/Datos.png",
         features: [
-          "Generacion de grupos",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Reinscripción autonóma",
+          "Seguimiento de reinscripción autonóma",
+          "Reinscripciónes",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-008", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "reincorporaciones", 
+        titulo: "Reincorporaciones",
+        descripcion:"Permite a un estudiante proveniente de otra universidad o generación incorporarse a la universidad, al cuatrimestre por iniciar. Estas herramientas facilitan al Departamento de Servicios Escolares el proceso de reincorporación y automatizan el registro de los datos y calificaciones de cada estudiante. En caso de que no se cuente con el historial académico del estudiante o bien aplique una revalidación de materias, se permite el registro por parte del Departamento de Servicios Escolares o Dirección de Carrera, según corresponda el proceso.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Reincorporación",
+          "Equivalencias",
+          "Registro de calificaiones",
+          "Reportes",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-009", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "credencialización", 
+        titulo: "Credencialización",
+        descripcion:"Le facilita al personal del Departamento de Servicios Escolares generar la credencial de las y los estudiantes para su impresión y entrega.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Generación de credencial",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-010", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "estudiantes-servicio-social", 
+        titulo: "Estudiantes Servicio Social",
+        descripcion:"A través de este apartado se realiza el registro y actualización de los datos personales y de contacto de un estudiante que realizará su servicio social en la institución, permite la generación de una credencial con la que podrá identificarse e ingresar a la universidad.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Registro de estudiante de servicio social ",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-011", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "estudiantes-movilidad", 
+        titulo: "Estudiantes Movilidad",
+        descripcion:"A través de este apartado se realiza el registro y actualización de los datos personales y de movilidad de un estudiante proveniente de otra institución del mismo país o del extranjero, permite la carga de los archivos de fotografía y firma para generar una credencial con la que podrá identificarse e ingresar a la universidad.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Registro de estudiantes de movilidad",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-012", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "planeación-cuatrimestral", 
+        titulo: "Planeación Cuatrimestral",
+        descripcion:"A través de este submódulo las Direcciones de Carrera asignarán la carga académica del cuatrimestre al personal docente a su cargo y registrarán evidencias e instrumentos de evaluación por categoría, como parte de una planeación sugerida; posteriormente, el personal docente definirá la fecha de inicio, fin y valor porcentual de cada unidad y podrá aplicar más evidencias e instrumentos. Una vez que concluya podrá imprimir o generar un documento .pdf, para finalizar Dirección de Carrera deberá validar la planeación que habilitará el registro de calificaciones.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Registro de evidencias e instrumentos de evaluación.",
+          "Asignación de carga académica",
+          "Configuración unidad materia",
+          "Asignación de evidencias e instrumentos de evaluación.",
+          "Validación planeación cuatrimestral"-
+          "Imprimir planeación cuatrimestral",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-013", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "registro-de-calificaciones", 
+        titulo: "Registro de Calificaciones",
+        descripcion:"A través de las herramientas que integran el submódulo el personal docente puede realizar la captura de calificaciones ordinarias, tarea integradora (en caso de que aplique), resultados de nivelación final, solicitar apertura extemporánea de registro de calificaciones, consultar las calificaciones y su avance programático. El docente que sea tutor puede consultar el concentrado de calificaciones de su grupo tutorado y generar el acta final de calificaciones que se entrega al Departamento de Servicios Escolares.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Calificaciones ordinarias",
+          "Tarea integradora / Nivelación final",
+          "Solicitud de apertura extemporánea grupal o por estudiante",
+          "Validación de apertura extemporánea",
+          "Apertura extemporánea grupal o por estudiante",
+          "Consulta de calificaciones",
+          "Concentrado de calificaciones",
+          "Avance programático",
+          "Acta final"
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-014", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "asesorias-y-tutorías", 
+        titulo: "Asesorias y Tutorías",
+        descripcion:"Este conjunto de herramientas permite dar un seguimiento a las asesorías y tutorías. En este módulo se registran, consulta y da seguimiento a las tutorías o asesorías individuales o grupales, así como al plan de acción tutorial. Las y los estudiantes pueden firmar de manera electrónica las tutorías y retroalimentar los acuerdos de las mismas.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Registro de Asesorías",
+          "Registro de Asesorías  Generales",
+          "Registro de Plantillas  de Plan  de Acción Tutorial",
+          "Registro de Plan de Acción Tutorial",
+          "Validación de  Plan Acción Tutorial",
+          "Seguimiento de Plan Acción Tutorial",
+          "Consulta de Plan Acción Tutorial",
+          "Tutorías Grupales y Detección de Casos Críticos",
+          "Tutoría Individual y Seguimiento a Casos Críticos",
+          "Seguimiento Especialista Caso Crítico",
+          "Firma de Tutorías Grupales",
+          "Consulta de Casos Críticos",
+          "Seguimiento a Tutorías y Asesorías (Concentrados cuatrimestrales, Consulta Mensual y Cuatrimestral)",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-015", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "asistencias-universidad", 
+        titulo: "Asistencias Universidad",
+        descripcion:"Esta herramienta permite el registro de ingreso y salida de los estudiantes a la universidad a través de la lectura del código de barras de sus credenciales en los equipos de cómputo localizados en el acceso peatonal y vehicular, el personal de vigilancia registra el resultado de la toma de temperatura y síntomas presentados por el estudiante. Las Direcciones de Carrera pueden generar y descargar reportes diarios o semanales por programa educativo y cuatrimestre.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Control de acceso e instrumento de identificación de síntomas",
+          "Consulta de asistencias a la universidad",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-016", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "asistencias-clases", titulo: "Asistencias Clases",
+        descripcion:"El personal docente realiza el pase de lista de las sesiones de clase por materia, da seguimiento y tiene la opción de cambiar un registro de asistencia por inasistencia o viceversa. El docente que sea tutor puede consultar el concentrado de asistencias de las materias del grupo tutorado.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Lista de asistencia",
+          "Seguimiento pase de lista docente",
+          "Concentrado de asistencias",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-017", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "bajas", titulo: "Bajas",
+        descripcion:"El personal docente tramita las bajas de su grupo tutorado, Dirección de Área Académica validará el registro para que el Departamento de Servicios Escolares realice la validación final que cambiará la situación académica de la o el estudiante. El Departamento de Servicios Escolares puede registrar bajas solicitadas directamente por la o el estudiante. El Área de Psicopedagogía podrá emitir el dictamen correspondiente, una vez que entreviste a la o el estudiante. Las áreas involucradas podrán consultar los reportes de baja por categoría, tipo y causa. ",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Tramitar Baja",
+          "Dictamen baja",
+          "Validación Baja",
+          "Registrar bajas",
+          "Reporte de bajas",
+          "Concentrado de bajas",
+          "Eliminar inscripción activa",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-018", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "análisis-de-logros-de-atributos", 
+        titulo: "Análisis de Logros de Atributos",
+        descripcion:"Este módulo contiene herramientas que permiten al Personal Docente y Directores de Carrera mantener un mejor control sobre los resultados obtenidos por los estudiantes, mediante el registro de calificaciones, en comparación con las metas determinadas por el plan de estudio. Estas herramientas presentan la información de manera gráfica, para una mayor comprensión, y , de igual manera, permite el registro de acciones que ayuden a obtener un mayor cumplimiento por unidad y por materia.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Consulta",
+          "Registro de acciones de mejora",
+          "Registro de análisis final de logro",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-019", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "historila-de-movimientos", 
+        titulo: "Historila de Movimientos",
+        descripcion:"El Departamento de Servicios Escolares puede consultar el historial de movimientos de un estudiante, en relación con su: situación académica, grupo, programa educativo, el concentrado de movimientos de inscripciones, reinscripciones y baja en caso de que aplique.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Historial de movimientos estudiante",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-020", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "préstamo-de-documentos", 
+        titulo: "Préstamo de Documentos",
+        descripcion:"A través de este herramienta el Departamento de Servicios Escolares puede registrar préstamos de documentación original a los estudiantes, lo que le permite tener un mejor control del archivo que tiene bajo resguardo del estudiante y los préstamos realizados.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Préstamo de documentos",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-021", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "documentos-oficiales", 
+        titulo: "Documentos Oficiales",
+        descripcion:"Este submódulo proporciona las herramientas para que el Departamento de Servicios Escolares cargue la documentación oficial del expediente electrónico de inscripción de los y las estudiantes para fines de auditoría de matrícula, los y las estudiantes pueden consultar los documentos que se han registrado.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Registro de documentos oficiales",
+          "Consulta de documentos oficiales",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "ce-022", titulo: "Justificacion de Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+      { id: "suspencion-de-cuentas", titulo: "Suspencion de Cuentas",
+        descripcion:"La herramienta permite que el personal del Departamento de Servicios Escolares suspenda la cuenta de un estudiante para ingresar al sistema, la cual puede reactivar en cualquier momento. El registro requiere indicar el motivo y las observaciones de la suspensión. Por ejemplo: pendiente de entregar un documento, no ha realizado el examen institucional, etc.",
         imagen:"/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
-          "Carga de documentos",
-          "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Suspensión de cuentas de los  estudiantes - Departamento de Servicios Escolares",
+          "Listado de estudiantes con cuenta suspendida - Dirección de Área Académica y Tutor.",
         ],
         imagenes: [
           "/Datos.png", "/image.png"
@@ -584,7 +592,7 @@ const modulos = [
     descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del programa operativo anual. Brinda las herramientas para gestionar los módulos que tendrá habilitadas las áreas y/o usuarios, cambiar de mes el registro en caso de ser requerido.",
     imagen: "/mod-registro4.jpg",
     herramientas: [
-      { id: "Eventos de registro", 
+      { id: "eventos-de-registro", 
         titulo: "Eventos De Registro",
         descripcion:"Esta herramienta permite que el área encargada de evaluar el Programa Anual de Trabajo administre los eventos de registro en los módulo de información, puede dar de alta los eventos de cada ejercicio fiscal y actualizar las fechas de inicio y/o fin según se requiera.",
         imagen:"/Datos.png",
@@ -595,12 +603,49 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      { id: "Gestion de usuarios", 
-        titulo: "Gestion De Usuarios",
+      { id: "gestion-de-usuarios", 
+        titulo: "Gestion de Usuarios",
         descripcion:"A través de este submódulo el área encargada de evaluar el Programa Operativo Anual y usuarios administradores del sistema, habilitan o deshabilitan el acceso a los usuarios a los módulos de información por tipo de registro y/o seguimiento, además de consultar una lista de módulos que tiene asignados un usuario en específico. ",
         imagen:"/Datos.png",
         features: [
           "Gestion de usuarios de modulos de registro",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "gestion-de-modulos", 
+        titulo: "Gestion de Modulos",
+        descripcion:"Este submódulo permite que el área encargada de evaluar el Programa Operativo Anual y los usuarios administradores del sistema, cambian de mes la información registrada en caso de que se haya registrado en el mes incorrecto.",
+        imagen:"/Datos.png",
+        features: [
+          "Gestión de módulos de registro",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "modulos-de-registro", 
+        titulo: "modulos de Registro",
+        descripcion:"Este submódulo brinda las herramientas para el registro en los módulos de información, se descarga y llena una plantilla en Excel por registro, el archivo se carga a la plataforma para guardar los datos y una vez que se guarda se suben las evidencias correspondiente, posteriormente el registro se puede alinear a una actividad registrada en el Programa Operativo Anual, en caso de que se haya considerado. Se puede consultar información registrada en otros ejercicios fiscales y meses.",
+        imagen:"/Datos.png",
+        features: [
+          "Descargar plantilla",
+          "Cargar archivo",
+          "3Cargar evidencia",
+          "Alineación con POA",
+          "Consultar información",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "repositorio-de-archivos", 
+        titulo: "Repositorio de Archivos",
+        descripcion:"Esta herramienta brinda a las áreas de la institución contar con un respaldo de los archivos de Excel que carga en los registros de información, los cuales se encuentran ordenados por ejercicio fiscal, mes y tipo de registro, los cuales pueden descargar en caso de que hayan extraviado o eliminado por error o perdido por problemas en su equipo de cómputo.",
+        imagen:"/Datos.png",
+        features: [
+          "Descargar archivos",
         ],
         imagenes: [
           "/Datos.png", "/image.png"

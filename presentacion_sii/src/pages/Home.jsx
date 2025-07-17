@@ -192,7 +192,6 @@ export default function Home() {
                 </motion.h2>
 
                 <motion.p
-
                   className="font-montserrat text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-[clamp(1rem,3vw,5rem)]"
                   custom={1}
                   variants={textVariants}
