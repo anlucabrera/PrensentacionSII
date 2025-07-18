@@ -184,7 +184,7 @@ export default function Home() {
               {/* Texto & Botón */}
               <div className="relative inset-0 flex-1 flex flex-col justify-start md:justify-center items-center px-4 md:px-36 py-6">
                 <motion.h2
-                  className="font-edutas font-semibold  text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,5vw,10rem)]"
+                  className="font-playpen font-extrabold  text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,5vw,10rem)]"
                   custom={0}
                   variants={textVariants}
                 >

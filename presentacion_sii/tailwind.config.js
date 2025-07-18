@@ -38,7 +38,8 @@
         kalam: ['"Kalam"', 'cursive'],
         caveat:['Caveat Brush', 'cursive'],  
         playpen: ['"Playpen Sans"', 'cursive'],   
-        edutas:['Edu TAS Beginner', 'cursive'] 
+        edutas:['Edu TAS Beginner', 'cursive'], 
+        alkatra:['Alkatra','cursive']
       }
      },
    },
