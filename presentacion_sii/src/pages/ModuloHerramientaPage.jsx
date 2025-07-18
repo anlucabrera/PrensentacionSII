@@ -51,27 +51,39 @@ export default function ModuloHerramientaPage() {
     >
 
       {/* Sidebar */}
-      <motion.aside
+     <motion.aside
         initial={{ x: -300 }}
         animate={{ x: isSidebarOpen ? 0 : -300 }}
         transition={{ type: "spring", stiffness: 200, damping: 25 }}
-        className="fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col p-6"
+        className="fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col sm:p-8 p-4"
       >
-        <motion.button
-          onClick={toggleSidebar}
-          className="sm:hidden absolute top-4 right-4 p-2 bg-[#A7C957] text-[#386641] rounded-md shadow"
-          whileHover={{ rotate: 90 }}
-        >
-          ✕
-        </motion.button>
-        <motion.h2
-          className="text-2xl font-bold text-white mb-4 font-permanent"
-          initial={{ opacity: 0, y: -10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-        >
-          {nombre}
-        </motion.h2>
+        {/* Contenedor del título y botón */}
+        <div className="flex items-center justify-between mb-4">
+          <motion.h2
+            className="text-2xl font-bold text-white font-permanent"
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+          >
+            {nombre}
+          </motion.h2>
+
+          <motion.button
+            onClick={toggleSidebar}
+            className="sm:hidden p-0 text-white rounded-md shadow hover:bg-[#d1e7a3] transition"
+            whileHover={{ rotate: 90 }}
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              className="w-9 h-9"
+              fill="white"
+            >
+              <path d="M19,2H5C2.243,2,0,4.243,0,7v10c0,2.757,2.243,5,5,5h14c2.757,0,5-2.243,5-5V7c0-2.757-2.243-5-5-5Zm-2.793,12.793c.391,.391,.391,1.023,0,1.414-.195,.195-.451,.293-.707,.293s-.512-.098-.707-.293l-2.793-2.793-2.793,2.793c-.195,.195-.451,.293-.707,.293s-.512-.098-.707-.293c-.391-.391-.391-1.023,0-1.414l2.793-2.793-2.793-2.793c-.391-.391-.391-1.023,0-1.414s1.023-.391,1.414,0l2.793,2.793,2.793-2.793c.391-.391,1.023-.391,1.414,0s.391,1.023,0,1.414l-2.793,2.793,2.793,2.793Z" />
+            </svg>
+          </motion.button>
+        </div>
+
         <motion.input
           type="text"
           placeholder="Buscar herramienta..."
@@ -141,17 +153,6 @@ export default function ModuloHerramientaPage() {
             >
               {/* Header */}
               <div className="bg-[#2f7d6b] w-full flex items-center justify-center sm:justify-center py-2 sm:py-4 px-6 relative">
-                {/* Botón menú solo en móvil */}
-                <button
-                  onClick={toggleSidebar}
-                  className="sm:hidden p-2 mr-4"
-                >
-                  <img
-                    src="/menu-hamburguesa.svg"
-                    alt="Menú"
-                    className="h-10 w-10"
-                  />
-                </button>
                 {/* Título */}
                 <motion.h1
                   className="text-3xl sm:text-4xl font-extrabold text-white text-center flex-1 font-permanent"
@@ -161,13 +162,27 @@ export default function ModuloHerramientaPage() {
                 >
                   {tool.titulo}
                 </motion.h1>
+                {/* Botón menú solo en móvil */}
+                <button onClick={toggleSidebar} className="sm:hidden p-1 mr-1">
+                  <motion.svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512"
+                    className="h-10 w-10 fill-current text-white transition-transform duration-200 hover:rotate-90 hover:scale-110"
+                    whileHover={{ rotate: 90, scale: 1.1 }}
+                    whileTap={{ scale: 0.9 }}
+                  >
+                    <g>
+                      <path d="M480,224H32c-17.673,0-32,14.327-32,32s14.327,32,32,32h448c17.673,0,32-14.327,32-32S497.673,224,480,224z" />
+                      <path d="M32,138.667h448c17.673,0,32-14.327,32-32s-14.327-32-32-32H32c-17.673,0-32,14.327-32,32S14.327,138.667,32,138.667z" />
+                      <path d="M480,373.333H32c-17.673,0-32,14.327-32,32s14.327,32,32,32h448c17.673,0,32-14.327,32-32S497.673,373.333,480,373.333z" />
+                    </g>
+                  </motion.svg>
+                </button>
               </div>
-
-
               {/* Body */}
-              <div className="p-6 overflow-y-auto flex flex-col space-y-6">
+              <div className="p-6 overflow-y-auto flex flex-col sm:space-y-6">
                 {/* Carousel */}
-                <div className="flex flex-col sm:flex-row justify-center items-center relative" style={{ minHeight: 300 }}>
+                <div className="flex flex-col sm:flex-row justify-center items-center relative" style={{ minHeight: 230 }}>
                   <AnimatePresence mode="wait">
                     <motion.img
                       key={currentImageIndex}
@@ -181,7 +196,7 @@ export default function ModuloHerramientaPage() {
                       onClick={() => setShowImageModal(true)}
                     />
                   </AnimatePresence>
-                  <div className="flex justify-center items-center gap-4 sm:gap-0 sm:block sm:absolute sm:inset-y-1/2 sm:left-2 sm:right-2"> 
+                  <div className="mt-12 sm:mt-0 flex justify-center items-center gap-4 sm:gap-0 sm:block sm:absolute top-1/2 left-2 right-2 -translate-y-1/2">
                     <button onClick={goToPrevImage} className="p-2 sm:absolute sm:left-2 sm:-translate-y-1/2">
                       <img src="/flecha-apunta-a-la-izquierda.png" alt="Anterior" className="h-10 w-10" />
                     </button>

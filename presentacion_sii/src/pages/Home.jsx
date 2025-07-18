@@ -182,9 +182,9 @@ export default function Home() {
               </div>
 
               {/* Texto & Botón */}
-              <div className="relative inset-0 flex-1 flex flex-col justify-start md:justify-center items-center px-4 md:px-12 py-6">
+              <div className="relative inset-0 flex-1 flex flex-col justify-start md:justify-center items-center px-4 md:px-36 py-6">
                 <motion.h2
-                  className="font-permanent text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,4vw,6rem)]"
+                  className="font-edutas font-semibold  text-center text-[clamp(1.75rem,5vw,3.5rem)] leading-tight text-white mb-[clamp(1rem,5vw,10rem)]"
                   custom={0}
                   variants={textVariants}
                 >
@@ -192,7 +192,7 @@ export default function Home() {
                 </motion.h2>
 
                 <motion.p
-                  className="font-montserrat text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-[clamp(1rem,3vw,5rem)]"
+                  className="font-montserrat text-[clamp(1rem,2.5vw,1.25rem)] leading-relaxed text-white text-justify mb-[clamp(1rem,5vw,10rem)]"
                   custom={1}
                   variants={textVariants}
                 >

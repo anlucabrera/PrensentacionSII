@@ -35,6 +35,10 @@
         bungee: ['Bungee', 'cursive'],
         indie: ['Indie Flower', 'cursive'],
         shadows: ['Shadows Into Light', 'cursive'],
+        kalam: ['"Kalam"', 'cursive'],
+        caveat:['Caveat Brush', 'cursive'],  
+        playpen: ['"Playpen Sans"', 'cursive'],   
+        edutas:['Edu TAS Beginner', 'cursive'] 
       }
      },
    },
