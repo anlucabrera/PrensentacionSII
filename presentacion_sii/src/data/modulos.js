@@ -240,7 +240,7 @@ const modulos = [
           "Niveles de desempeño"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Datos.png", "/image.png" , "/inicio.png", "/inicio_movil.png"
         ], 
       },
       { id: "administración-de-catálogos",

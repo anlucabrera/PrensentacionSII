@@ -182,43 +182,76 @@ export default function ModuloHerramientaPage() {
               {/* Body */}
               <div className="p-6 overflow-y-auto flex flex-col sm:space-y-6">
                 {/* Carousel */}
-                <div className="flex flex-col sm:flex-row justify-center items-center relative" style={{ minHeight: 230 }}>
-                  <AnimatePresence mode="wait">
-                    <motion.img
-                      key={currentImageIndex}
-                      src={tool.imagenes[currentImageIndex]}
-                      alt={tool.titulo}
-                      initial={{ opacity: 0, y: -10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: 10 }}
-                      transition={{ duration: 0.4 }}
-                      className="rounded-xl w-full max-w-sm sm:max-w-lg mx-auto h-auto shadow-lg cursor-zoom-in"
-                      onClick={() => setShowImageModal(true)}
-                    />
-                  </AnimatePresence>
-                  <div className="mt-12 sm:mt-0 flex justify-center items-center gap-4 sm:gap-0 sm:block sm:absolute top-1/2 left-2 right-2 -translate-y-1/2">
-                    <button onClick={goToPrevImage} className="p-2 sm:absolute sm:left-2 sm:-translate-y-1/2">
+                <div
+                  className="w-full max-w-3xl mx-auto my-4 flex flex-col items-center relative"
+                  style={{ minHeight: 230 }}
+                >
+                  {/* Imagen */}
+                  <div className="w-full flex justify-center items-center">
+                    <AnimatePresence mode="wait">
+                      <motion.img
+                        key={currentImageIndex}
+                        src={tool.imagenes[currentImageIndex]}
+                        alt={tool.titulo}
+                        initial={{ opacity: 0, y: -10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: 10 }}
+                        transition={{ duration: 0.4 }}
+                        className="rounded-xl w-full max-w-full sm:max-w-2xl h-auto max-h-64 sm:max-h-96 object-contain shadow-lg cursor-zoom-in"
+                        onClick={() => setShowImageModal(true)}
+                      />
+                    </AnimatePresence>
+                  </div>
+                  {/* Flechas debajo en móvil, a los lados en escritorio */}
+                  <div className="flex flex-row justify-center items-center mt-2 gap-4 sm:mt-0 sm:gap-0 sm:block">
+                    {/* Flecha izquierda */}
+                    <button
+                      onClick={goToPrevImage}
+                      className="p-2 sm:absolute sm:top-1/2 sm:left-0 sm:-translate-y-1/2"
+                      style={{ zIndex: 2 }}
+                    >
                       <img src="/flecha-apunta-a-la-izquierda.png" alt="Anterior" className="h-10 w-10" />
                     </button>
-                    <button onClick={goToNextImage} className="p-2 sm:absolute sm:right-2 sm:-translate-y-1/2">
+                    {/* Flecha derecha */}
+                    <button
+                      onClick={goToNextImage}
+                      className="p-2 sm:absolute sm:top-1/2 sm:right-0 sm:-translate-y-1/2"
+                      style={{ zIndex: 2 }}
+                    >
                       <img src="/flecha-apunta-a-la-derecha.png" alt="Siguiente" className="h-10 w-10" />
                     </button>
                   </div>
                 </div>
 
-                <motion.p className="font-montserrat text-gray-700 text-base sm:text-lg text-justify" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 0.4 }}>
+                <motion.p
+                  className="font-montserrat text-gray-700 text-base sm:text-lg text-justify mb-2 sm:mb-4"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 0.3, duration: 0.4 }}
+                >
                   {tool.descripcion}
                 </motion.p>
 
                 {/* Funciones */}
-                <motion.h3 className="font-permanent text-xl sm:text-2xl font-semibold text-[#6A994E] text-center" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4, duration: 0.4 }}>
+                <motion.h3
+                  className="font-permanent text-xl sm:text-2xl font-semibold text-[#6A994E] text-center mb-6 sm:mb-2 mt-6 sm:mt-6"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 0.4, duration: 0.4 }}
+                >
                   Funciones
                 </motion.h3>
-                <ol className="list-decimal list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4">
+                <ol className="list-decimal list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4 mb-10 sm:mb-6">
                   {tool.features.map((f, i) => (
-                    <motion.li key={i} className="break-inside-avoid" initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.5 + i * 0.05, duration: 0.3 }}>
+                    <motion.li
+                      key={i}
+                      className="break-inside-avoid"
+                      initial={{ opacity: 0, x: -10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.5 + i * 0.05, duration: 0.3 }}
+                    >
                       {typeof f === "object" ? (
-                        <> 
+                        <>
                           <span className="font-semibold">{f.title}:</span>
                           {Array.isArray(f.items) && f.items.length > 0 && (
                             <ul className="font-montserrat list-disc list-inside ml-4 mt-1 space-y-1">
@@ -226,7 +259,7 @@ export default function ModuloHerramientaPage() {
                                 <li key={j}>{sub}</li>
                               ))}
                             </ul>
-                          )} 
+                          )}
                         </>
                       ) : (
                         f

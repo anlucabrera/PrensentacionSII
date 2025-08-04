@@ -112,7 +112,8 @@ export default function Home() {
   if (end < total) pages.push('...', total);
 
   return (
-    <div className="w-full h-screen relative overflow-hidden font-montserrat">
+    <div className="w-full h-screen relative overflow-auto md:overflow-hidden font-montserrat"
+    style={{ background: slide.background }}>
       <AnimatePresence mode="wait">
         <motion.div
           key={slide.id}
@@ -157,8 +158,7 @@ export default function Home() {
 
             {/* Contenido */}
             <motion.div
-              className="relative w-full md:w-1/2 h-1/2 md:h-full overflow-auto flex flex-col"
-              style={{ background: slide.background }}
+              className="relative w-full md:w-1/2 h-1/2 md:h-full flex flex-col"
               variants={slideVariants}
             >
               {/* Desktop Logos */}
