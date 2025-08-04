@@ -259,7 +259,7 @@ const modulos = [
           "Categorías, evidencias e instrumentos de evaluación",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Datos.png"
         ], 
       },
       { id: "eventos-escolares", 

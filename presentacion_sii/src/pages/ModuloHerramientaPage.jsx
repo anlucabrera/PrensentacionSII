@@ -52,8 +52,8 @@ export default function ModuloHerramientaPage() {
 
       {/* Sidebar */}
      <motion.aside
-        initial={{ x: -300 }}
-        animate={{ x: isSidebarOpen ? 0 : -300 }}
+        initial={{ x: '-100%' }}
+        animate={{ x: isSidebarOpen ? 0 : '-100%' }}
         transition={{ type: "spring", stiffness: 200, damping: 25 }}
         className="fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col sm:p-8 p-4"
       >
@@ -203,24 +203,26 @@ export default function ModuloHerramientaPage() {
                     </AnimatePresence>
                   </div>
                   {/* Flechas debajo en móvil, a los lados en escritorio */}
-                  <div className="flex flex-row justify-center items-center mt-2 gap-4 sm:mt-0 sm:gap-0 sm:block">
-                    {/* Flecha izquierda */}
-                    <button
-                      onClick={goToPrevImage}
-                      className="p-2 sm:absolute sm:top-1/2 sm:left-0 sm:-translate-y-1/2"
-                      style={{ zIndex: 2 }}
-                    >
-                      <img src="/flecha-apunta-a-la-izquierda.png" alt="Anterior" className="h-10 w-10" />
-                    </button>
-                    {/* Flecha derecha */}
-                    <button
-                      onClick={goToNextImage}
-                      className="p-2 sm:absolute sm:top-1/2 sm:right-0 sm:-translate-y-1/2"
-                      style={{ zIndex: 2 }}
-                    >
-                      <img src="/flecha-apunta-a-la-derecha.png" alt="Siguiente" className="h-10 w-10" />
-                    </button>
-                  </div>
+                  {tool.imagenes.length > 1 && (
+                    <div className="flex flex-row justify-center items-center mt-2 gap-4 sm:mt-0 sm:gap-0 sm:block">
+                      {/* Flecha izquierda */}
+                      <button
+                        onClick={goToPrevImage}
+                        className="p-2 sm:absolute sm:top-1/2 sm:left-0 sm:-translate-y-1/2"
+                        style={{ zIndex: 2 }}
+                      >
+                        <img src="/flecha-apunta-a-la-izquierda.png" alt="Anterior" className="h-10 w-10" />
+                      </button>
+                      {/* Flecha derecha */}
+                      <button
+                        onClick={goToNextImage}
+                        className="p-2 sm:absolute sm:top-1/2 sm:right-0 sm:-translate-y-1/2"
+                        style={{ zIndex: 2 }}
+                      >
+                        <img src="/flecha-apunta-a-la-derecha.png" alt="Siguiente" className="h-10 w-10" />
+                      </button>
+                    </div>
+                  )}
                 </div>
 
                 <motion.p
