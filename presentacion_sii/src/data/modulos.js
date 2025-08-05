@@ -3,177 +3,198 @@
 const modulos = [
   {
     id: 0,
-    nombre: "Sistema Integral de Informacion",
+    nombre: "Sistema Integral de Información",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
     descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
-    imagen:"/SII(2).jpg",
+    imagen: "/SII(2).jpg",
     herramientas: []
   },
   {
     id: 1,
     nombre: "Capital Humano",
     background: "#2f7d6b",
-    descripcion: "Este módulo permite al Departamento de Personal, a través de un conjunto de herramientas administrar la plantilla laboral, además de la consulta e integración del curriculum vitae del personal de la institución.",
+    descripcion: "Este módulo permite al Departamento de Personal administrar la plantilla laboral, así como consultar e integrar el currículum vitae del personal de la institución.",
     imagen: "/Cap-Humano(1).jpg",
     herramientas: [
-      { id: "plantilla-personal", 
-        titulo: "Plantilla personal",
-        descripcion:"Este conjunto de herramientas permiten al Departamento de Personal administrar la plantilla laboral de la institución, áreas, categorías y fotografías del personal. Además valida incidencias, consulta curriculum vitae, beneficiario y contactos de emergencia registrados previamente por el personal que labora en la institución.",
-        imagen:"/Datos.png",
+      {
+        id: "plantilla-personal",
+        titulo: "Plantilla Personal",
+        descripcion: "Este conjunto de herramientas permite al Departamento de Personal administrar la plantilla laboral de la institución, las áreas, categorías y fotografías del personal. Además, valida incidencias, consulta currículum vitae, beneficiarios y contactos de emergencia registrados previamente por el personal que labora en la institución.",
+        imagen: "/Datos.png",
         features: [
           "Activo",
           "Altas y bajas",
           "Configuración",
           "Administración de incidencias",
-          "Beneficiarios y contacto de emergencia",
+          "Beneficiarios y contactos de emergencia",
           "Reporte de registros"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "perfil-personal",    
-        titulo: "Perfil del personal",
-        descripcion:"El personal que labora en la institución cuenta con las herramientas para consultar la información registrada en su perfil personal, la cual incluye datos personales y académicos, funciones, registro de contacto de emergencia, cambio de contraseña y accesos directos para otras herramientas. Para el personal que es o ha sido docente, se habilita un apartado en el que visualiza el historial de carga académica por periodo escolar.",
-        imagen:"/Datos.png",
+      {
+        id: "perfil-personal",
+        titulo: "Perfil del Personal",
+        descripcion: "El personal que labora en la institución cuenta con herramientas para consultar la información registrada en su perfil personal, la cual incluye datos personales y académicos, funciones, registro de contactos de emergencia, cambio de contraseña y accesos directos a otras herramientas. Para el personal que es o ha sido docente, se habilita un apartado en el que puede visualizar el historial de carga académica por período escolar.",
+        imagen: "/Datos.png",
         features: [
           "Ver datos personales",
           "Actualizar contactos de emergencia",
-          "Historial académico",
+          "Historial académico"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "curriculim-vitae",    
-        titulo: "Curriculim Vitae",
-        descripcion:"Este submódulo proporciona al personal de la institución, las herramientas para integrar, actualizar, generar e imprimir su curriculum vitae. Puede subir sus documentos personales y los documentos que comprueben su formación académica, experiencia laboral, actualización profesional, reconocimientos obtenidos y en caso de que aplique desarrollos de software, innovaciones creadas e información relacionada con cuerpos académicos y/o trabajos personales con la educación basados en el formato de CONACYT.",
-        imagen:"/Datos.png",
+      {
+        id: "curriculum-vitae",
+        titulo: "Currículum Vitae",
+        descripcion: "Este submódulo proporciona al personal de la institución las herramientas para integrar, actualizar, generar e imprimir su currículum vitae. Puede subir sus documentos personales y aquellos que comprueben su formación académica, experiencia laboral, actualización profesional y reconocimientos obtenidos; además, en caso de que aplique, desarrollos de software, innovaciones creadas e información relacionada con cuerpos académicos y/o trabajos personales con base en el formato de CONACYT.",
+        imagen: "/Datos.png",
         features: [
           "Datos personales",
-          "Educacion",
+          "Educación",
           "Habilidades",
-          "Tecnologia",
+          "Tecnología",
           "Premios",
-          "Produccion profesionals",
+          "Producción profesional"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "cuestionario autodiagnostico",    
-        titulo: "Cuestionario Autodiagnostico",
-        descripcion:"Esta herramienta permite que el personal responda el Cuestionario de Autodiagnóstico el cual tiene como objetivo: recabar información para identificar el estado de vulnerabilidad existente en la Comunidad Universitaria y permita establecer acciones responsables para un retorno seguro a las actividades académicas prácticas.",
-        imagen:"/Datos.png",
+      {
+        id: "cuestionario-autodiagnostico",
+        titulo: "Cuestionario Autodiagnóstico",
+        descripcion: "Esta herramienta permite que el personal responda el cuestionario de autodiagnóstico, cuyo objetivo es recabar información para identificar el estado de vulnerabilidad existente en la comunidad universitaria y establecer acciones responsables para un retorno seguro a las actividades académicas prácticas.",
+        imagen: "/Datos.png",
         features: [
-          "Cuestionario autodiagnostico",
-          "Seguimiento de Cuestionario de Autodiagnóstico - Trabajador",
-          "Seguimiento de Cuestionario de Autodiagnóstico - Estudiante",
+          "Cuestionario de autodiagnóstico",
+          "Seguimiento de cuestionario de autodiagnóstico - trabajador",
+          "Seguimiento de cuestionario de autodiagnóstico - estudiante"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "entradas y salidas",    
+      {
+        id: "entradas-y-salidas",
         titulo: "Entradas y Salidas",
-        descripcion:"Esta herramienta permite el registro de ingreso y salida de los trabajadores por acceso peatonal y/o vehicular, el personal de vigilancia registrará el resultado de la toma de temperatura y síntomas presentados. También se registrarán las salidas intermedias y/o salidas con pase El Departamento de Personal pueden generar y descargar reportes quincenales o por periodo determinado.",
-        imagen:"/Datos.png",
+        descripcion: "Esta herramienta permite el registro de ingreso y salida de los trabajadores por acceso peatonal y/o vehicular. El personal de vigilancia registrará el resultado de la toma de temperatura y los síntomas presentados. También se registrarán las salidas intermedias y las salidas con pase. El Departamento de Personal puede generar y descargar reportes quincenales o por período determinado.",
+        imagen: "/Datos.png",
         features: [
-          "Control de acceso e instrumento de identificación de síntomas",
-          "Consulta de registros de entradas y salidas",
+          "Control de acceso e identificación de síntomas",
+          "Consulta de registros de entradas y salidas"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "justificacion-incidencias",    
-        titulo: "Justificacion Incidencias",
-        descripcion:"El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida, anticipada, omisión de registro de entrada o salida) y carga de evidencia en aso de que cuente con incapacidad médica o permiso de cuidados otorgados por ISSSTEP. Además del registro de actividades remotas realizadas mediante home office, en caso de que sea requerido. Posteriormente, serán validas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
-        imagen:"/Datos.png",
+      {
+        id: "justificacion-incidencias",
+        titulo: "Justificación de Incidencias",
+        descripcion: "El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida anticipada, omisión de registro de entrada o salida) y con la opción de cargar evidencia en caso de contar con incapacidad médica o permiso de cuidados otorgado por ISSSTEP. Además, permite el registro de actividades remotas realizadas mediante home office, en caso de ser requerido. Posteriormente, las incidencias serán validadas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
+        imagen: "/Datos.png",
         features: [
           "Incidencias",
-          "Incapasidad",
+          "Incapacidad",
           "Cuidados",
           "Actividades remotas",
-          "Validacion incidencias jefe inmediato y departamento de personal",
-          "Reportes de incidencias",
+          "Validación de incidencias (jefe inmediato y Departamento de Personal)",
+          "Reportes de incidencias"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "funciones-y-organigramas",    
+      {
+        id: "funciones-y-organigramas",
         titulo: "Funciones y Organigramas",
-        descripcion:"El Departamento de Personal puede administrar (registrar, editar, eliminar y consultar) las funciones generales y específicas por puesto. Todo el personal que labora en la institución puede consultar sus funciones y la estructura orgánica de la universidad.",
-        imagen:"/Datos.png",
+        descripcion: "El Departamento de Personal puede administrar (registrar, editar, eliminar y consultar) las funciones generales y específicas por puesto. Todo el personal que labora en la institución puede consultar sus funciones y la estructura orgánica de la universidad.",
+        imagen: "/Datos.png",
         features: [
           "Administración de funciones",
           "Consulta de funciones",
-          "Organigrama operativo",
+          "Organigrama operativo"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "herramientas-para-directivos",    
+      {
+        id: "herramientas-para-directivos",
         titulo: "Herramientas para Directivos",
-        descripcion:"Permite a las y los directivos de las áreas, consultar información de su personal subordinado, tal como: curriculum vitae, datos personales, funciones, experiencia docente, historial de registro de incidencias y de avance de registro de curriculum vitae.",
-        imagen:"/Datos.png",
+        descripcion: "Permite a las y los directivos de las áreas consultar información de su personal subordinado, tal como currículum vitae, datos personales, funciones, experiencia docente, historial de registro de incidencias y avance en el registro de currículum vitae.",
+        imagen: "/Datos.png",
         features: [
           "Perfil de subordinados(as)",
-          "Reporte de registros",
+          "Reporte de registros"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "evaluaciones-a-personal",    
-        titulo: "Evaluaciones a Personal",
-        descripcion:"A través de estas herramientas se aplican cuestionarios con el objetivo de evaluar el desempeño laboral, habilidades, clima laboral del personal administrativo y docente de la institución.",
-        imagen:"/Datos.png",
+      {
+        id: "evaluaciones-a-personal",
+        titulo: "Evaluaciones al Personal",
+        descripcion: "A través de estas herramientas se aplican cuestionarios con el objetivo de evaluar el desempeño laboral, las habilidades y el clima laboral del personal administrativo y docente de la institución.",
+        imagen: "/Datos.png",
         features: [
-          "Evaluación y seguimiento clima laboral",
-          "Evaluación y seguimiento evaluación al desempeño personal",
-          "Evaluación y seguimiento evaluación personal 360°",
-          "Evaluación y seguimiento evaluación entre pares académicos",
-          "Evaluación conocimiento código de ética y conducta",
-          "Evaluación desempeño ambiental",
-          "Nominación y Elección miembros C.E.P.C.I",
+          "Evaluación y seguimiento del clima laboral",
+          "Evaluación y seguimiento del desempeño personal",
+          "Evaluación 360°",
+          "Evaluación entre pares académicos",
+          "Evaluación de conocimiento del código de ética y conducta",
+          "Evaluación del desempeño ambiental",
+          "Nominación y elección de miembros C.E.P.C.I"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "reportes-personal-activo",    
-        titulo: "Reportes Personal Activo",
-        descripcion:"A través de esta herramienta se puede consultar y descargar un listado de información, concentrados por edad, nivel educativo y antigüedad del personal activo. Los concentrados se generan por categoría oficial (profesor por asignatura, profesores de tiempo completo y personal administrativo), parámetro de filtro, total de mujeres y hombres.",
-        imagen:"/Datos.png",
+      {
+        id: "reportes-personal-activo",
+        titulo: "Reportes de Personal Activo",
+        descripcion: "A través de esta herramienta se puede consultar y descargar un listado de información concentrado por edad, nivel educativo y antigüedad del personal activo. Los concentrados se generan por categoría oficial (profesor por asignatura, profesores de tiempo completo y personal administrativo), por parámetros de filtro y por sexo (total de mujeres y hombres).",
+        imagen: "/Datos.png",
         features: [
           "Listado de personal activo",
           "Concentrado por edad",
           "Concentrado por nivel educativo",
-          "4. Concentrado por antigüedad",
-          "Descarga masiva de fotografías en un archivo Zip.",
+          "Concentrado por antigüedad",
+          "Descarga masiva de fotografías en un archivo ZIP"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
-      },
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
     id: 2,
     nombre: "Documentos para Correspondencia",
     background: "#2f7d6b",
-    descripcion: "A través de este módulo las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
+    descripcion: "A través de este módulo, las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de Rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
     imagen: "doc-correspondenci-2(2).jpg",
     herramientas: [
-      { id: "documentos-correspondencia", 
-        titulo: "Documentos para correspondencia",
-        descripcion:"Este conjunto de herramientas permite a todas las áreas que integran la universidad el registro de los diferentes tipos de documentos expedidos con folio de rectoría y la carga del acuse correspondiente. Rectoría valida  o cancela acuses y captura comentarios en caso de ser requerido. Los documentos registrados se pueden consultar y descargar por: periodo, ejercicio fiscal o área. ",
-        imagen:"/Datos.png",
+      {
+        id: "documentos-correspondencia",
+        titulo: "Documentos para Correspondencia",
+        descripcion: "Este conjunto de herramientas permite a todas las áreas que integran la universidad registrar los diferentes tipos de documentos expedidos con folio de Rectoría y cargar el acuse correspondiente. Rectoría valida o cancela acuses y captura comentarios en caso de ser requerido. Los documentos registrados se pueden consultar y descargar por período, ejercicio fiscal o área.",
+        imagen: "/Datos.png",
         features: [
-           {
+          {
             title: "Registro de documentos",
             items: [
               "Oficio",
@@ -185,38 +206,40 @@ const modulos = [
               "Memorándum",
               "Nombramiento",
               "Designación",
-              "Asignación",
-            ],
+              "Asignación"
+            ]
           },
-          // Función sin subtítulos:
-          "Seguimiento",
+          "Seguimiento"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
-       },
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
     id: 3,
     nombre: "Sistema de Gestión Integral",
     background: "#2f7d6b",
-    descripcion: "A través de este módulo se registran de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
+    descripcion: "A través de este módulo se registran los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
     imagen: "/SGI(2).jpg",
     herramientas: [
-      { id: "sistema-gestion-integral", 
-        titulo: "Sistema de gestión integral",
-        descripcion:"Este conjunto de herramientas permite el registro de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, administración de normas, el levantamiento, atención y seguimiento de acciones. Así como el registro de diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-        imagen:"/Datos.png",
+      {
+        id: "sistema-gestion-integral",
+        titulo: "Sistema de Gestión Integral",
+        descripcion: "Este conjunto de herramientas permite el registro de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
+        imagen: "/Datos.png",
         features: [
           "Ver datos personales",
           "Actualizar contactos de emergencia",
-          "Historial académico",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Historial académico"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
@@ -437,7 +460,7 @@ const modulos = [
           "Seguimiento a Tutorías y Asesorías (Concentrados cuatrimestrales, Consulta Mensual y Cuatrimestral)",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Datos.png", "/image.png" , "/inicio_movil.png"
         ],
       },
       { id: "asistencias-universidad", 
@@ -625,7 +648,330 @@ const modulos = [
           "/Datos.png", "/image.png"
         ],
       },
-      // … hasta completar tus 40 ids y títulos reales
+      { id: "acceso-a-laboratotios", 
+        titulo: "Acceso a Laboratorios",
+        descripcion:"La herramienta permite crear bitácoras de acceso de los estudiantes a los laboratorios de la institución: para uso común o impartición de clases, se registra la entrada y salida, se asigna al estudiante de manera automática el equipo de cómputo consecutivo que se encuentre disponible. El área encargada del laboratorio puede gestionar los laboratorios: personal laboratorista responsable, situación de los equipos de computo, traspasos, etc. Se puede consultar las bitácoras registradas por día, semana o mes.",
+        imagen:"/Datos.png",
+        features: [
+          "Acceso a laboratorios",
+          "Consultar bitácoras",
+          "Gestión de laboratorios",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "becas-institucionales", 
+        titulo: "Becas Institucionales",
+        descripcion:"El Departamento de Servicios Estudiantiles registra las convocatorias institucionales, la y el estudiante podrá solicitar la beca institucional siempre y cuando cumpla con los requisitos indicados (promedio mínimo, reinscripción y/o no tener nivelaciones finales).  El Departamento de Servicios Escolares podrá seleccionar a las y los estudiantes que aplicarán para la beca académica. Las áreas correspondientes tienen las herramientas para dar seguimiento, visto bueno, validación, generación de los formatos y/o oficio de exención de pago.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de convocatorias - Servicios Estudiantiles",
+          "Solicitud de Beca – Estudiante",
+          "Seleccionar estudiantes becas académicas – Servicios Escolares",
+          "Seguimiento de solicitudes - Área o Personal asignado para dar visto bueno.",
+          "Seguimiento de solicitudes – Servicios Estudiantiles",
+          "Baja asignación de beca – Servicios Estudiantiles",
+          "Reportes - Servicios Estudiantiles.",
+          "Exportar a módulo de registro - Servicios Estudiantiles"
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "actividades-de-cede", 
+        titulo: "Actividades de CEDE",
+        descripcion:"El Centro de Emprendimiento y Desarrollo Empresarial registra las actividades que realizará por periodo escolar, las y los estudiantes pueden inscribirse a las actividades que les interesen. Se gestionan a las y los Coordinadores de CEDE de las Áreas Académicas quienes en conjunto con el Coordinador de CEDE de la universidad validan las inscripciones y registran asistencias.",
+        imagen:"/Datos.png",
+        features: [
+          "Actividades de formación integral – Responsable del Centro de Emprendimiento y Desarrollo Empresarial",
+          "Coordinadores de área – Responsable del Centro de Emprendimiento y Desarrollo Empresarial",
+          "Actividades de formación integral – Coordinadores de emprendimiento de las áreas académicas",
+          "Actividades de formación integral – Estudiante",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "visitas-indrustiales", 
+        titulo: "Visitas Indrustiales",
+        descripcion:"A través de esta herramienta la Coordinación de Visitas Industriales registra las visitas programadas, el Área Académica complementa indica el personal docente responsable y grupos que asistirán. El estudiante carga la carta responsiva y los documentos solicitados, los cuales son validados por la Coordinación. Posteriormente, para los estudiantes que asistieron a la visita industrial se les habilita la encuesta de satisfacción correspondiente.",
+        imagen:"/Datos.png",
+        features: [
+          "Coordinadores de visitas industriales - Coordinación de Visitas Industriales",
+          "Registro de visitas - Coordinación de Visitas Industriales, Coordinador y Dirección de Área Académica, Servicios Estudiantiles.",
+          "Clínicas IMSS – Servicios Estudiantiles",
+          "Carga de documentos – Estudiante",
+          "Registro de asistencia – Personal responsable de la visita industrial.",
+          "Apertura encuesta de satisfacción - Coordinación de Visitas Industriales.",
+          "Encuesta de satisfacción – Estudiante",
+          "Resultados encuesta de satisfacción - Coordinación de Visitas Industriales.",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "servicios-tecnológicos", 
+        titulo: "Servicios Tecnológicos",
+        descripcion:"El Departamento de Servicios Tecnológicos y Educación Continua registra los estándares de certificación y los servicios tecnológicos disponibles por periodo escolar, brindan seguimiento a los registros de inscripción y solicitud, administran a las y los solicitantes. Las y los estudiantes, personal de la institución, personas externas y las empresas pueden inscribirse a un servicio, solicitar un estándar o un nuevo servicio, cargan su documentación y dan seguimiento a sus registros. ",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de estándares de certificación – Departamento de Servicios Tecnológicos y Educación Continua",
+          "Registro de servicios tecnológicos y educación continua – Departamento de Servicios Tecnológicos y Educación Continua",
+          "Seguimiento de registros – Departamento de Servicios Tecnológicos y Educación Continua",
+          "Administración de solicitantes –Departamento de Servicios Tecnológicos y Educación Continua",
+          "Registro – Estudiante, Personal activo, Persona o Empresa",
+          "Seguimiento – Estudiante, Personal activo, Persona o Empresa.",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "carta-responsiva-y-cursos-imms", 
+        titulo: "Carta Responsiva y Cursos IMMS",
+        descripcion:"Estas herramientas permiten que la Coordinación de Estadías Institucional brinde seguimiento de la carga de carta responsiva y evidencias de cumplimiento de cursos IMMS que debe realizar el estudiante, previo a su proceso de estadía. Si el estudiante no cumple con estos requisitos no se le habilitará la carga de documentación correspondiente a su estadía.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de eventos",
+          "Descarga de formato",
+          "Carga de documentos",
+          "Aperturas extemporáneas",
+          "Seguimiento de documentos",
+          "Reportes",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "solicitud-estudiantes-de-estadía", 
+        titulo: "Solicitud Estudiantes de Estadía",
+        descripcion:"A través de esta herramienta las empresas solicitan estudiantes para que realicen su proceso de estadía en ella, indicando el perfil deseado, número de estudiantes y nombre del proyecto a realizar. La Coordinación de Estadías Institucional consulta y valida las solicitudes correspondientes.",
+        imagen:"/Datos.png",
+        features: [
+          "Eventos de solicitud – Coordinación de Estadías",
+          "Registro – Empresario",
+          "Solicitud – Empresario",
+          "Seguimiento de solicitudes – Coordinación de Estadías",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "expedientes-de-estadías", 
+        titulo: "Expedientes de Estadía",
+        descripcion:"Permite al Departamento de Servicios Escolares registrar los eventos de estadía y a las Direcciones de Carrera asignar coordinadores y asesores por cada proceso de estadía. El estudiante integra su expediente de terminación de estudios y sube la documentación de estadía, la cual será validada por  las áreas correspondientes.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de eventos",
+          "Letrero de fotografías",
+          "Entrega de fotografías",
+          "Gestor de evaluaciones",
+          "Asignación roles de estadía",
+          "Asignación de estudiantes",
+          "Asignación y reasignación de asesores de estadía",
+          "Expedientes de estadía para Dirección de Carrera, Coordinador Área Académica, Asesor Institucional, Coordinador de Estadía Institucional, Servicios Escolares y Estudiante",
+          "Aperturas extemporáneas",
+          "Reportes",
+          "Descargar de formatos de estadía",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "seguimiento-estadía-técnica-academia", 
+        titulo: "Seguimiento Estadía Técnica - Academia",
+        descripcion:"El Departamento de Servicios Escolares registra una plantilla de Seguimiento de Estadía Técnica que el Asesor Académico debe de realizar de acuerdo a los eventos de estadía de la generación y nivel educativo correspondiente. El estudiante puede revisar y agregar comentarios, el Coordinador de Estadía del Área Académica evalúa el seguimiento realizado e indica la situación correspondiente.  ",
+        imagen:"/Datos.png",
+        features: [
+          "Catálogos – Departamento de Servicios Escolares",
+          "Gestor plantilla - Departamento de Servicios Escolares",
+          {
+            title: "Seguimiento de estadía técnica para:",
+            items: [
+              "Asesor académico",
+              "Estudiante",
+              "Coordinador de Estadía del Área Académica",
+              "Dirección de Área Académica",
+              "Secretaría Académica",
+            ]
+          },
+          "Reportes",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "seguimiento-estadía-técnica-viculación", 
+        titulo: "Seguimiento Estadía Técnica - Viculación",
+        descripcion:"El asesor académico de estadía registra el seguimiento de estadía técnica que realice con las empresas a las que estén asignados los estudiantes que tiene a su cargo, el estudiante puede registrar comentarios y validar la información. La Coordinación de Estadías Institucional y Dirección de Extensión y Vinculación darán seguimiento a esta actividad, consultar y revisar los registros por: programa educativo, asesor académico y estudiante",
+        imagen:"/Datos.png",
+        features: [
+          {
+            title: "Seguimiento de estadía técnica para",
+            items: [
+              "Asesor académico",
+              "Estudiante",
+              "Coordinador de Estadía del Área Académica",
+              "Dirección de Área Académica",
+              "Secretaría Académica",,
+              "Coordinación de Estadías Institucional y Dirección de Extensión y Vinculación"
+            ]
+          },
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "impresión-de-documentos", 
+        titulo: "Impresión de Documentos",
+        descripcion:"Por medio de esta herramienta el Departamento de Servicios Escolares puede generar y descargar documentos de terminación de estudios (Acta de Exención de Examen Profesional, Constancia de Servicio Social y Certificado de Estudios) y documentos parciales (Constancia de Estudios, Boleta de Calificaciones, Certificado Parcial de Estudios y Constancia de Terminación de Estudios) según se requiera.",
+        imagen:"/Datos.png",
+        features: [
+          "Terminación de estudios",
+          "Documentos parciales",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "liberación-de-no-adeudo", 
+        titulo: "Liberación de no Adeudo",
+        descripcion:"Este módulo permite obtener un listado de estudiantes que han acreditado su estadía con el objetivo de verificar que estos no tengan algún adeudo con las áreas correspondientes, de ser el caso, dichas áreas podrán acreditar al egresado para que pueda imprimir su carta de no adeudo.",
+        imagen:"/Datos.png",
+        features: [
+          {
+            title: "Liberación de carta de no adeudo para",
+            items: [
+              "Dirección de Carrera",
+              "Biblioteca",
+              "Departamento de Información y Estadística",
+              "Coordinación de Estadías",
+              "Seguimiento a Egresados",
+              "Coordinación de Estadías Institucional y Dirección de Extensión y Vinculación",
+              "Departamento de Recursos Materiales y Servicios Generales",
+              "Departamento de Servicios Escolares",
+              "Coordinación de Titulación y Dirección de Finanzas.",
+            ]
+          },
+          "Consulta de carta de no adeudo para el estudiante.",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "expediente-de-titulación", 
+        titulo: "Expediente de Titulación",
+        descripcion:"Permite registrar los eventos de integración de expediente de titulación, el estudiante y/o egresado integrará su expediente mediante la carga de su fotografía, la actualización y validación de sus datos personales, académicos y de contacto. El área encargada de Titulación puede consultar y dar seguimiento a los expedientes registrados, cargar documentos, dar de alta expedientes, registrar fechas de terminación, consultar reportes y descargar la información para subirla en el portal de la DGP – SEP.",
+        imagen:"/Datos.png",
+        features: [
+          "Registro de eventos",
+          "Integración de expediente",
+          "Expedientes por generación",
+          "Expediente por matrícula",
+          "Registrar expediente",
+          "Fechas terminación",
+          "Reportes",
+          "Nota: herramienta para descarga del listado en un archivo de excel y las fotografías cargadas en sistema en un archivo .zip.",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "título-electrónico", 
+        titulo: "Título Electrónico",
+        descripcion:"Permite dar seguimiento al proceso de titulación mediante la carga de los títulos electrónicos emitidos por DGP- SEP por parte de los egresados. El Área de Titulación puede consultar el listado de títulos registrados y cargar títulos de egresados, según se requiera.",
+        imagen:"/Datos.png",
+        features: [
+          "Cargar archivos",
+          "Descargar archivos",
+          "Cargar título electrónico",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "servicio-social-terapia-física", 
+        titulo: "Servicio Social Terapia Física",
+        descripcion:"Permite a la Dirección del Área de Salud y al Coordinador de Servicio Social de Terapia Física registrar los ciclos de servicio social y sus eventos, validar fichas y dar seguimiento al servicio social del egresado, así como validar el proceso a la Dirección de Extensión y Vinculación para generar su Constancia de Acreditación de la Prestación de Servicio Social. Permite al egresado realizar su registro de ficha y cargar los archivos que integren su expediente, mismos que serán validada por las áreas correspondientes.",
+        imagen:"/Datos.png",
+        features: [
+          "Administración ciclos",
+          "Registro de eventos",
+          "Validación fichas de registro",
+          "Registro egresado de rezago",
+          "Cambiar situación registro",
+          "Aperturas extemporáneas",
+          " Seguimiento de egresados para Dirección de Salud, Coordinador de Servicio Social, Dirección de Extensión y Vinculación, Egresado.",
+          "Reportes",
+          "Formatos servicio social",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "gestión-de-bolsa-de-trabajo", 
+        titulo: "Gestión de Bolsa de Trabajo",
+        descripcion:"A través de esta herramienta los estudiantes próximos a egresar y egresados cargan su Curriculum Vitae, registrarán y actualizarán sus datos personales y medios de comunicación en las fechas previamente establecidas. La Coordinación de Seguimiento de Egresados y Bolsa de Trabajo de la universidad validará los registros y descargará los archivos cargados de manera individual o masiva para que los estudiantes apliquen a las vacantes de trabajo ofertadas que estén disponibles.",
+        imagen:"/Datos.png",
+        features: [
+          "Seguimiento CV: Expedientes y Eventos",
+          "Expediente para Seguimiento de egresados y Bolsa de Trabajo",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "evaluaciones-docente", 
+        titulo: "Evaluaciones Docente",
+        descripcion:"A través de estas herramientas las y los estudiantes realizan cuestionarios con el objetivo de evaluar el desempeño de su tutor de grupo y del personal docente que les imparte clase. Las evaluaciones son aplicadas cada cuatrimestre.",
+        imagen:"/Datos.png",
+        features: [
+          "Evaluación a tutor",
+          "Seguimiento de avance de la evaluación a tutor",
+          "Evaluación al desempeño docente por materia",
+          "Seguimiento de avance de la evaluación al desempeño docente",
+          "Reportes",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "cuestionarios-estudiantes", 
+        titulo: "Cuestionarios Estudiantes",
+        descripcion:"La aplicación de diferentes cuestionarios a estudiantes permite conocer la situación actual de los estudiantes y egresados. Actualmente se aplican cuatro tipos de cuestionarios, uno está enfocado a conocer psicológicamente a los estudiantes de nuevo ingreso y otro a egresados para conocer su situación laboral. Además de dos test que ayudan a conocer el porcentaje aproximado de sus preferencias profesionales y el estilo de aprendizaje de cada uno de ellos. El objetivo es brindar apoyo en caso de ser necesario y también para fines estadísticos.",
+        imagen:"/Datos.png",
+        features: [
+          "Cuestionario psicopedagógico",
+          "Consulta de resultados de cuestionario psicopedagógico",
+          "Estudio de egresados",
+          "Seguimiento de estudio de egresados",
+          "Test Vocacional",
+          "Seguimiento test vocacional",
+          "Test de diagnóstico de estilos de aprendizaje",
+          "Seguimiento test de aprendizaje",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      },
+      { id: "encuestas", 
+        titulo: "Encuestas",
+        descripcion:"Permite la aplicación de diferentes encuestas para fines estadísticos, medir el grado de satisfacción de estudiantes y/o egresados sobre los servicios que brinda la universidad, así como el proceso de estadía. La cuarta encuesta a empleadores permite a la Coordinación de Seguimiento de Egresados conocer la opinión de los empleadores respecto a los egresados que laboran en sus empresas o negocios.",
+        imagen:"/Datos.png",
+        features: [
+          "Encuesta de satisfacción de egresados",
+          "Seguimiento de encuesta de satisfacción de egresados",
+          "Encuesta de satisfacción de servicios",
+          "Seguimiento de encuesta de satisfacción de servicios",
+          "Encuesta de estadía",
+          "Seguimiento de encuesta de estadía",
+          "Encuesta a empleadores",
+          "Seguimiento a encuesta a empleadores",
+        ],
+        imagenes: [
+          "/Datos.png", "/image.png"
+        ],
+      }
     ]
   },
   {

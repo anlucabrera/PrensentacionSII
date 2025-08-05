@@ -60,7 +60,7 @@ export default function ModuloHerramientaPage() {
         {/* Contenedor del título y botón */}
         <div className="flex items-center justify-between mb-4">
           <motion.h2
-            className="text-2xl font-bold text-white font-permanent"
+            className="text-2xl font-bold text-white font-playpen"
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
@@ -115,7 +115,7 @@ export default function ModuloHerramientaPage() {
                     className={`w-full text-left py-2 px-3 rounded-lg transition-all ${
                       idx === selectedIdx
                         ? "bg-[#6A994E] text-white"
-                        : "text-white hover:bg-[#A7C957] hover:text-[#386641]"
+                        : "text-white font-montserrat hover:bg-[#A7C957] hover:text-[#386641]"
                     }`}
                   >
                     {t.titulo}
@@ -155,7 +155,7 @@ export default function ModuloHerramientaPage() {
               <div className="bg-[#2f7d6b] w-full flex items-center justify-center sm:justify-center py-2 sm:py-4 px-6 relative">
                 {/* Título */}
                 <motion.h1
-                  className="text-3xl sm:text-4xl font-extrabold text-white text-center flex-1 font-permanent"
+                  className="text-3xl sm:text-4xl font-extrabold text-white text-center flex-1 font-playpen"
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
@@ -183,7 +183,7 @@ export default function ModuloHerramientaPage() {
               <div className="p-6 overflow-y-auto flex flex-col sm:space-y-6">
                 {/* Carousel */}
                 <div
-                  className="w-full max-w-3xl mx-auto my-4 flex flex-col items-center relative"
+                  className="w-full max-w-3xl mx-auto my-4 flex flex-col items-center relative flex-shrink-0 mb-6"
                   style={{ minHeight: 230 }}
                 >
                   {/* Imagen */}
@@ -236,7 +236,7 @@ export default function ModuloHerramientaPage() {
 
                 {/* Funciones */}
                 <motion.h3
-                  className="font-permanent text-xl sm:text-2xl font-semibold text-[#6A994E] text-center mb-6 sm:mb-2 mt-6 sm:mt-6"
+                  className="font-playpen text-xl sm:text-2xl font-semibold text-[#6A994E] text-center mb-6 sm:mb-2 mt-6 sm:mt-6"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.4, duration: 0.4 }}

@@ -198,7 +198,7 @@ export default function Home() {
 
               <motion.button
                 onClick={handleButtonClick}
-                className="relative overflow-hidden px-8 py-4 md:px-[clamp(1.2rem,4vw,3rem)] md:py-[clamp(0.65rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-poppins font-extrabold shadow group text-lg sm:text-xl"
+                className="relative overflow-hidden px-8 py-4 md:px-[clamp(1.2rem,4vw,3rem)] md:py-[clamp(0.65rem,2vw,1.25rem)] bg-orange-500 text-white rounded-full font-poppins font-semibold shadow group text-lg sm:text-xl"
                 custom={2}
                 variants={textVariants}
               >
