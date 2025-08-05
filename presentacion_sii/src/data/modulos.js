@@ -246,180 +246,204 @@ const modulos = [
     id: 4,
     nombre: "Control Escolar",
     background: "#2f7d6b",
-    descripcion:"Este módulo brinda a las y los estudiante y a las áreas de la Universidad involucradas en su formación académica, las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas,  desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
+    descripcion: "Este módulo brinda a las y los estudiantes y a las áreas de la universidad involucradas en su formación académica las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas, desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
     imagen: "/control-escolar-2v2.JPG",
     herramientas: [
-      // Ejemplo de 40 herramientas, aquí sólo pongo 5
-      { id: "planes-de-estudio",
-        titulo: "Planes de estudio",
-        descripcion:"Este submódulo proporciona las herramientas para que las Direcciones de Carrera registren los Planes de Estudio de los Programas Educativos que pertenecen a su área académica permitiendo su alineación a los Atributos de Egreso, Indicadores, Objetivos Educacionales, Criterios y Niveles de Desempeño.",
-        imagen:"/Datos.png",
+      {
+        id: "planes-de-estudio",
+        titulo: "Planes de Estudio",
+        descripcion: "Este submódulo proporciona las herramientas para que las direcciones de carrera registren los planes de estudio de los programas educativos que pertenecen a su área académica, permitiendo su alineación a los atributos de egreso, indicadores, objetivos educacionales, criterios y niveles de desempeño.",
+        imagen: "/Datos.png",
         features: [
           "Planes de estudio",
           "Asignaturas",
-          "Unidad tematica",
+          "Unidad temática",
           "Competencias",
-          "Alineacion educativa",
+          "Alineación educativa",
           "Niveles de desempeño"
         ],
         imagenes: [
-          "/Datos.png", "/image.png" , "/inicio.png", "/inicio_movil.png"
-        ], 
+          "/Datos.png",
+          "/image.png",
+          "/inicio.png",
+          "/inicio_movil.png"
+        ]
       },
-      { id: "administración-de-catálogos",
-        titulo: "Administración de catálogos",
-        descripcion:"Este submódulo permite que el Departamento de Servicios Escolares administre (registre, actualice, active/desactive o elimine) opciones de los catálogos como: ciclos y periodos escolares, generaciones, tipos de aspirante y estudiante, tipos y causas de baja, categorización de bajas, tipos de beca, datos del proceso de admisión, documentación para procesos escolares, justificaciones para aperturas extemporáneas, evidencias e instrumentos de evaluación por categoría para planeación cuatrimestral.",
-        imagen:"/Datos.png",
+      {
+        id: "administracion-de-catalogos",
+        titulo: "Administración de Catálogos",
+        descripcion: "Este submódulo permite que el departamento de servicios escolares administre (registre, actualice, active/desactive o elimine) opciones de los catálogos, como ciclos y períodos escolares, generaciones, tipos de aspirantes y estudiantes, tipos y causas de baja, categorización de bajas, tipos de beca, datos del proceso de admisión, documentación para procesos escolares, justificaciones de aperturas extemporáneas, y evidencias e instrumentos de evaluación por categoría para la planeación cuatrimestral.",
+        imagen: "/Datos.png",
         features: [
-          "Ciclos y periodos escolares",
+          "Ciclos y períodos escolares",
           "Generaciones",
-          "Tipos aspirantes y estudiantes",
-          "Bajas tipo, causas y categorias",
+          "Tipos de aspirantes y estudiantes",
+          "Bajas tipo, causas y categorías",
           "Becas",
-          "Datos de admicion",
+          "Datos de admisión",
           "Documentos de procesos",
-          "Justificaciones aperturas extemporaneas",
-          "Categorías, evidencias e instrumentos de evaluación",
+          "Justificaciones de aperturas extemporáneas",
+          "Categorías, evidencias e instrumentos de evaluación"
         ],
         imagenes: [
           "/Datos.png"
-        ], 
+        ]
       },
-      { id: "eventos-escolares", 
+      {
+        id: "eventos-escolares",
         titulo: "Eventos Escolares",
-        descripcion:"Este submódulo proporciona las herramientas para que el Departamento de Servicios Escolares registre los eventos escolares de inicio y fin de un periodo escolar, además pueden registrar aperturas extemporáneas por área o personal, según corresponda.",
-        imagen:"/Datos.png",
+        descripcion: "Este submódulo proporciona las herramientas para que el departamento de servicios escolares registre los eventos escolares de inicio y fin de un período escolar. Además, puede registrar aperturas extemporáneas por área o personal, según corresponda.",
+        imagen: "/Datos.png",
         features: [
           "Registro de eventos escolares",
-          "Aperturas extemporaneas",
+          "Aperturas extemporáneas"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "gestion-de-grupos", 
-        titulo: "Gestion de Grupos",
-        descripcion:"Este conjunto de herramientas permite que el Departamento de Servicios Escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un periodo escolar; posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo por parte de Dirección de Carrera. Una vez que el proceso de inscripción finaliza el Director de Carrera tiene la opción de realizar una fusión de grupos, es decir, cambiar de grupo a uno o más estudiantes, según se requiera.",
-        imagen:"/Datos.png",
+      {
+        id: "gestion-de-grupos",
+        titulo: "Gestión de Grupos",
+        descripcion: "Este conjunto de herramientas permite que el departamento de servicios escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un período escolar. Posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo, designado por la dirección de carrera. Una vez que finaliza el proceso de inscripción, el director de carrera puede fusionar uno o más grupos para mover estudiantes según se requiera.",
+        imagen: "/Datos.png",
         features: [
-          "Generacion de grupos",
-          "Asignaciones de tutores de grupo y cordinador de tutores",
-          "Fucion de grupo",
+          "Generación de grupos",
+          "Asignación de tutores y coordinador",
+          "Fusión de grupos"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "proceso-de-inscripcion", 
-        titulo: "Proceso de Inscripcion",
-        descripcion:"Este módulo permite dar seguimiento a las y los aspirantes en ingresar a la universidad, desde el registro de su ficha de admisión  hasta su inscripción. Permite a las y los aspirantes registrar sus datos  para obtener su ficha, descargarla y conocer su estatus, así como subir los documentos necesarios para su inscripción o bien agendar una cita para acudir a la universidad y entregarlos. Además el área  encargada del proceso puede realizar la validación e inscripción  de las y los aspirantes, y puede consultar  la información  en tiempo real.",
-        imagen:"/Datos.png",
+      {
+        id: "proceso-de-inscripcion",
+        titulo: "Proceso de Inscripción",
+        descripcion: "Este módulo permite dar seguimiento a las y los aspirantes en su ingreso a la universidad, desde el registro de su ficha de admisión hasta su inscripción. Permite a las y los aspirantes registrar sus datos para obtener su ficha, descargarla y conocer su estatus, así como subir los documentos necesarios para su inscripción o agendar una cita para entregarlos en la universidad. Además, el área encargada del proceso puede validar e inscribir a los aspirantes y consultar la información en tiempo real.",
+        imagen: "/Datos.png",
         features: [
           "Registro de ficha aspirante",
           "Validación de ficha de admisión",
           "Carga de documentos",
           "Consulta de documentos",
           "Inscripción",
-          "Reporte de aspirantes / estudiantes",
-          "Generación de cita de aspirantes"
+          "Reporte de aspirantes/estudiantes",
+          "Generación de cita aspirante"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "inscripcion-a-ing-o-lic", 
-        titulo: "Inscripcion a Ing o Lic",
-        descripcion:"Este módulo permite a estudiantes egresados de T. S. U. realicen el registro de ficha de inscripción a nivel Ingeniería o Licenciatura. El Departamento de Servicios inscribe a los estudiantes en el grupo del programa educativo correspondiente. Para los estudiantes provenientes de otra UT o egresados de generaciones anteriores se habilita la carga de calificaciones para la generación de historial académico y/o certificado de estudios.",
-        imagen:"/Datos.png",
+      {
+        id: "inscripcion-a-ing-o-lic",
+        titulo: "Inscripción a Ing. o Lic.",
+        descripcion: "Este módulo permite a los egresados de T. S. U. registrar la ficha de inscripción a nivel Ingeniería o Licenciatura. El Departamento de Servicios inscribe a los estudiantes en el grupo correspondiente de su programa educativo. Para quienes provienen de otra UT o de generaciones anteriores, se habilita la carga de calificaciones para generar el historial académico y/o certificado de estudios.",
+        imagen: "/Datos.png",
         features: [
-          "Registro de ficha de aspirante",
-          "Validacion de ficha de admicion",
+          "Registro de ficha aspirante",
+          "Validación de ficha de admisión",
           "Carga de documentos",
           "Consulta de documentos",
-          "Inscripcion",
-          "Reporte de aspitantes/estudiantes",
-          "Generacion de cita de aspirates",
-          "Justificaciones aperturas extemporaneas"
+          "Inscripción",
+          "Reporte de aspirantes/estudiantes",
+          "Generación de cita aspirante",
+          "Justificaciones de aperturas extemporáneas"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "reinscripción-autónoma", 
+      {
+        id: "reinscripcion-autonoma",
         titulo: "Reinscripción Autónoma",
-        descripcion:"Automatiza el proceso de reinscripción de estudiantes, una vez acreditadas todas sus materias del cuatrimestre anterior. Permite a las y los estudiantes conocer su nuevo grupo, materias y docentes que le impartirán clases, así como realizar la reinscripción de manera fácil y segura. De igual manera le permite al Departamento de Servicios Escolares reinscribir directamente a la o el estudiante que no lo haya realizado en tiempo y forma, consulta en tiempo real los reinscritos y la situación académica de los faltantes, para la toma de decisiones.",
-        imagen:"/Datos.png",
+        descripcion: "Automatiza el proceso de reinscripción de estudiantes una vez acreditadas todas sus materias del cuatrimestre anterior. Permite a las y los estudiantes conocer su nuevo grupo, materias y docentes, así como realizar la reinscripción de manera fácil y segura. Asimismo, el departamento de servicios escolares puede reinscribir directamente a quienes no lo hayan hecho en tiempo y forma, consultar en tiempo real los reinscritos y revisar la situación académica de los pendientes para la toma de decisiones.",
+        imagen: "/Datos.png",
         features: [
-          "Reinscripción autonóma",
-          "Seguimiento de reinscripción autonóma",
-          "Reinscripciónes",
+          "Reinscripción autónoma",
+          "Seguimiento de reinscripción autónoma",
+          "Reinscripción"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "reincorporaciones", 
+      {
+        id: "reincorporaciones",
         titulo: "Reincorporaciones",
-        descripcion:"Permite a un estudiante proveniente de otra universidad o generación incorporarse a la universidad, al cuatrimestre por iniciar. Estas herramientas facilitan al Departamento de Servicios Escolares el proceso de reincorporación y automatizan el registro de los datos y calificaciones de cada estudiante. En caso de que no se cuente con el historial académico del estudiante o bien aplique una revalidación de materias, se permite el registro por parte del Departamento de Servicios Escolares o Dirección de Carrera, según corresponda el proceso.",
-        imagen:"/Datos.png",
+        descripcion: "Permite a quienes provienen de otra universidad o generación incorporarse al cuatrimestre por iniciar. Estas herramientas facilitan al departamento de servicios escolares el proceso de reincorporación y automatizan el registro de datos y calificaciones. Si no se cuenta con el historial académico o corresponde revalidar materias, el departamento o la dirección de carrera pueden registrar la información según corresponda.",
+        imagen: "/Datos.png",
         features: [
           "Reincorporación",
           "Equivalencias",
-          "Registro de calificaiones",
-          "Reportes",
+          "Registro de calificaciones",
+          "Reportes"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "credencialización", 
+      {
+        id: "credencializacion",
         titulo: "Credencialización",
-        descripcion:"Le facilita al personal del Departamento de Servicios Escolares generar la credencial de las y los estudiantes para su impresión y entrega.",
-        imagen:"/Datos.png",
+        descripcion: "Facilita al personal del departamento de servicios escolares generar, imprimir y entregar las credenciales de las y los estudiantes.",
+        imagen: "/Datos.png",
         features: [
-          "Generación de credencial",
+          "Generación de credencial"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "estudiantes-servicio-social", 
-        titulo: "Estudiantes Servicio Social",
-        descripcion:"A través de este apartado se realiza el registro y actualización de los datos personales y de contacto de un estudiante que realizará su servicio social en la institución, permite la generación de una credencial con la que podrá identificarse e ingresar a la universidad.",
-        imagen:"/Datos.png",
+      {
+        id: "estudiantes-servicio-social",
+        titulo: "Estudiantes de Servicio Social",
+        descripcion: "A través de este apartado se realiza el registro y la actualización de los datos personales y de contacto de los estudiantes que realizarán su servicio social en la institución. Permite generar una credencial con la que podrán identificarse e ingresar a la universidad.",
+        imagen: "/Datos.png",
         features: [
-          "Registro de estudiante de servicio social ",
+          "Registro de estudiantes de servicio social"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "estudiantes-movilidad", 
-        titulo: "Estudiantes Movilidad",
-        descripcion:"A través de este apartado se realiza el registro y actualización de los datos personales y de movilidad de un estudiante proveniente de otra institución del mismo país o del extranjero, permite la carga de los archivos de fotografía y firma para generar una credencial con la que podrá identificarse e ingresar a la universidad.",
-        imagen:"/Datos.png",
+      {
+        id: "estudiantes-movilidad",
+        titulo: "Estudiantes de Movilidad",
+        descripcion: "A través de este apartado se realiza el registro y la actualización de los datos personales y de movilidad de los estudiantes procedentes de otra institución, nacional o extranjera. Permite cargar fotografía y firma para generar una credencial con la que podrán identificarse e ingresar a la universidad.",
+        imagen: "/Datos.png",
         features: [
-          "Registro de estudiantes de movilidad",
+          "Registro de estudiantes de movilidad"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "planeación-cuatrimestral", 
+      {
+        id: "planeacion-cuatrimestral",
         titulo: "Planeación Cuatrimestral",
-        descripcion:"A través de este submódulo las Direcciones de Carrera asignarán la carga académica del cuatrimestre al personal docente a su cargo y registrarán evidencias e instrumentos de evaluación por categoría, como parte de una planeación sugerida; posteriormente, el personal docente definirá la fecha de inicio, fin y valor porcentual de cada unidad y podrá aplicar más evidencias e instrumentos. Una vez que concluya podrá imprimir o generar un documento .pdf, para finalizar Dirección de Carrera deberá validar la planeación que habilitará el registro de calificaciones.",
-        imagen:"/Datos.png",
+        descripcion: "A través de este submódulo, las direcciones de carrera asignarán la carga académica del cuatrimestre al personal docente a su cargo y registrarán evidencias e instrumentos de evaluación por categoría como parte de una planeación sugerida. Posteriormente, el personal docente definirá fecha de inicio, fecha de fin y valor porcentual de cada unidad, podrá aplicar más evidencias e instrumentos y, una vez concluido, imprimirá o generará un documento PDF. Finalmente, la dirección de carrera validará la planeación para habilitar el registro de calificaciones.",
+        imagen: "/Datos.png",
         features: [
-          "Registro de evidencias e instrumentos de evaluación.",
+          "Registro de evidencias e instrumentos de evaluación",
           "Asignación de carga académica",
-          "Configuración unidad materia",
-          "Asignación de evidencias e instrumentos de evaluación.",
-          "Validación planeación cuatrimestral"-
-          "Imprimir planeación cuatrimestral",
+          "Configuración de unidad materia",
+          "Asignación de evidencias e instrumentos de evaluación",
+          "Validación de planeación cuatrimestral",
+          "Imprimir planeación cuatrimestral"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
       { id: "registro-de-calificaciones", 
         titulo: "Registro de Calificaciones",
@@ -978,185 +1002,203 @@ const modulos = [
     id: 5,
     nombre: "Programa Anual de Trabajo",
     background: "#2f7d6b",
-    descripcion: "A través de este módulo las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso, las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimento de actividades institucional y por área.",
+    descripcion: "A través de este módulo, las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y los recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimiento de actividades institucionales y por área.",
     imagen: "/PAT.JPG",
     herramientas: [
-      { id: "Pat-Areas", 
+      {
+        id: "Pat-Areas",
         titulo: "PAT Áreas",
-        descripcion:"Este submódulo brinda las herramientas para que cada área de la institución, calendarice registre las actividades que realizará durante el ejercicio fiscal, asigne y justifique el recursos que empleará para la ejecución de cada una de ellas. Durante el ejercicio fiscal, evaluará las actividades que registró y subirá evidencia que demuestre su realización. Podrá consultar los programas de trabajo de otros ejercicios fiscales y el avance de cumplimiento de actividades institucional y del área.",
-        imagen:"/Datos.png",
+        descripcion: "Este submódulo brinda las herramientas para que cada área de la institución calendarice y registre las actividades que realizará durante el ejercicio fiscal, asigne y justifique los recursos que empleará para la ejecución de cada una de ellas. Durante el ejercicio fiscal, evaluará las actividades que registró y subirá evidencias que demuestren su realización. También podrá consultar los programas de trabajo de otros ejercicios fiscales y el avance del cumplimiento de actividades institucionales y del área.",
+        imagen: "/Datos.png",
         features: [
           "Registro",
           "Recurso",
-          "Justificacion",
-          "Evaluacion",
+          "Justificación",
+          "Evaluación",
           "Consulta",
           "CMI áreas",
           "CMI institucional",
           "Estatus"
-        ], 
+        ],
         imagenes: [
           "/Datos.png", "/image.png"
-        ],
+        ]
       },
-      { id: "Pat-Administrador", 
-        titulo: "PAT-Administrador",
-        descripcion:"A través de estas herramientas la Dirección de Planeación y Evaluación, valida el programa anual de trabajo de cada área, durante el ejercicio fiscal consulta las evidencias y la evaluación de cada actividad, asigna los responsables del proceso por área y registra el calendario de evaluación. La Subdirección de Recursos Financieros asigna, valida y aplica cambios al presupuesto, consulta informes y la justificación del recursos utilizado.",
-        imagen:"/Datos.png",
+      {
+        id: "Pat-Administrador",
+        titulo: "PAT Administrador",
+        descripcion: "A través de estas herramientas, la Dirección de Planeación y Evaluación valida el programa anual de trabajo de cada área. Durante el ejercicio fiscal, consulta las evidencias y la evaluación de cada actividad, asigna a los responsables del proceso por área y registra el calendario de evaluación. La Subdirección de Recursos Financieros asigna, valida y aplica cambios al presupuesto, además de consultar informes y la justificación de los recursos utilizados.",
+        imagen: "/Datos.png",
         features: [
-          "Validacion programacion",
+          "Validación programación",
           "Validación finanzas",
           "Evaluación",
           "Reportes",
-          "CMI admistrador",
+          "CMI administrador",
           "Administrador DPYE",
-          "Administrador SREFI",
-        ], 
+          "Administrador SREFI"
+        ],
         imagenes: [
           "/Datos.png", "/image.png"
-        ],
-      },
+        ]
+      }
     ]
   },
   {
     id: 6,
     nombre: "Módulos de Registro",
     background: "#2f7d6b",
-    descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del programa operativo anual. Brinda las herramientas para gestionar los módulos que tendrá habilitadas las áreas y/o usuarios, cambiar de mes el registro en caso de ser requerido.",
+    descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del Programa Operativo Anual. Además, brinda las herramientas para gestionar los módulos habilitados para las áreas y/o usuarios, y para cambiar de mes el registro en caso de ser requerido.",
     imagen: "/mod-registro4.jpg",
     herramientas: [
-      { id: "eventos-de-registro", 
-        titulo: "Eventos De Registro",
-        descripcion:"Esta herramienta permite que el área encargada de evaluar el Programa Anual de Trabajo administre los eventos de registro en los módulo de información, puede dar de alta los eventos de cada ejercicio fiscal y actualizar las fechas de inicio y/o fin según se requiera.",
-        imagen:"/Datos.png",
+      {
+        id: "eventos-de-registro",
+        titulo: "Eventos de Registro",
+        descripcion: "Esta herramienta permite que el área encargada de evaluar el Programa Anual de Trabajo administre los eventos de registro en los módulos de información. Puede dar de alta los eventos de cada ejercicio fiscal y actualizar las fechas de inicio y/o fin según se requiera.",
+        imagen: "/Datos.png",
         features: [
-          "Administracion de eventos de registro",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
-        ],
-      },
-      { id: "gestion-de-usuarios", 
-        titulo: "Gestion de Usuarios",
-        descripcion:"A través de este submódulo el área encargada de evaluar el Programa Operativo Anual y usuarios administradores del sistema, habilitan o deshabilitan el acceso a los usuarios a los módulos de información por tipo de registro y/o seguimiento, además de consultar una lista de módulos que tiene asignados un usuario en específico. ",
-        imagen:"/Datos.png",
-        features: [
-          "Gestion de usuarios de modulos de registro",
+          "Administración de eventos de registro"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "gestion-de-modulos", 
-        titulo: "Gestion de Modulos",
-        descripcion:"Este submódulo permite que el área encargada de evaluar el Programa Operativo Anual y los usuarios administradores del sistema, cambian de mes la información registrada en caso de que se haya registrado en el mes incorrecto.",
-        imagen:"/Datos.png",
+      {
+        id: "gestion-de-usuarios",
+        titulo: "Gestión de Usuarios",
+        descripcion: "A través de este submódulo, el área encargada de evaluar el Programa Operativo Anual y los usuarios administradores del sistema habilitan o deshabilitan el acceso de los usuarios a los módulos de información por tipo de registro y/o seguimiento. Además, pueden consultar la lista de módulos asignados a un usuario en específico.",
+        imagen: "/Datos.png",
         features: [
-          "Gestión de módulos de registro",
+          "Gestión de usuarios de módulos de registro"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "modulos-de-registro", 
-        titulo: "modulos de Registro",
-        descripcion:"Este submódulo brinda las herramientas para el registro en los módulos de información, se descarga y llena una plantilla en Excel por registro, el archivo se carga a la plataforma para guardar los datos y una vez que se guarda se suben las evidencias correspondiente, posteriormente el registro se puede alinear a una actividad registrada en el Programa Operativo Anual, en caso de que se haya considerado. Se puede consultar información registrada en otros ejercicios fiscales y meses.",
-        imagen:"/Datos.png",
+      {
+        id: "gestion-de-modulos",
+        titulo: "Gestión de Módulos",
+        descripcion: "Este submódulo permite que el área encargada de evaluar el Programa Operativo Anual y los usuarios administradores del sistema cambien de mes la información registrada en caso de haberse capturado en el mes incorrecto.",
+        imagen: "/Datos.png",
+        features: [
+          "Gestión de módulos de registro"
+        ],
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      },
+      {
+        id: "modulos-de-registro",
+        titulo: "Módulos de Registro",
+        descripcion: "Este submódulo brinda las herramientas para el registro en los módulos de información: se descarga y llena una plantilla en Excel por registro, se carga el archivo a la plataforma para guardar los datos y, una vez guardados, se suben las evidencias correspondientes. Posteriormente, el registro se puede alinear a una actividad del Programa Operativo Anual, si así se desea. También es posible consultar información registrada en otros ejercicios fiscales y meses.",
+        imagen: "/Datos.png",
         features: [
           "Descargar plantilla",
           "Cargar archivo",
-          "3Cargar evidencia",
+          "Cargar evidencia",
           "Alineación con POA",
-          "Consultar información",
+          "Consultar información"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "repositorio-de-archivos", 
+      {
+        id: "repositorio-de-archivos",
         titulo: "Repositorio de Archivos",
-        descripcion:"Esta herramienta brinda a las áreas de la institución contar con un respaldo de los archivos de Excel que carga en los registros de información, los cuales se encuentran ordenados por ejercicio fiscal, mes y tipo de registro, los cuales pueden descargar en caso de que hayan extraviado o eliminado por error o perdido por problemas en su equipo de cómputo.",
-        imagen:"/Datos.png",
+        descripcion: "Esta herramienta brinda a las áreas de la institución un respaldo de los archivos de Excel que cargan en los registros de información, los cuales están ordenados por ejercicio fiscal, mes y tipo de registro. Pueden descargar estos archivos en caso de extravío, eliminación accidental o fallos en su equipo de cómputo.",
+        imagen: "/Datos.png",
         features: [
-          "Descargar archivos",
+          "Descargar archivos"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
-        ],
-      },
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
     id: 7,
     nombre: "Trámites de Finanzas",
     background: "#2f7d6b",
-    descripcion: "A través de este módulo el personal de la institución registra de manera electrónica los trámites de pago de viáticos,  lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
+    descripcion: "A través de este módulo, el personal de la institución registra de manera electrónica los trámites de pago de viáticos, lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
     imagen: "/finanzas2.jpg",
     herramientas: [
-      { id: "Trámites de finanzas", 
-        titulo: "Trámites De Finanzas",
-        descripcion:"Este conjunto de herramientas permiten el registro  de trámites referentes a comisiones institucionales así como la carga de evidencias que sustenten el desarrollo y aplicación de recurso. Los responsables de Área y el Departamento de Programación y Contabilidad validarán los trámites, consultarán evidencias y registrarán los comentarios pertinentes.",
-        imagen:"/Datos.png",
+      {
+        id: "tramites-de-finanzas",
+        titulo: "Trámites de Finanzas",
+        descripcion: "Este conjunto de herramientas permite el registro de trámites referentes a comisiones institucionales, así como la carga de evidencias que sustenten el desarrollo y aplicación de recursos. Los responsables de área y el Departamento de Programación y Contabilidad validarán los trámites, consultarán evidencias y registrarán los comentarios pertinentes.",
+        imagen: "/Datos.png",
         features: [
-          "Registro de tramites",
-          "Validacion de tramite",
-          "Validacion area presupuestaria",
-          "Validacion area fiscalizacion y pagos"
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Registro de trámites",
+          "Validación de trámite",
+          "Validación área presupuestaria",
+          "Validación área de fiscalización y pagos"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
     id: 8,
     nombre: "Sistema para Control de Ingresos Propios",
     background: "#2f7d6b",
-    descripcion: "El sistema permite que el personal designado de ingresos propios, registre y controle los pagos realizados por las y los estudiantes de la universidad.",
+    descripcion: "El sistema permite que el personal designado de ingresos propios registre y controle los pagos realizados por las y los estudiantes de la universidad.",
     imagen: "/finanzas3.jpg",
     herramientas: [
-      { id: "Control ingresos propios", 
+      {
+        id: "control-ingresos-propios",
         titulo: "Control Ingresos Propios",
-        descripcion:"Esta herramienta permite la administración de conceptos de pago, el registro y consulta de los pagos de los estudiantes y personal externo que corresponden a ingresos propios de la universidad, se generan y descargan reportes por tipo y categoría.",
-        imagen:"/Datos.png",
+        descripcion: "Esta herramienta permite la administración de conceptos de pago, el registro y la consulta de los pagos de los estudiantes y del personal externo que corresponden a ingresos propios de la universidad. Se generan y descargan reportes por tipo y categoría.",
+        imagen: "/Datos.png",
         features: [
-          "Registro pagos de estudiantes",
-          "Registros pagos de aspirantes",
-          "Registro pagos de trabajadores y externos",
-          "Registros pagos referenciados",
+          "Registro de pagos de estudiantes",
+          "Registro de pagos de aspirantes",
+          "Registro de pagos de trabajadores y externos",
+          "Registro de pagos referenciados",
           "Consulta de pagos registrados",
-          "Administracion de conceptos",
+          "Administración de conceptos",
           "Reportes"
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
-   {
+  {
     id: 9,
     nombre: "Prontuario Institucional",
     background: "#2f7d6b",
-    descripcion: "El sistema permite la consulta histórica de los indicadores por eje de la institución, representados de forma tabular y gráfica.",
+    descripcion: "El sistema permite la consulta histórica de los indicadores por eje de la institución, representados de forma tabular y gráfica. Los datos se pueden exportar en un archivo de Excel e imprimir.",
     imagen: "/prontuario.jpg",
     herramientas: [
-      { id: "Prontuario Institucional", 
+      {
+        id: "prontuario-institucional",
         titulo: "Prontuario Institucional",
-        descripcion:"Esta herramienta permite la consulta histórica de los indicadores por eje de la universidad, representados de forma tabular y gráfica, los cuales se pueden exportar en un archivo de Excel e imprimir.",
-        imagen:"/Datos.png",
+        descripcion: "Esta herramienta permite la consulta histórica de los indicadores por eje de la universidad, representados de forma tabular y gráfica. Además, los indicadores se pueden exportar en un archivo de Excel e imprimir.",
+        imagen: "/Datos.png",
         features: [
           "Estadística básica",
           "Capital humano",
           "Proceso administrativo",
           "Calidad académica",
-          "Vinculación con enfoque global",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Vinculación con enfoque global"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
@@ -1166,52 +1208,58 @@ const modulos = [
     descripcion: "En este módulo, el Departamento de Personal autoriza la asignación de cargas horarias cuatrimestrales del personal docente y laboratorista por las Direcciones de Carrera, mismas que son validadas por la Secretaría Académica. Se realiza con base en las horas y el perfil de contratación.",
     imagen: "/distribucion_Horas.JPG",
     herramientas: [
-      { id: "Planeacion Académica", 
-        titulo: "Planeacion Académica",
-        descripcion:"Este módulo permite, que cada cuatrimestre, las Direcciones de Carrera realicen una propuesta de asignación de carga horaria del personal docente y laboratorista que pertenece al Área Académica que tienen a su cargo, Secretaría Académica consulta y realiza una validación previa a la revisión final y el Departamento de Personal valida la asignación definitiva que se aplicará para el periodo escolar correspondiente.",
-        imagen:"/Datos.png",
+      {
+        id: "planeacion-academica",
+        titulo: "Planeación Académica",
+        descripcion: "Este módulo permite que, cada cuatrimestre, las Direcciones de Carrera realicen una propuesta de asignación de carga horaria del personal docente y laboratorista a su cargo. La Secretaría Académica consulta y valida previamente la propuesta, y el Departamento de Personal aprueba la asignación definitiva para el período escolar correspondiente.",
+        imagen: "/Datos.png",
         features: [
           "Registro de planeación cuatrimetral",
-          "Validacion de planeación de dirección de carrera",
-          "Validación planeación final",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Validación de planeación de dirección de Carrera",
+          "Validación de planeación final"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
     id: 11,
     nombre: "Informes Globales",
     background: "#2f7d6b",
-    descripcion: "Este módulo permite generar un informe de resultados e informe integral del personal docente, que incluye los resultados de su evaluación de desempeño personal y docente, tutor y entre pares académicos.",
+    descripcion: "Este módulo permite generar un informe de resultados e informe integral del personal docente, que incluye los resultados de su evaluación de desempeño personal, docente, tutor y entre pares académicos.",
     imagen: "/prontuario2.jpg",
     herramientas: [
-      { id: "Informe de resultados", 
-        titulo: "Informe De Resultados",
-        descripcion:"Esta herramienta genera un informe de resultados por periodo escolar y personal docente sobre sus evaluaciones de desempeño personal, docente y tutor. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, se representan de forma tabular y gráfica.",
-        imagen:"/Datos.png",
+      {
+        id: "informe-de-resultados",
+        titulo: "Informe de Resultados",
+        descripcion: "Esta herramienta genera un informe de resultados por período escolar y personal docente sobre sus evaluaciones de desempeño personal, docente y tutor. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, y se representa de forma tabular y gráfica.",
+        imagen: "/Datos.png",
         features: [
           "Consultar informe de resultados",
-          "Imprimir informe de resultados",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Imprimir informe de resultados"
         ],
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "Evaluacion integral del docente", 
-        titulo: "Evaluacion Integral Del Docente",
-        descripcion:"Esta herramienta genera un informe de evaluación integral docente por periodo escolar y personal docente sobre sus evaluaciones de desempeño personal, docente, tutor y entre pares. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, se representan de forma tabular y gráfica.",
-        imagen:"/Datos.png",
+      {
+        id: "evaluacion-integral-del-docente",
+        titulo: "Evaluación Integral del Docente",
+        descripcion: "Esta herramienta genera un informe de evaluación integral del docente por período escolar y personal docente sobre sus evaluaciones de desempeño personal, docente, tutor y entre pares académicos. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, y se representa de forma tabular y gráfica.",
+        imagen: "/Datos.png",
         features: [
-          "Consultar evaluación integral de docente",
-          "Imprimir evaluación integral de docente",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Consultar evaluación integral del docente",
+          "Imprimir evaluación integral del docente"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
   {
@@ -1221,52 +1269,58 @@ const modulos = [
     descripcion: "Con el objetivo de mantener una comunicación confiable y segura entre el personal de la institución, se generaron herramientas que permiten el intercambio de mensajes y la administración y visualización de eventos de interés para toda la comunidad universitaria.",
     imagen: "/comunicacion-interna3.jpg",
     herramientas: [
-      { id: "comunicacion-interna", 
-        titulo: "Comunicacion Interna",
-        descripcion:"Permite al personal de la institución el intercambio de mensajes entre sí, a través de una herramienta de mensajería en la plataforma.  También se administran los eventos de la universidad, los cuales visualiza el personal y los estudiantes en la página principal en su sesión, se muestra el nombre del evento, tipo, fecha, hora y lugar en el que se realizará.",
-        imagen:"/Datos.png",
+      {
+        id: "comunicacion-interna",
+        titulo: "Comunicación Interna",
+        descripcion: "Permite al personal de la institución intercambiar mensajes entre sí a través de una herramienta de mensajería en la plataforma. También administra los eventos de la universidad, que los usuarios visualizan en la página principal de su sesión mostrando nombre, tipo, fecha, hora y lugar.",
+        imagen: "/Datos.png",
         features: [
-          "Mensajeria",
-          "Registro de notificaciones",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Mensajería",
+          "Registro de notificaciones"
         ],
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
       },
-      { id: "Desarrollo de software", 
-        titulo: "Desarrollo de software",
-        descripcion:"Permite informar a la comunidad universitaria sobre los proyectos de desarrollo de software que el equipo de desarrollo libera mensualmente y/o por integrante.",
-        imagen:"/Datos.png",
+      {
+        id: "desarrollo-de-software",
+        titulo: "Desarrollo de Software",
+        descripcion: "Permite informar a la comunidad universitaria sobre los proyectos de desarrollo de software que el equipo libera mensualmente y/o por integrante.",
+        imagen: "/Datos.png",
         features: [
           "Registro de proyectos",
-          "Consulta de liberaciones",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Consulta de liberaciones"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
   },
-   {
+  {
     id: 13,
     nombre: "Control de Documentos",
     background: "#2f7d6b",
-    descripcion: "Este módulo brinda las herramientas para la administración de los documentos y formatos que se suben en la plataforma, los cuales están disponibles para que todo el personal de la institución los consulte y/o descargue.",
+    descripcion: "Este módulo brinda herramientas para la administración de los documentos y formatos que se suben a la plataforma, los cuales están disponibles para que todo el personal los consulte o descargue.",
     imagen: "/control-doc.jpg",
     herramientas: [
-      { id: "Control de Documentos", 
+      {
+        id: "control-de-documentos",
         titulo: "Control de Documentos",
-        descripcion:" A través de estas herramientas se registran los documentos o formatos de los procesos institucionales y los del Sistema de Gestión Integral. Permite todo tipo de archivo, los documentos están disponibles para su consulta y/o descarga para personal de la institución, permite gestionar también los que estarán disponibles en  periodo de veda electoral.",
-        imagen:"/Datos.png",
+        descripcion: "A través de estas herramientas se registran los documentos y formatos de los procesos institucionales y del Sistema de Gestión Integral. Permite todo tipo de archivo; los documentos están disponibles para consulta o descarga y también se gestionan los que estarán habilitados durante el periodo de veda electoral.",
+        imagen: "/Datos.png",
         features: [
-          "Control de documentos",
-        ], 
-        imagenes: [
-          "/Datos.png", "/image.png"
+          "Control de documentos"
         ],
-      },
+        imagenes: [
+          "/Datos.png",
+          "/image.png"
+        ]
+      }
     ]
-  },
+  }
 ];
 
 export default modulos;

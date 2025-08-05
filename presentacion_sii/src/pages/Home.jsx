@@ -58,7 +58,7 @@ export default function Home() {
     if (timerRef.current) clearInterval(timerRef.current);
     timerRef.current = setInterval(() => {
       setActiveIndex((i) => (i + 1) % modulos.length);
-    }, 40000);
+    }, 20000);
   };
 
   useEffect(() => {
