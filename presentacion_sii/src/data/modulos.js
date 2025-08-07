@@ -30,8 +30,8 @@ const modulos = [
           "Reporte de registros"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/plantillaPersonal_1.jpg",
+          "/plantillaPersonal_2.jpg"
         ]
       },
       {
@@ -45,8 +45,8 @@ const modulos = [
           "Historial académico"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/perfilPersonal_1.jpg",
+          "/perfilPersonal_2.jpg"
         ]
       },
       {
@@ -63,8 +63,8 @@ const modulos = [
           "Producción profesional"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/curriculumVitae_1.jpg",
+          "/curriculumVitae_2.jpg"
         ]
       },
       {
@@ -78,8 +78,8 @@ const modulos = [
           "Seguimiento de cuestionario de autodiagnóstico - estudiante"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/cuestionarioAutodiagnostico_1.jpg",
+          "/cuestionarioAutodiagnostico_2.jpg"
         ]
       },
       {
@@ -110,8 +110,8 @@ const modulos = [
           "Reportes de incidencias"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/justificacionIncidencias_1.jpg",
+          "/justificacionIncidencias_2.jpg"
         ]
       },
       {
@@ -125,8 +125,8 @@ const modulos = [
           "Organigrama operativo"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/funcionesOrganigrama_1.jpg",
+          "/funcionesOrganigrama_2.jpg"
         ]
       },
       {
@@ -139,8 +139,8 @@ const modulos = [
           "Reporte de registros"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/herramientasDirectivos_1.jpg",
+          "/herramientasDirectivos_2.jpg"
         ]
       },
       {
@@ -158,8 +158,8 @@ const modulos = [
           "Nominación y elección de miembros C.E.P.C.I"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/evaluacionesPersonal_1.jpg",
+          "/evaluacionesPersonal_2.jpg"
         ]
       },
       {
@@ -175,8 +175,8 @@ const modulos = [
           "Descarga masiva de fotografías en un archivo ZIP"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/reportePersonalActivo_1.jpg",
+          "/reportePersonalActivo_2.jpg"
         ]
       }
     ]
