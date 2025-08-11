@@ -21,6 +21,11 @@ export default function ModuloHerramientaPage() {
     setIsSidebarOpen(window.innerWidth >= 640);
   }, [modId]);
 
+  // <-- Nuevo: resetear índice de imagen cuando cambie la herramienta o el módulo
+  useEffect(() => {
+    setCurrentImageIndex(0);
+  }, [selectedIdx, modId]);
+
   const filteredTools = herramientas.filter((t) =>
     t.titulo.toLowerCase().includes(searchTerm.toLowerCase())
   );
@@ -49,11 +54,10 @@ export default function ModuloHerramientaPage() {
       exit={{ opacity: 0 }}
       transition={{ duration: 0.5 }}
     >
-
       {/* Sidebar */}
-     <motion.aside
-        initial={{ x: '-100%' }}
-        animate={{ x: isSidebarOpen ? 0 : '-100%' }}
+      <motion.aside
+        initial={{ x: "-100%" }}
+        animate={{ x: isSidebarOpen ? 0 : "-100%" }}
         transition={{ type: "spring", stiffness: 200, damping: 25 }}
         className="fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col sm:p-8 p-4"
       >
@@ -179,6 +183,7 @@ export default function ModuloHerramientaPage() {
                   </motion.svg>
                 </button>
               </div>
+
               {/* Body */}
               <div className="p-6 overflow-y-auto flex flex-col sm:space-y-6">
                 {/* Carousel */}
@@ -186,6 +191,30 @@ export default function ModuloHerramientaPage() {
                   className="w-full max-w-3xl mx-auto my-4 flex flex-col items-center relative flex-shrink-0 mb-6"
                   style={{ minHeight: 230 }}
                 >
+                  {/* Contador de imágenes (overlay) */}
+                  {tool.imagenes.length > 1 && (
+                    <motion.div
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
+                      exit={{ opacity: 0 }}
+                      transition={{ duration: 0.25 }}
+                      className="
+                        absolute
+                        top-0         /* móvil: un poco más arriba */
+                        right-0       /* móvil: separación estándar desde la derecha */
+                        sm:top-0      /* escritorio: más abajo (ajusta si quieres) */
+                        sm:right-0    /* escritorio: más hacia la derecha para no tapar la imagen */
+                        md:right-1   /* pantallas más grandes: aún más a la derecha */
+                        bg-black bg-opacity-60 text-white text-sm px-3 py-1 rounded-md
+                        z-30 select-none shadow-lg pointer-events-none
+                      "
+                      aria-hidden="true"
+                    >
+                      {currentImageIndex + 1}/{tool.imagenes.length}
+                    </motion.div>
+                  )}
+
+
                   {/* Imagen */}
                   <div className="w-full flex justify-center items-center">
                     <AnimatePresence mode="wait">
@@ -202,6 +231,7 @@ export default function ModuloHerramientaPage() {
                       />
                     </AnimatePresence>
                   </div>
+
                   {/* Flechas debajo en móvil, a los lados en escritorio */}
                   {tool.imagenes.length > 1 && (
                     <div className="flex flex-row justify-center items-center mt-2 gap-4 sm:mt-0 sm:gap-0 sm:block">
@@ -274,8 +304,21 @@ export default function ModuloHerramientaPage() {
               {/* Image Modal */}
               {showImageModal && (
                 <AnimatePresence>
-                  <motion.div className="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setShowImageModal(false)}>
-                    <motion.img src={tool.imagenes[currentImageIndex]} alt={tool.titulo} className="max-h-[90vh] max-w-[90vw] object-contain rounded-xl shadow-2xl" initial={{ scale: 0.8 }} animate={{ scale: 1 }} exit={{ scale: 0.8 }} />
+                  <motion.div
+                    className="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    onClick={() => setShowImageModal(false)}
+                  >
+                    <motion.img
+                      src={tool.imagenes[currentImageIndex]}
+                      alt={tool.titulo}
+                      className="max-h-[90vh] max-w-[90vw] object-contain rounded-xl shadow-2xl"
+                      initial={{ scale: 0.8 }}
+                      animate={{ scale: 1 }}
+                      exit={{ scale: 0.8 }}
+                    />
                   </motion.div>
                 </AnimatePresence>
               )}
