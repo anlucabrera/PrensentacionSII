@@ -14,7 +14,7 @@ const modulos = [
     nombre: "Capital Humano",
     background: "#2f7d6b",
     descripcion: "Este módulo permite al Departamento de Personal administrar la plantilla laboral, así como consultar e integrar el currículum vitae del personal de la institución.",
-    imagen: "/Cap-Humano(1).jpg",
+    imagen: "/Capital_Humano/Cap-Humano(1).jpg",
     herramientas: [
       {
         id: "plantilla-personal",
