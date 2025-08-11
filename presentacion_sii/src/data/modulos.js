@@ -30,8 +30,8 @@ const modulos = [
           "Reporte de registros"
         ],
         imagenes: [
-          "/plantillaPersonal_1.jpg",
-          "/plantillaPersonal_2.jpg"
+          "/Capital_Humano/plantilla-personal/plantillaPersonal_1.jpg",
+          "/Capital_Humano/plantilla-personal/plantillaPersonal_2.jpg"
         ]
       },
       {
@@ -45,8 +45,8 @@ const modulos = [
           "Historial académico"
         ],
         imagenes: [
-          "/perfilPersonal_1.jpg",
-          "/perfilPersonal_2.jpg"
+          "/Capital_Humano/perfil-personal/perfilPersonal_1.jpg",
+          "/Capital_Humano/perfil-personal/perfilPersonal_2.jpg"
         ]
       },
       {
@@ -63,8 +63,8 @@ const modulos = [
           "Producción profesional"
         ],
         imagenes: [
-          "/curriculumVitae_1.jpg",
-          "/curriculumVitae_2.jpg"
+          "/Capital_Humano/curriculum-vitae/curriculumVitae_1.jpg",
+          "/Capital_Humano/curriculum-vitae/curriculumVitae_2.jpg"
         ]
       },
       {
@@ -78,8 +78,8 @@ const modulos = [
           "Seguimiento de cuestionario de autodiagnóstico - estudiante"
         ],
         imagenes: [
-          "/cuestionarioAutodiagnostico_1.jpg",
-          "/cuestionarioAutodiagnostico_2.jpg"
+          "/Capital_Humano/cuestionario-autodiagnostico/cuestionarioAutodiagnostico_1.jpg",
+          "/Capital_Humano/cuestionario-autodiagnostico/cuestionarioAutodiagnostico_2.jpg"
         ]
       },
       {
@@ -110,8 +110,8 @@ const modulos = [
           "Reportes de incidencias"
         ],
         imagenes: [
-          "/justificacionIncidencias_1.jpg",
-          "/justificacionIncidencias_2.jpg"
+          "/Capital_Humano/justificacion-incidencias/justificacionIncidencias_1.jpg",
+          "/Capital_Humano/justificacion-incidencias/justificacionIncidencias_2.jpg"
         ]
       },
       {
@@ -125,8 +125,8 @@ const modulos = [
           "Organigrama operativo"
         ],
         imagenes: [
-          "/funcionesOrganigrama_1.jpg",
-          "/funcionesOrganigrama_2.jpg"
+          "/Capital_Humano/funciones-y-organigramas/funcionesOrganigrama_1.jpg",
+          "/Capital_Humano/funciones-y-organigramas/funcionesOrganigrama_2.jpg"
         ]
       },
       {
@@ -139,8 +139,8 @@ const modulos = [
           "Reporte de registros"
         ],
         imagenes: [
-          "/herramientasDirectivos_1.jpg",
-          "/herramientasDirectivos_2.jpg"
+          "/Capital_Humano/herramientas-para-directivos/herramientasDirectivos_1.jpg",
+          "/Capital_Humano/herramientas-para-directivos/herramientasDirectivos_2.jpg"
         ]
       },
       {
@@ -158,8 +158,8 @@ const modulos = [
           "Nominación y elección de miembros C.E.P.C.I"
         ],
         imagenes: [
-          "/evaluacionesPersonal_1.jpg",
-          "/evaluacionesPersonal_2.jpg"
+          "/Capital_Humano/evaluaciones-a-personal/evaluacionesPersonal_1.jpg",
+          "/Capital_Humano/evaluaciones-a-personal/evaluacionesPersonal_2.jpg"
         ]
       },
       {
@@ -175,8 +175,8 @@ const modulos = [
           "Descarga masiva de fotografías en un archivo ZIP"
         ],
         imagenes: [
-          "/reportePersonalActivo_1.jpg",
-          "/reportePersonalActivo_2.jpg"
+          "/Capital_Humano/reportes-personal-activo/reportePersonalActivo_1.jpg",
+          "/Capital_Humano/reportes-personal-activo/reportePersonalActivo_2.jpg"
         ]
       }
     ]
@@ -212,8 +212,9 @@ const modulos = [
           "Seguimiento"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Documentos_para_Correspondencia/imagen_1.jpg",
+          "/Documentos_para_Correspondencia/imagen_2.jpg",
+          "/Documentos_para_Correspondencia/imagen_3.jpg",
         ]
       }
     ]
@@ -236,8 +237,9 @@ const modulos = [
           "Historial académico"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Sistema_de_Gestión_Integral/imagen_1.jpg",
+          "/Sistema_de_Gestión_Integral/imagen_2.jpg",
+          "/Sistema_de_Gestión_Integral/imagen_3.jpg"
         ]
       }
     ]
@@ -263,10 +265,8 @@ const modulos = [
           "Niveles de desempeño"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png",
-          "/inicio.png",
-          "/inicio_movil.png"
+          "/Control_Escolar/planes-de-estudio/planesEstudio_1.jpg",
+          "/Control_Escolar/planes-de-estudio/planesEstudio_2.jpg",
         ]
       },
       {
@@ -286,7 +286,9 @@ const modulos = [
           "Categorías, evidencias e instrumentos de evaluación"
         ],
         imagenes: [
-          "/Datos.png"
+          "/Control_Escolar/administracion-de-catalogos/administracionCatalogos_1.jpg",
+          "/Control_Escolar/administracion-de-catalogos/administracionCatalogos_2.jpg",
+          "/Control_Escolar/administracion-de-catalogos/administracionCatalogos_3.jpg"
         ]
       },
       {
@@ -299,8 +301,8 @@ const modulos = [
           "Aperturas extemporáneas"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/eventos-escolares/eventosEscolares_1.jpg",
+          "/Control_Escolar/eventos-escolares/eventosEscolares_2.jpg"
         ]
       },
       {
@@ -314,8 +316,9 @@ const modulos = [
           "Fusión de grupos"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/gestion-de-grupos/gestionGrupos_1.jpg",
+          "/Control_Escolar/gestion-de-grupos/gestionGrupos_2.jpg",
+          "/Control_Escolar/gestion-de-grupos/gestionGrupos_3.jpg"
         ]
       },
       {
@@ -333,8 +336,9 @@ const modulos = [
           "Generación de cita aspirante"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/proceso-de-inscripcion/procesoInscripcion_1.jpg",
+          "/Control_Escolar/proceso-de-inscripcion/procesoInscripcion_2.jpg",
+          "/Control_Escolar/proceso-de-inscripcion/procesoInscripcion_3.jpg",
         ]
       },
       {
@@ -397,8 +401,8 @@ const modulos = [
           "Generación de credencial"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/credencializacion/credencializacion_1.jpg",
+          "/Control_Escolar/credencializacion/credencializacion_2.jpg",
         ]
       },
       {
@@ -410,8 +414,8 @@ const modulos = [
           "Registro de estudiantes de servicio social"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/estudiantes-servicio-social/estudiantesServicioSocial_1.jpg",
+          "/Control_Escolar/estudiantes-servicio-social/estudiantesServicioSocial_2.jpg",
         ]
       },
       {
@@ -423,8 +427,8 @@ const modulos = [
           "Registro de estudiantes de movilidad"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/estudiantes-movilidad/estudiantesMovilidad_1.jpg",
+          "/Control_Escolar/estudiantes-movilidad/estudiantesMovilidad_2.jpg",
         ]
       },
       {
@@ -441,8 +445,11 @@ const modulos = [
           "Imprimir planeación cuatrimestral"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_1.jpg",
+          "/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_2.jpg",
+          "/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_3.jpg",
+          "/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_4.jpg",
+          "/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_5.jpg",
         ]
       },
       { id: "registro-de-calificaciones", 
@@ -461,7 +468,12 @@ const modulos = [
           "Acta final"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_1.jpg", 
+          "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_2.jpg",
+          "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_3.jpg",
+          "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_4.jpg",
+          "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_5.jpg",
+          "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_6.jpg",
         ],
       },
       { id: "asesorias-y-tutorías", 
@@ -484,7 +496,11 @@ const modulos = [
           "Seguimiento a tutorías y asesorías (concentrados cuatrimestrales, consulta mensual y cuatrimestral)",
         ],
         imagenes: [
-          "/Datos.png", "/image.png" , "/inicio_movil.png"
+          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_1.jpg",
+          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_2.jpg",
+          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_3.jpg",
+          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_4.jpg",
+          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_5.jpg", 
         ],
       },
       { id: "asistencias-universidad", 
@@ -496,7 +512,8 @@ const modulos = [
           "Consulta de asistencias a la universidad",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Datos.png", 
+          "/image.png"
         ],
       },
       { id: "asistencias-clases", 
@@ -509,7 +526,9 @@ const modulos = [
           "Concentrado de asistencias",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/asistencias-clases/asistenciasClases_1.jpg", 
+          "/Control_Escolar/asistencias-clases/asistenciasClases_2.jpg",
+          "/Control_Escolar/asistencias-clases/asistenciasClases_3.jpg",
         ],
       },
       { id: "bajas", 
@@ -526,7 +545,11 @@ const modulos = [
           "Eliminar inscripción activa",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/bajas/bajas_1.jpg",
+          "/Control_Escolar/bajas/bajas_2.jpg",
+          "/Control_Escolar/bajas/bajas_3.jpg",
+          "/Control_Escolar/bajas/bajas_4.jpg",
+          "/Control_Escolar/bajas/bajas_5.jpg",
         ],
       },
       { id: "análisis-de-logros-de-atributos", 
@@ -539,7 +562,8 @@ const modulos = [
           "Registro de análisis final de logro",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/análisis-de-logros-de-atributos/analisisLogroAtributos_1.jpg",
+          "/Control_Escolar/análisis-de-logros-de-atributos/analisisLogroAtributos_2.jpg",
         ],
       },
       { id: "historial-de-movimientos", 
@@ -550,7 +574,7 @@ const modulos = [
           "Historial de movimientos estudiante",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/historial-de-movimientos/historialMovimientos_1.jpg",
         ],
       },
       { id: "préstamo-de-documentos", 
@@ -561,7 +585,7 @@ const modulos = [
           "Préstamo de documentos",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/préstamo-de-documentos/prestamoDocumentos_1.jpg",
         ],
       },
       { id: "documentos-oficiales", 
@@ -573,7 +597,8 @@ const modulos = [
           "Consulta de documentos oficiales",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/documentos-oficiales/documentosOficiales_1.jpg",
+          "/Control_Escolar/documentos-oficiales/documentosOficiales_2.jpg",
         ],
       },
       { id: "suspencion-de-cuentas", 
@@ -585,7 +610,8 @@ const modulos = [
           "Listado de estudiantes con cuenta suspendida - Dirección de área académica y tutor.",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/suspencion-de-cuentas/suspensionCuentas_1.jpg",
+          "/Control_Escolar/suspencion-de-cuentas/suspensionCuentas_2.jpg",
         ],
       },
       { id: "cédula-de-identificación", 
@@ -596,7 +622,8 @@ const modulos = [
           "Consulta de cédula de identificación (tutor, área de psicopedagogía y departamento de servicios escolares)",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/cédula-de-identificación/cedulaIdentificacion_1.jpg",
+          "/Control_Escolar/cédula-de-identificación/cedulaIdentificacion_2.jpg",
         ],
       },
       { id: "perfil-del-estudiante", 
@@ -609,7 +636,9 @@ const modulos = [
           "Cambio de contraseña"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/perfil-del-estudiante/perfilEstudiante_1.jpg",
+          "/Control_Escolar/perfil-del-estudiante/perfilEstudiante_2.jpg",
+          "/Control_Escolar/perfil-del-estudiante/perfilEstudiante_3.jpg",
         ],
       },
       { id: "seguro-facultativo", 
@@ -623,7 +652,9 @@ const modulos = [
           "Bloqueo de cuentas por seguro facultativo sin validar"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/seguro-facultativo/seguroFacultativo_1.jpg", 
+          "/Control_Escolar/seguro-facultativo/seguroFacultativo_2.jpg",
+          "/Control_Escolar/seguro-facultativo/seguroFacultativo_3.jpg",
         ],
       },
       { id: "expediente-clínico", 
@@ -636,7 +667,9 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/expediente-clínico/expedienteClinico_1.jpg", 
+          "/Control_Escolar/expediente-clínico/expedienteClinico_2.jpg",
+          "/Control_Escolar/expediente-clínico/expedienteClinico_3.jpg",
         ],
       },
        { id: "reportes-académicos", 
@@ -655,7 +688,13 @@ const modulos = [
           "Deserción académica",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_1.jpg", 
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_2.jpg",
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_3.jpg",
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_4.jpg",
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_5.jpg",
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_6.jpg",
+          "/Control_Escolar/reportes-académicos/reportesAcademicos_7.jpg",
         ],
       },
        { id: "servicios-bibliotecarios", 
@@ -671,7 +710,12 @@ const modulos = [
           "Acceso a biblioteca",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_1.jpg",
+          "/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_2.jpg",
+          "/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_3.jpg",
+          "/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_4.jpg",
+          "/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_5.jpg",
+          "/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_6.jpg",
         ],
       },
       { id: "acceso-a-laboratotios", 
@@ -684,7 +728,9 @@ const modulos = [
           "Gestión de laboratorios",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_1.jpg",
+          "/Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_2.jpg",
+          "/Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_3.jpg",
         ],
       },
       { id: "becas-institucionales", 
@@ -702,7 +748,15 @@ const modulos = [
           "Exportar a módulo de registro - Servicios estudiantiles"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_1.jpg", 
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_2.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_3.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_4.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_5.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_6.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_7.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_8.jpg",
+          "/Control_Escolar/becas-institucionales/becasInstitucionales_9.jpg",
         ],
       },
       { id: "actividades-de-cede", 
@@ -716,7 +770,10 @@ const modulos = [
           "Actividades de formación ntegral – Estudiante",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/actividades-de-cede/actividadesCEDE_1.jpg",
+          "/Control_Escolar/actividades-de-cede/actividadesCEDE_2.jpg",
+          "/Control_Escolar/actividades-de-cede/actividadesCEDE_3.jpg",
+          "/Control_Escolar/actividades-de-cede/actividadesCEDE_4.jpg",
         ],
       },
       { id: "visitas-indrustiales", 
