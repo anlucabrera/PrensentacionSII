@@ -186,7 +186,7 @@ const modulos = [
     nombre: "Documentos para Correspondencia",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de Rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
-    imagen: "doc-correspondenci-2(2).jpg",
+    imagen: "/Documentos_para_Correspondencia//doc-correspondenci-2(2).jpg",
     herramientas: [
       {
         id: "documentos-correspondencia",
@@ -224,7 +224,7 @@ const modulos = [
     nombre: "Sistema de Gestión Integral",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se registran los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-    imagen: "/SGI(2).jpg",
+    imagen: "/Sistema_de_Gestión_Integral/SGI(2).jpg",
     herramientas: [
       {
         id: "sistema-gestion-integral",
@@ -249,7 +249,7 @@ const modulos = [
     nombre: "Control Escolar",
     background: "#2f7d6b",
     descripcion: "Este módulo brinda a las y los estudiantes y a las áreas de la universidad involucradas en su formación académica las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas, desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
-    imagen: "/control-escolar-2v2.JPG",
+    imagen: "/Control_Escolar/control-escolar-2v2.JPG",
     herramientas: [
       {
         id: "planes-de-estudio",
@@ -1120,7 +1120,7 @@ const modulos = [
     nombre: "Programa Anual de Trabajo",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y los recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimiento de actividades institucionales y por área.",
-    imagen: "/PAT.JPG",
+    imagen: "/Programa_Anual_de_Trabajo/PAT.JPG",
     herramientas: [
       {
         id: "pat-areas",
@@ -1160,7 +1160,16 @@ const modulos = [
           "Administrador SREFI"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_1.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_2.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_3.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_4.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_5.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_6.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_7.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_8.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_9.jpg",
+          "/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_10.jpg",     
         ]
       }
     ]
@@ -1170,7 +1179,7 @@ const modulos = [
     nombre: "Módulos de Registro",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del Programa Operativo Anual. Además, brinda las herramientas para gestionar los módulos habilitados para las áreas y/o usuarios, y para cambiar de mes el registro en caso de ser requerido.",
-    imagen: "/mod-registro4.jpg",
+    imagen: "/Módulos_de_Registro/mod-registro4.jpg",
     herramientas: [
       {
         id: "eventos-de-registro",
@@ -1181,8 +1190,8 @@ const modulos = [
           "Administración de eventos de registro"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Módulos_de_Registro/eventos-de-registro/eventosRegistro_1.jpg",
+          "/Módulos_de_Registro/eventos-de-registro/eventosRegistro_2.jpg",
         ]
       },
       {
@@ -1194,8 +1203,7 @@ const modulos = [
           "Gestión de usuarios de módulos de registro"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Módulos_de_Registro/gestion-de-usuarios/gestionUsuarios.jpg",
         ]
       },
       {
@@ -1207,8 +1215,7 @@ const modulos = [
           "Gestión de módulos de registro"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Módulos_de_Registro/gestion-de-modulos/gestionModulos.jpg",
         ]
       },
       {
@@ -1224,8 +1231,12 @@ const modulos = [
           "Consultar información"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_1.jpg",
+          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_2.jpg",
+          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_3.jpg",
+          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_4.jpg",
+          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_5.jpg",
+          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_6.jpg",
         ]
       },
       {
@@ -1237,8 +1248,7 @@ const modulos = [
           "Descargar archivos"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Módulos_de_Registro/repositorio-de-archivos/repositorioArchivos.jpg",
         ]
       }
     ]
@@ -1248,7 +1258,7 @@ const modulos = [
     nombre: "Trámites de Finanzas",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, el personal de la institución registra de manera electrónica los trámites de pago de viáticos, lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
-    imagen: "/finanzas2.jpg",
+    imagen: "/Trámites de Finanzas/finanzas2.jpg",
     herramientas: [
       {
         id: "tramites-de-finanzas",
@@ -1262,8 +1272,13 @@ const modulos = [
           "Validación área de fiscalización y pagos"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Trámites de Finanzas/tramitesFinanzas_1.jpg",
+          "/Trámites de Finanzas/tramitesFinanzas_2.jpg",
+          "/Trámites de Finanzas/tramitesFinanzas_3.jpg",
+          "/Trámites de Finanzas/tramitesFinanzas_4.jpg",
+          "/Trámites de Finanzas/tramitesFinanzas_5.jpg",
+          "/Trámites de Finanzas/tramitesFinanzas_6.jpg",
+          "/Trámites de Finanzas/tramitesFinanzas_7.jpg",
         ]
       }
     ]
@@ -1273,7 +1288,7 @@ const modulos = [
     nombre: "Sistema para Control de Ingresos Propios",
     background: "#2f7d6b",
     descripcion: "El sistema permite que el personal designado de ingresos propios registre y controle los pagos realizados por las y los estudiantes de la universidad.",
-    imagen: "/finanzas3.jpg",
+    imagen: "/Sistema_para_Control_de_Ingresos_Propios/finanzas3.jpg",
     herramientas: [
       {
         id: "control-ingresos-propios",
@@ -1307,7 +1322,7 @@ const modulos = [
     nombre: "Prontuario Institucional",
     background: "#2f7d6b",
     descripcion: "El sistema permite la consulta histórica de los indicadores por eje de la institución, representados de forma tabular y gráfica. Los datos se pueden exportar en un archivo de Excel e imprimir.",
-    imagen: "/prontuario.jpg",
+    imagen: "/Prontuario_Institucional/prontuario.jpg",
     herramientas: [
       {
         id: "prontuario-institucional",
@@ -1322,8 +1337,21 @@ const modulos = [
           "Vinculación con enfoque global"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Prontuario_Institucional/prontuarioInstitucional_1.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_2.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_3.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_4.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_5.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_6.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_7.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_8.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_9.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_10.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_11.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_12.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_13.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_14.jpg",
+          "/Prontuario_Institucional/prontuarioInstitucional_15.jpg",
         ]
       }
     ]
@@ -1394,7 +1422,7 @@ const modulos = [
     nombre: "Comunicación Interna",
     background: "#2f7d6b",
     descripcion: "Con el objetivo de mantener una comunicación confiable y segura entre el personal de la institución, se generaron herramientas que permiten el intercambio de mensajes y la administración y visualización de eventos de interés para toda la comunidad universitaria.",
-    imagen: "/comunicacion-interna3.jpg",
+    imagen: "/Comunicación_Interna/comunicacion-interna3.jpg",
     herramientas: [
       {
         id: "comunicacion-interna",
@@ -1406,8 +1434,11 @@ const modulos = [
           "Registro de notificaciones"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_1.jpg",
+          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_2.jpg",
+          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_3.jpg",
+          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_4.jpg",
+          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_5.jpg",
         ]
       },
       {
@@ -1420,8 +1451,8 @@ const modulos = [
           "Consulta de liberaciones"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Comunicación_Interna/desarrollo-de-software/desarrolloSoftware_1.jpg",
+          "/Comunicación_Interna/desarrollo-de-software/desarrolloSoftware_2.jpg",
         ]
       }
     ]
@@ -1431,7 +1462,7 @@ const modulos = [
     nombre: "Control de Documentos",
     background: "#2f7d6b",
     descripcion: "Este módulo brinda herramientas para la administración de los documentos y formatos que se suben a la plataforma, los cuales están disponibles para que todo el personal los consulte o descargue.",
-    imagen: "/control-doc.jpg",
+    imagen: "/Control_de_Documentos/control-doc.jpg",
     herramientas: [
       {
         id: "control-de-documentos",
@@ -1442,8 +1473,8 @@ const modulos = [
           "Control de documentos"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_de_Documentos/controlDocumentos_1.jpg",
+          "/Control_de_Documentos/controlDocumentos_2.jpg",
         ]
       }
     ]
