@@ -512,8 +512,8 @@ const modulos = [
           "Consulta de asistencias a la universidad",
         ],
         imagenes: [
-          "/Datos.png", 
-          "/image.png"
+          "/Control_Escolar/asistencias-universidad/asistenciasUniversidad_1.jpg", 
+          "/Control_Escolar/asistencias-universidad/asistenciasUniversidad_2.jpg",
         ],
       },
       { id: "asistencias-clases", 
@@ -807,7 +807,11 @@ const modulos = [
           "Seguimiento – Estudiante, personal activo, persona o empresa.",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_1.jpg", 
+          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_2.jpg",
+          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_3.jpg",
+          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_4.jpg",
+          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_5.jpg",
         ],
       },
       { id: "carta-responsiva-y-cursos-imms", 
@@ -823,7 +827,11 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_1.jpg",
+          "/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_2.jpg",
+          "/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_3.jpg",
+          "/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_4.jpg",
+          "/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_5.jpg",
         ],
       },
       { id: "solicitud-estudiantes-de-estadía", 
@@ -837,7 +845,12 @@ const modulos = [
           "Seguimiento de solicitudes – Coordinación de estadías",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_1.jpg", 
+          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_2.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_3.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_4.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_5.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_6.jpg",
         ],
       },
       { id: "expedientes-de-estadías", 
@@ -858,7 +871,16 @@ const modulos = [
           "Descarga de formatos de estadía",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_1.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_2.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_3.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_4.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_5.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_6.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_7.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_8.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_9.jpg",
+          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_10.jpg",
         ],
       },
       { id: "seguimiento-estadía-técnica-academia", 
@@ -881,7 +903,12 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_1.jpg",
+          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_2.jpg",
+          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_3.jpg",
+          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_4.jpg",
+          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_5.jpg",
+          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_6.jpg",
         ],
       },
       { id: "seguimiento-estadía-técnica-vinculación", 
@@ -902,7 +929,9 @@ const modulos = [
           },
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/seguimiento-estadía-técnica-vinculación/seguimientoEstTecVinc_1.jpg", 
+          "/Control_Escolar/seguimiento-estadía-técnica-vinculación/seguimientoEstTecVinc_2.jpg",
+          "/Control_Escolar/seguimiento-estadía-técnica-vinculación/seguimientoEstTecVinc_3.jpg",
         ],
       },
       { id: "impresión-de-documentos", 
@@ -914,7 +943,11 @@ const modulos = [
           "Documentos parciales",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_1.jpg",
+          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_2.jpg",
+          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_3.jpg",
+          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_4.jpg",
+          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_5.jpg", 
         ],
       },
       { id: "liberación-de-no-adeudo", 
@@ -939,7 +972,8 @@ const modulos = [
           "Consulta de carta de no adeudo para el estudiante.",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/liberación-de-no-adeudo/liberacionNoAdeudo_1.jpg", 
+          "/Control_Escolar/liberación-de-no-adeudo/liberacionNoAdeudo_2.jpg",
         ],
       },
       { id: "expediente-de-titulación", 
@@ -957,7 +991,12 @@ const modulos = [
           "Nota: herramienta para descarga del listado en un archivo de excel y las fotografías cargadas en el sistema en un archivo .zip.",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_1.jpg", 
+          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_2.jpg",
+          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_3.jpg",
+          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_4.jpg",
+          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_5.jpg",
+          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_6.jpg",
         ],
       },
       { id: "título-electrónico", 
@@ -970,7 +1009,8 @@ const modulos = [
           "Cargar título electrónico",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/título-electrónico/tituloElectronico_1.jpg",
+          "/Control_Escolar/título-electrónico/tituloElectronico_2.jpg",
         ],
       },
       { id: "servicio-social-terapia-física", 
@@ -989,7 +1029,15 @@ const modulos = [
           "Formatos servicio social",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_1.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_2.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_3.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_4.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_5.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_6.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_7.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_8.jpg",
+          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_9.jpg",
         ],
       },
       { id: "gestión-de-bolsa-de-trabajo", 
@@ -1001,7 +1049,9 @@ const modulos = [
           "Expediente para seguimiento de egresados y bolsa de trabajo",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/gestión-de-bolsa-de-trabajo/gestionBolsaTrabajo_1.jpg", 
+          "/Control_Escolar/gestión-de-bolsa-de-trabajo/gestionBolsaTrabajo_2.jpg",
+          "/Control_Escolar/gestión-de-bolsa-de-trabajo/gestionBolsaTrabajo_3.jpg",
         ],
       },
       { id: "evaluaciones-docente", 
@@ -1016,7 +1066,10 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/evaluaciones-docente/evaluacionDocente_1.jpg", 
+          "/Control_Escolar/evaluaciones-docente/evaluacionDocente_2.jpg",
+          "/Control_Escolar/evaluaciones-docente/evaluacionDocente_3.jpg",
+          "/Control_Escolar/evaluaciones-docente/evaluacionDocente_4.jpg",
         ],
       },
       { id: "cuestionarios-estudiantes", 
@@ -1034,7 +1087,8 @@ const modulos = [
           "Seguimiento test de aprendizaje",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/cuestionarios-estudiantes/cuestionariosEstudiantes_1.jpg", 
+          "/Control_Escolar/cuestionarios-estudiantes/cuestionariosEstudiantes_2.jpg",
         ],
       },
       { id: "encuestas", 
@@ -1052,7 +1106,11 @@ const modulos = [
           "Seguimiento a encuesta a empleadores",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Control_Escolar/encuestas/encuestas_1.jpg",
+          "/Control_Escolar/encuestas/encuestas_2.jpg",
+          "/Control_Escolar/encuestas/encuestas_3.jpg",
+          "/Control_Escolar/encuestas/encuestas_4.jpg",
+          "/Control_Escolar/encuestas/encuestas_5.jpg",
         ],
       }
     ]
@@ -1065,7 +1123,7 @@ const modulos = [
     imagen: "/PAT.JPG",
     herramientas: [
       {
-        id: "Pat-Areas",
+        id: "pat-areas",
         titulo: "PAT Áreas",
         descripcion: "Este submódulo brinda las herramientas para que cada área de la institución calendarice y registre las actividades que realizará durante el ejercicio fiscal, asigne y justifique los recursos que empleará para la ejecución de cada una de ellas. Durante el ejercicio fiscal, evaluará las actividades que registró y subirá evidencias que demuestren su realización. También podrá consultar los programas de trabajo de otros ejercicios fiscales y el avance del cumplimiento de actividades institucionales y del área.",
         imagen: "/Datos.png",
@@ -1080,11 +1138,15 @@ const modulos = [
           "Estatus"
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/Programa_Anual_de_Trabajo/pat-areas/patAreas_1.jpg",
+          "/Programa_Anual_de_Trabajo/pat-areas/patAreas_2.jpg",
+          "/Programa_Anual_de_Trabajo/pat-areas/patAreas_3.jpg",
+          "/Programa_Anual_de_Trabajo/pat-areas/patAreas_4.jpg",
+          "/Programa_Anual_de_Trabajo/pat-areas/patAreas_5.jpg",
         ]
       },
       {
-        id: "Pat-Administrador",
+        id: "pat-administrador",
         titulo: "PAT Administrador",
         descripcion: "A través de estas herramientas, la Dirección de Planeación y Evaluación valida el programa anual de trabajo de cada área. Durante el ejercicio fiscal, consulta las evidencias y la evaluación de cada actividad, asigna a los responsables del proceso por área y registra el calendario de evaluación. La Subdirección de Recursos Financieros asigna, valida y aplica cambios al presupuesto, además de consultar informes y la justificación de los recursos utilizados.",
         imagen: "/Datos.png",
@@ -1228,8 +1290,14 @@ const modulos = [
           "Reportes"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_1.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_2.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_3.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_4.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_5.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_6.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_7.jpg",
+          "/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_8.jpg",
         ]
       }
     ]
