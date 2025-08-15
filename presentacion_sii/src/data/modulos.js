@@ -20,8 +20,8 @@ const modulos = [
         id: "plantilla-personal",
         titulo: "Plantilla Personal",
         descripcion: "Este conjunto de herramientas permite al Departamento de Personal administrar la plantilla laboral de la institución, las áreas, categorías y fotografías del personal. Además, valida incidencias, consulta currículum vitae, beneficiarios y contactos de emergencia registrados previamente por el personal que labora en la institución.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Activo",
           "Altas y bajas",
           "Configuración",
@@ -38,8 +38,8 @@ const modulos = [
         id: "perfil-personal",
         titulo: "Perfil del Personal",
         descripcion: "El personal que labora en la institución cuenta con herramientas para consultar la información registrada en su perfil personal, la cual incluye datos personales y académicos, funciones, registro de contactos de emergencia, cambio de contraseña y accesos directos a otras herramientas. Para el personal que es o ha sido docente, se habilita un apartado en el que puede visualizar el historial de carga académica por período escolar.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Ver datos personales",
           "Actualizar contactos de emergencia",
           "Historial académico"
@@ -53,8 +53,8 @@ const modulos = [
         id: "curriculum-vitae",
         titulo: "Currículum Vitae",
         descripcion: "Este submódulo proporciona al personal de la institución las herramientas para integrar, actualizar, generar e imprimir su currículum vitae. Puede subir sus documentos personales y aquellos que comprueben su formación académica, experiencia laboral, actualización profesional y reconocimientos obtenidos; además, en caso de que aplique, desarrollos de software, innovaciones creadas e información relacionada con cuerpos académicos y/o trabajos personales con base en el formato de CONACYT.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Datos personales",
           "Educación",
           "Habilidades",
@@ -71,8 +71,8 @@ const modulos = [
         id: "cuestionario-autodiagnostico",
         titulo: "Cuestionario Autodiagnóstico",
         descripcion: "Esta herramienta permite que el personal responda el cuestionario de autodiagnóstico, cuyo objetivo es recabar información para identificar el estado de vulnerabilidad existente en la comunidad universitaria y establecer acciones responsables para un retorno seguro a las actividades académicas prácticas.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Cuestionario de autodiagnóstico",
           "Seguimiento de cuestionario de autodiagnóstico - trabajador",
           "Seguimiento de cuestionario de autodiagnóstico - estudiante"
@@ -86,8 +86,8 @@ const modulos = [
         id: "entradas-y-salidas",
         titulo: "Entradas y Salidas",
         descripcion: "Esta herramienta permite el registro de ingreso y salida de los trabajadores por acceso peatonal y/o vehicular. El personal de vigilancia registrará el resultado de la toma de temperatura y los síntomas presentados. También se registrarán las salidas intermedias y las salidas con pase. El Departamento de Personal puede generar y descargar reportes quincenales o por período determinado.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Control de acceso e identificación de síntomas",
           "Consulta de registros de entradas y salidas"
         ],
@@ -100,8 +100,8 @@ const modulos = [
         id: "justificacion-incidencias",
         titulo: "Justificación de Incidencias",
         descripcion: "El personal que labora en la institución cuenta con la herramienta de registro de incidencias (inasistencia, retardo, salida anticipada, omisión de registro de entrada o salida) y con la opción de cargar evidencia en caso de contar con incapacidad médica o permiso de cuidados otorgado por ISSSTEP. Además, permite el registro de actividades remotas realizadas mediante home office, en caso de ser requerido. Posteriormente, las incidencias serán validadas por su área superior. El Departamento de Personal genera reportes de incidencias para tomar las acciones pertinentes.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Incidencias",
           "Incapacidad",
           "Cuidados",
@@ -118,8 +118,8 @@ const modulos = [
         id: "funciones-y-organigramas",
         titulo: "Funciones y Organigramas",
         descripcion: "El Departamento de Personal puede administrar (registrar, editar, eliminar y consultar) las funciones generales y específicas por puesto. Todo el personal que labora en la institución puede consultar sus funciones y la estructura orgánica de la universidad.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Administración de funciones",
           "Consulta de funciones",
           "Organigrama operativo"
@@ -133,8 +133,8 @@ const modulos = [
         id: "herramientas-para-directivos",
         titulo: "Herramientas para Directivos",
         descripcion: "Permite a las y los directivos de las áreas consultar información de su personal subordinado, tal como currículum vitae, datos personales, funciones, experiencia docente, historial de registro de incidencias y avance en el registro de currículum vitae.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Perfil de subordinados(as)",
           "Reporte de registros"
         ],
@@ -147,8 +147,8 @@ const modulos = [
         id: "evaluaciones-a-personal",
         titulo: "Evaluaciones al Personal",
         descripcion: "A través de estas herramientas se aplican cuestionarios con el objetivo de evaluar el desempeño laboral, las habilidades y el clima laboral del personal administrativo y docente de la institución.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Evaluación y seguimiento del clima laboral",
           "Evaluación y seguimiento del desempeño personal",
           "Evaluación 360°",
@@ -166,8 +166,8 @@ const modulos = [
         id: "reportes-personal-activo",
         titulo: "Reportes de Personal Activo",
         descripcion: "A través de esta herramienta se puede consultar y descargar un listado de información concentrado por edad, nivel educativo y antigüedad del personal activo. Los concentrados se generan por categoría oficial (profesor por asignatura, profesores de tiempo completo y personal administrativo), por parámetros de filtro y por sexo (total de mujeres y hombres).",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Listado de personal activo",
           "Concentrado por edad",
           "Concentrado por nivel educativo",
@@ -192,8 +192,8 @@ const modulos = [
         id: "documentos-correspondencia",
         titulo: "Documentos para Correspondencia",
         descripcion: "Este conjunto de herramientas permite a todas las áreas que integran la universidad registrar los diferentes tipos de documentos expedidos con folio de Rectoría y cargar el acuse correspondiente. Rectoría valida o cancela acuses y captura comentarios en caso de ser requerido. Los documentos registrados se pueden consultar y descargar por período, ejercicio fiscal o área.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           {
             title: "Registro de documentos",
             items: [
@@ -230,8 +230,8 @@ const modulos = [
         id: "sistema-gestion-integral",
         titulo: "Sistema de Gestión Integral",
         descripcion: "Este conjunto de herramientas permite el registro de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Ver datos personales",
           "Actualizar contactos de emergencia",
           "Historial académico"
@@ -255,8 +255,8 @@ const modulos = [
         id: "planes-de-estudio",
         titulo: "Planes de Estudio",
         descripcion: "Este submódulo proporciona las herramientas para que las direcciones de carrera registren los planes de estudio de los programas educativos que pertenecen a su área académica, permitiendo su alineación a los atributos de egreso, indicadores, objetivos educacionales, criterios y niveles de desempeño.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Planes de estudio",
           "Asignaturas",
           "Unidad temática",
@@ -273,8 +273,8 @@ const modulos = [
         id: "administracion-de-catalogos",
         titulo: "Administración de Catálogos",
         descripcion: "Este submódulo permite que el departamento de servicios escolares administre (registre, actualice, active/desactive o elimine) opciones de los catálogos, como ciclos y períodos escolares, generaciones, tipos de aspirantes y estudiantes, tipos y causas de baja, categorización de bajas, tipos de beca, datos del proceso de admisión, documentación para procesos escolares, justificaciones de aperturas extemporáneas, y evidencias e instrumentos de evaluación por categoría para la planeación cuatrimestral.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Ciclos y períodos escolares",
           "Generaciones",
           "Tipos de aspirantes y estudiantes",
@@ -295,8 +295,8 @@ const modulos = [
         id: "eventos-escolares",
         titulo: "Eventos Escolares",
         descripcion: "Este submódulo proporciona las herramientas para que el departamento de servicios escolares registre los eventos escolares de inicio y fin de un período escolar. Además, puede registrar aperturas extemporáneas por área o personal, según corresponda.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de eventos escolares",
           "Aperturas extemporáneas"
         ],
@@ -309,8 +309,8 @@ const modulos = [
         id: "gestion-de-grupos",
         titulo: "Gestión de Grupos",
         descripcion: "Este conjunto de herramientas permite que el departamento de servicios escolares genere los grupos por grado, sistema y programa educativo que estarán disponibles durante un período escolar. Posteriormente, se asigna un tutor a cada grupo y un coordinador de tutores del programa educativo, designado por la dirección de carrera. Una vez que finaliza el proceso de inscripción, el director de carrera puede fusionar uno o más grupos para mover estudiantes según se requiera.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Generación de grupos",
           "Asignación de tutores y coordinador",
           "Fusión de grupos"
@@ -325,8 +325,8 @@ const modulos = [
         id: "proceso-de-inscripcion",
         titulo: "Proceso de Inscripción",
         descripcion: "Este módulo permite dar seguimiento a las y los aspirantes en su ingreso a la universidad, desde el registro de su ficha de admisión hasta su inscripción. Permite a las y los aspirantes registrar sus datos para obtener su ficha, descargarla y conocer su estatus, así como subir los documentos necesarios para su inscripción o agendar una cita para entregarlos en la universidad. Además, el área encargada del proceso puede validar e inscribir a los aspirantes y consultar la información en tiempo real.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de ficha aspirante",
           "Validación de ficha de admisión",
           "Carga de documentos",
@@ -345,8 +345,8 @@ const modulos = [
         id: "inscripcion-a-ing-o-lic",
         titulo: "Inscripción a Ing. o Lic.",
         descripcion: "Este módulo permite a los egresados de T. S. U. registrar la ficha de inscripción a nivel Ingeniería o Licenciatura. El Departamento de Servicios inscribe a los estudiantes en el grupo correspondiente de su programa educativo. Para quienes provienen de otra UT o de generaciones anteriores, se habilita la carga de calificaciones para generar el historial académico y/o certificado de estudios.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de ficha aspirante",
           "Validación de ficha de admisión",
           "Carga de documentos",
@@ -365,8 +365,8 @@ const modulos = [
         id: "reinscripcion-autonoma",
         titulo: "Reinscripción Autónoma",
         descripcion: "Automatiza el proceso de reinscripción de estudiantes una vez acreditadas todas sus materias del cuatrimestre anterior. Permite a las y los estudiantes conocer su nuevo grupo, materias y docentes, así como realizar la reinscripción de manera fácil y segura. Asimismo, el departamento de servicios escolares puede reinscribir directamente a quienes no lo hayan hecho en tiempo y forma, consultar en tiempo real los reinscritos y revisar la situación académica de los pendientes para la toma de decisiones.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Reinscripción autónoma",
           "Seguimiento de reinscripción autónoma",
           "Reinscripción"
@@ -380,8 +380,8 @@ const modulos = [
         id: "reincorporaciones",
         titulo: "Reincorporaciones",
         descripcion: "Permite a quienes provienen de otra universidad o generación incorporarse al cuatrimestre por iniciar. Estas herramientas facilitan al departamento de servicios escolares el proceso de reincorporación y automatizan el registro de datos y calificaciones. Si no se cuenta con el historial académico o corresponde revalidar materias, el departamento o la dirección de carrera pueden registrar la información según corresponda.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Reincorporación",
           "Equivalencias",
           "Registro de calificaciones",
@@ -396,8 +396,8 @@ const modulos = [
         id: "credencializacion",
         titulo: "Credencialización",
         descripcion: "Facilita al personal del departamento de servicios escolares generar, imprimir y entregar las credenciales de las y los estudiantes.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Generación de credencial"
         ],
         imagenes: [
@@ -409,8 +409,8 @@ const modulos = [
         id: "estudiantes-servicio-social",
         titulo: "Estudiantes de Servicio Social",
         descripcion: "A través de este apartado se realiza el registro y la actualización de los datos personales y de contacto de los estudiantes que realizarán su servicio social en la institución. Permite generar una credencial con la que podrán identificarse e ingresar a la universidad.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de estudiantes de servicio social"
         ],
         imagenes: [
@@ -422,8 +422,8 @@ const modulos = [
         id: "estudiantes-movilidad",
         titulo: "Estudiantes de Movilidad",
         descripcion: "A través de este apartado se realiza el registro y la actualización de los datos personales y de movilidad de los estudiantes procedentes de otra institución, nacional o extranjera. Permite cargar fotografía y firma para generar una credencial con la que podrán identificarse e ingresar a la universidad.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de estudiantes de movilidad"
         ],
         imagenes: [
@@ -435,8 +435,8 @@ const modulos = [
         id: "planeacion-cuatrimestral",
         titulo: "Planeación Cuatrimestral",
         descripcion: "A través de este submódulo, las direcciones de carrera asignarán la carga académica del cuatrimestre al personal docente a su cargo y registrarán evidencias e instrumentos de evaluación por categoría como parte de una planeación sugerida. Posteriormente, el personal docente definirá fecha de inicio, fecha de fin y valor porcentual de cada unidad, podrá aplicar más evidencias e instrumentos y, una vez concluido, imprimirá o generará un documento PDF. Finalmente, la dirección de carrera validará la planeación para habilitar el registro de calificaciones.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de evidencias e instrumentos de evaluación",
           "Asignación de carga académica",
           "Configuración de unidad materia",
@@ -455,8 +455,8 @@ const modulos = [
       { id: "registro-de-calificaciones", 
         titulo: "Registro de Calificaciones",
         descripcion:"A través de las herramientas que integran el submódulo, el personal docente puede realizar la captura de calificaciones ordinarias, tarea integradora (en caso de que aplique), resultados de nivelación final, solicitar apertura extemporánea de registro de calificaciones, consultar las calificaciones y su avance programático. El docente que sea tutor puede consultar el concentrado de calificaciones de su grupo tutorado y generar el acta final de calificaciones que se entrega al Departamento de Servicios Escolares.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Calificaciones ordinarias",
           "Tarea integradora / Nivelación final",
           "Solicitud de apertura extemporánea grupal o por estudiante",
@@ -479,8 +479,8 @@ const modulos = [
       { id: "asesorias-y-tutorías", 
         titulo: "Asesorías y Tutorías",
         descripcion:"Este conjunto de herramientas permite dar un seguimiento a las asesorías y tutorías. En este módulo se registran, consultan y dan seguimiento a las tutorías o asesorías individuales o grupales, así como al plan de acción tutorial. Las y los estudiantes pueden firmar de manera electrónica las tutorías y retroalimentar los acuerdos de las mismas.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de asesorías",
           "Registro de asesorías generales",
           "Registro de plantillas de plan de acción tutorial",
@@ -506,8 +506,8 @@ const modulos = [
       { id: "asistencias-universidad", 
         titulo: "Asistencias Universidad",
         descripcion:"Esta herramienta permite el registro de ingreso y salida de los estudiantes a la universidad a través de la lectura del código de barras de sus credenciales en los equipos de cómputo localizados en el acceso peatonal y vehicular; el personal de vigilancia registra el resultado de la toma de temperatura y síntomas presentados por el estudiante. Las Direcciones de Carrera pueden generar y descargar reportes diarios o semanales por programa educativo y cuatrimestre.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Control de acceso e instrumento de identificación de síntomas",
           "Consulta de asistencias a la universidad",
         ],
@@ -519,8 +519,8 @@ const modulos = [
       { id: "asistencias-clases", 
         titulo: "Asistencias Clases",
         descripcion:"El personal docente realiza el pase de lista de las sesiones de clase por materia, da seguimiento y tiene la opción de cambiar un registro de asistencia por inasistencia o viceversa. El docente que sea tutor puede consultar el concentrado de asistencias de las materias del grupo tutorado.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Lista de asistencia",
           "Seguimiento pase de lista docente",
           "Concentrado de asistencias",
@@ -534,8 +534,8 @@ const modulos = [
       { id: "bajas", 
         titulo: "Bajas",
         descripcion:"El personal docente tramita las bajas de su grupo tutorado; Dirección de Área Académica validará el registro para que el Departamento de Servicios Escolares realice la validación final que cambiará la situación académica de la o el estudiante. El Departamento de Servicios Escolares puede registrar bajas solicitadas directamente por la o el estudiante. El Área de Psicopedagogía podrá emitir el dictamen correspondiente, una vez que entreviste a la o el estudiante. Las áreas involucradas podrán consultar los reportes de baja por categoría, tipo y causa.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Tramitar baja",
           "Dictamen baja",
           "Validación baja",
@@ -555,8 +555,8 @@ const modulos = [
       { id: "análisis-de-logros-de-atributos", 
         titulo: "Análisis de Logros de Atributos",
         descripcion:"Este módulo contiene herramientas que permiten al Personal Docente y Directores de Carrera mantener un mejor control sobre los resultados obtenidos por los estudiantes, mediante el registro de calificaciones, en comparación con las metas determinadas por el plan de estudio. Estas herramientas presentan la información de manera gráfica, para una mayor comprensión, y de igual manera, permiten el registro de acciones que ayuden a obtener un mayor cumplimiento por unidad y por materia.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Consulta",
           "Registro de acciones de mejora",
           "Registro de análisis final de logro",
@@ -569,8 +569,8 @@ const modulos = [
       { id: "historial-de-movimientos", 
         titulo: "Historial de Movimientos",
         descripcion:"El Departamento de Servicios Escolares puede consultar el historial de movimientos de un estudiante, en relación con su situación académica, grupo, programa educativo, el concentrado de movimientos de inscripciones, reinscripciones y baja en caso de que aplique.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Historial de movimientos estudiante",
         ],
         imagenes: [
@@ -580,8 +580,8 @@ const modulos = [
       { id: "préstamo-de-documentos", 
         titulo: "Préstamo de Documentos",
         descripcion:"A través de esta herramienta, el Departamento de Servicios Escolares puede registrar préstamos de documentación original a los estudiantes, lo que le permite tener un mejor control del archivo que tiene bajo resguardo del estudiante y los préstamos realizados.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Préstamo de documentos",
         ],
         imagenes: [
@@ -591,8 +591,8 @@ const modulos = [
       { id: "documentos-oficiales", 
         titulo: "Documentos Oficiales",
         descripcion:"Este submódulo proporciona las herramientas para que el Departamento de Servicios Escolares cargue la documentación oficial del expediente electrónico de inscripción de los y las estudiantes para fines de auditoría de matrícula; los y las estudiantes pueden consultar los documentos que se han registrado.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de documentos oficiales",
           "Consulta de documentos oficiales",
         ],
@@ -604,8 +604,8 @@ const modulos = [
       { id: "suspencion-de-cuentas", 
         titulo: "Suspensión de Cuentas",
         descripcion:"La herramienta permite que el personal del Departamento de Servicios Escolares suspenda la cuenta de un estudiante para ingresar al sistema, la cual puede reactivar en cualquier momento. El registro requiere indicar el motivo y las observaciones de la suspensión. Por ejemplo: pendiente de entregar un documento, no ha realizado el examen institucional, etc.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Suspensión de cuentas de los estudiantes - Departamento de servicios escolares",
           "Listado de estudiantes con cuenta suspendida - Dirección de área académica y tutor.",
         ],
@@ -617,8 +617,8 @@ const modulos = [
       { id: "cédula-de-identificación", 
         titulo: "Cédula de Identificación",
         descripcion:"Contiene datos personales y académicos de cada estudiante activo en la institución, que pueden ser consultados y retroalimentados por diferentes áreas, de acuerdo con los eventos que suceden a lo largo de su trayectoria escolar.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Consulta de cédula de identificación (tutor, área de psicopedagogía y departamento de servicios escolares)",
         ],
         imagenes: [
@@ -629,8 +629,8 @@ const modulos = [
       { id: "perfil-del-estudiante", 
         titulo: "Perfil del Estudiante",
         descripcion:"Es un conjunto de herramientas que permite a las y los estudiantes realizar tareas importantes como: consultar sus calificaciones, visualizar y actualizar sus datos personales y cambio de credenciales de acceso. De igual manera, permite a los tutores y al Área de Psicopedagogía poder consultar información a fin de mantener un buen seguimiento de cada estudiante.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Actualizar información",
           "Consulta de calificaciones",
           "Cambio de contraseña"
@@ -644,8 +644,8 @@ const modulos = [
       { id: "seguro-facultativo", 
         titulo: "Seguro Facultativo",
         descripcion:"Permite que el estudiante registre su seguro facultativo y cargue los documentos oficiales del IMSS. El área o personal asignado para el seguimiento puede registrar, consultar y/o validar la información del estudiante. También podrá bloquear el acceso al sistema de los estudiantes que no tengan validado su registro.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro y consulta de seguro facultativo",
           "Validación, consulta y descarga de registros de seguros facultativos",
           "Consulta y descarga de seguro facultativo",
@@ -660,8 +660,8 @@ const modulos = [
       { id: "expediente-clínico", 
         titulo: "Expediente Clínico",
         descripcion:"A través de esta herramienta se crea el expediente clínico de los estudiantes y del personal de la universidad, así como el registro de antecedentes heredo familiares, signos vitales y consultas médicas a las que acuda. Enfermería puede consultar y descargar un concentrado de expedientes registrados, así como generar el expediente individual en un archivo PDF.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Expediente de estudiantes",
           "Expediente de trabajadores",
           "Reportes",
@@ -675,8 +675,8 @@ const modulos = [
        { id: "reportes-académicos", 
         titulo: "Reportes Académicos",
         descripcion:"Este submódulo permite que las Direcciones de Carrera den seguimiento en tiempo real a los eventos escolares de planeación docente y consultar estudiantes con situación irregular; así mismo, los Departamentos de Servicios Escolares e Información y Estadística pueden consultar y descargar reportes de matrícula, aprovechamiento escolar, reprobación y deserción.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Estudiantes irregulares",
           "Planeación docente",
           "Aprovechamiento escolar",
@@ -700,8 +700,8 @@ const modulos = [
        { id: "servicios-bibliotecarios", 
         titulo: "Servicios Bibliotecarios",
         descripcion:"La herramienta permite la administración del material bibliográfico y equipos portátiles disponibles en la biblioteca. Se registran los accesos de los estudiantes a las instalaciones de manera individual o grupal a través de la lectura del código de barras de su credencial estudiantil; también se gestionan los préstamos de equipos.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Gestión de acceso (usuarios)",
           "Registro de revistas, tesinas y libros",
           "Registro de equipos portátiles",
@@ -721,8 +721,8 @@ const modulos = [
       { id: "acceso-a-laboratotios", 
         titulo: "Acceso a Laboratorios",
         descripcion:"La herramienta permite crear bitácoras de acceso de los estudiantes a los laboratorios de la institución: para uso común o impartición de clases, se registra la entrada y salida, y se asigna al estudiante de manera automática el equipo de cómputo consecutivo que se encuentre disponible. El área encargada del laboratorio puede gestionar los laboratorios: personal laboratorista responsable, situación de los equipos de cómputo, traspasos, etc. Se pueden consultar las bitácoras registradas por día, semana o mes.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Acceso a laboratorios",
           "Consultar bitácoras",
           "Gestión de laboratorios",
@@ -736,8 +736,8 @@ const modulos = [
       { id: "becas-institucionales", 
         titulo: "Becas Institucionales",
         descripcion:"El Departamento de Servicios Estudiantiles registra las convocatorias institucionales, la y el estudiante podrá solicitar la beca institucional siempre y cuando cumpla con los requisitos indicados (promedio mínimo, reinscripción y/o no tener nivelaciones finales). El Departamento de Servicios Escolares podrá seleccionar a las y los estudiantes que aplicarán para la beca académica. Las áreas correspondientes tienen las herramientas para dar seguimiento, visto bueno, validación, generación de los formatos y/o oficio de exención de pago.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de convocatorias - Servicios estudiantiles",
           "Solicitud de beca – Estudiante",
           "Seleccionar estudiantes becas académicas – Servicios escolares",
@@ -762,8 +762,8 @@ const modulos = [
       { id: "actividades-de-cede", 
         titulo: "Actividades de CEDE",
         descripcion:"El Centro de Emprendimiento y Desarrollo Empresarial registra las actividades que realizará por periodo escolar; las y los estudiantes pueden inscribirse a las actividades que les interesen. Se gestionan a las y los Coordinadores de CEDE de las Áreas Académicas quienes en conjunto con el Coordinador de CEDE de la universidad validan las inscripciones y registran asistencias.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Actividades de formación integral – Responsable del centro de emprendimiento y desarrollo empresarial",
           "Coordinadores de área – Responsable del centro de emprendimiento y desarrollo empresarial",
           "Actividades de formación integral – Coordinadores de emprendimiento de las áreas académicas",
@@ -779,8 +779,8 @@ const modulos = [
       { id: "visitas-indrustiales", 
         titulo: "Visitas Indrustiales",
         descripcion:"A través de esta herramienta, la Coordinación de Visitas Industriales registra las visitas programadas; el Área Académica complementa, indica el personal docente responsable y grupos que asistirán. El estudiante carga la carta responsiva y los documentos solicitados, los cuales son validados por la Coordinación. Posteriormente, para los estudiantes que asistieron a la visita industrial, se les habilita la encuesta de satisfacción correspondiente.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Coordinadores de visitas industriales - Coordinación de visitas industriales",
           "Registro de visitas - Coordinación de visitas industriales, coordinador y dirección de área Académica, aervicios estudiantiles.",
           "Clínicas IMSS – Servicios estudiantiles",
@@ -797,8 +797,8 @@ const modulos = [
       { id: "servicios-tecnológicos", 
         titulo: "Servicios Tecnológicos",
         descripcion:"El Departamento de Servicios Tecnológicos y Educación Continua registra los estándares de certificación y los servicios tecnológicos disponibles por periodo escolar, brinda seguimiento a los registros de inscripción y solicitud, y administra a las y los solicitantes. Las y los estudiantes, personal de la institución, personas externas y las empresas pueden inscribirse a un servicio, solicitar un estándar o un nuevo servicio, cargar su documentación y dar seguimiento a sus registros.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de estándares de certificación – Departamento de servicios tecnológicos y educación continua",
           "Registro de servicios tecnológicos y educación continua – Departamento de servicios tecnológicos y educación continua",
           "Seguimiento de registros – Departamento de servicios tecnológicos y educación continua",
@@ -817,8 +817,8 @@ const modulos = [
       { id: "carta-responsiva-y-cursos-imms", 
         titulo: "Carta Responsiva y Cursos IMMS",
         descripcion:"Estas herramientas permiten que la Coordinación de Estadías Institucional brinde seguimiento de la carga de carta responsiva y evidencias de cumplimiento de cursos IMMS que debe realizar el estudiante, previo a su proceso de estadía. Si el estudiante no cumple con estos requisitos, no se le habilitará la carga de documentación correspondiente a su estadía.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de eventos",
           "Descarga de formato",
           "Carga de documentos",
@@ -837,8 +837,8 @@ const modulos = [
       { id: "solicitud-estudiantes-de-estadía", 
         titulo: "Solicitud Estudiantes de Estadía",
         descripcion:"A través de esta herramienta, las empresas solicitan estudiantes para que realicen su proceso de estadía en ella, indicando el perfil deseado, número de estudiantes y nombre del proyecto a realizar. La Coordinación de Estadías Institucional consulta y valida las solicitudes correspondientes.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Eventos de solicitud – Coordinación de estadías",
           "Registro – Empresario",
           "Solicitud – Empresario",
@@ -856,8 +856,8 @@ const modulos = [
       { id: "expedientes-de-estadías", 
         titulo: "Expedientes de Estadía",
         descripcion:"Permite al Departamento de Servicios Escolares registrar los eventos de estadía y a las Direcciones de Carrera asignar coordinadores y asesores por cada proceso de estadía. El estudiante integra su expediente de terminación de estudios y sube la documentación de estadía, la cual será validada por las áreas correspondientes.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de eventos",
           "Letrero de fotografías",
           "Entrega de fotografías",
@@ -886,8 +886,8 @@ const modulos = [
       { id: "seguimiento-estadía-técnica-academia", 
         titulo: "Seguimiento Estadía Técnica - Academia",
         descripcion:"El Departamento de Servicios Escolares registra una plantilla de Seguimiento de Estadía Técnica que el Asesor Académico debe de realizar de acuerdo a los eventos de estadía de la generación y nivel educativo correspondiente. El estudiante puede revisar y agregar comentarios; el Coordinador de Estadía del Área Académica evalúa el seguimiento realizado e indica la situación correspondiente.",
-        imagen:"/Datos.png",
-        features: [
+
+        funciones: [
           "Catálogos – Departamento de servicios escolares",
           "Gestor plantilla - Departamento de servicios escolares",
           {
@@ -914,8 +914,8 @@ const modulos = [
       { id: "seguimiento-estadía-técnica-vinculación", 
         titulo: "Seguimiento Estadía Técnica - Vinculación",
         descripcion:"El asesor académico de estadía registra el seguimiento de estadía técnica que realice con las empresas a las que estén asignados los estudiantes que tiene a su cargo; el estudiante puede registrar comentarios y validar la información. La Coordinación de Estadías Institucional y la Dirección de Extensión y Vinculación darán seguimiento a esta actividad, consultar y revisar los registros por programa educativo, asesor académico y estudiante.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           {
             title: "Seguimiento de estadía técnica para",
             items: [
@@ -937,8 +937,8 @@ const modulos = [
       { id: "impresión-de-documentos", 
         titulo: "Impresión de Documentos",
         descripcion:"Por medio de esta herramienta, el Departamento de Servicios Escolares puede generar y descargar documentos de terminación de estudios (Acta de Exención de Examen Profesional, Constancia de Servicio Social y Certificado de Estudios) y documentos parciales (Constancia de Estudios, Boleta de Calificaciones, Certificado Parcial de Estudios y Constancia de Terminación de Estudios) según se requiera.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Terminación de estudios",
           "Documentos parciales",
         ],
@@ -953,8 +953,8 @@ const modulos = [
       { id: "liberación-de-no-adeudo", 
         titulo: "Liberación de no Adeudo",
         descripcion:"Este módulo permite obtener un listado de estudiantes que han acreditado su estadía con el objetivo de verificar que estos no tengan algún adeudo con las áreas correspondientes; de ser el caso, dichas áreas podrán acreditar al egresado para que pueda imprimir su carta de no adeudo.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           {
             title: "Liberación de carta de no adeudo para",
             items: [
@@ -979,8 +979,8 @@ const modulos = [
       { id: "expediente-de-titulación", 
         titulo: "Expediente de Titulación",
         descripcion:"Permite registrar los eventos de integración de expediente de titulación; el estudiante y/o egresado integrará su expediente mediante la carga de su fotografía, la actualización y validación de sus datos personales, académicos y de contacto. El área encargada de Titulación puede consultar y dar seguimiento a los expedientes registrados, cargar documentos, dar de alta expedientes, registrar fechas de terminación, consultar reportes y descargar la información para subirla en el portal de la DGP – SEP.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de eventos",
           "Integración de expediente",
           "Expedientes por generación",
@@ -1002,8 +1002,8 @@ const modulos = [
       { id: "título-electrónico", 
         titulo: "Título Electrónico",
         descripcion:"Permite dar seguimiento al proceso de titulación mediante la carga de los títulos electrónicos emitidos por DGP- SEP por parte de los egresados. El Área de Titulación puede consultar el listado de títulos registrados y cargar títulos de egresados, según se requiera.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Cargar archivos",
           "Descargar archivos",
           "Cargar título electrónico",
@@ -1016,8 +1016,8 @@ const modulos = [
       { id: "servicio-social-terapia-física", 
         titulo: "Servicio Social Terapia Física",
         descripcion:"Permite a la Dirección del Área de Salud y al Coordinador de Servicio Social de Terapia Física registrar los ciclos de servicio social y sus eventos, validar fichas y dar seguimiento al servicio social del egresado, así como validar el proceso a la Dirección de Extensión y Vinculación para generar su Constancia de Acreditación de la Prestación de Servicio Social. Permite al egresado realizar su registro de ficha y cargar los archivos que integren su expediente, mismos que serán validados por las áreas correspondientes.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Administración ciclos",
           "Registro de eventos",
           "Validación fechas de registro",
@@ -1043,8 +1043,8 @@ const modulos = [
       { id: "gestión-de-bolsa-de-trabajo", 
         titulo: "Gestión de Bolsa de Trabajo",
         descripcion:"A través de esta herramienta, los estudiantes próximos a egresar y egresados cargan su Curriculum Vitae, registrarán y actualizarán sus datos personales y medios de comunicación en las fechas previamente establecidas. La Coordinación de Seguimiento de Egresados y Bolsa de Trabajo de la universidad validará los registros y descargará los archivos cargados de manera individual o masiva para que los estudiantes apliquen a las vacantes de trabajo ofertadas que estén disponibles.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Seguimiento CV: Expedientes y eventos",
           "Expediente para seguimiento de egresados y bolsa de trabajo",
         ],
@@ -1057,8 +1057,8 @@ const modulos = [
       { id: "evaluaciones-docente", 
         titulo: "Evaluaciones Docente",
         descripcion:"A través de estas herramientas, las y los estudiantes realizan cuestionarios con el objetivo de evaluar el desempeño de su tutor de grupo y del personal docente que les imparte clase. Las evaluaciones son aplicadas cada cuatrimestre.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Evaluación a tutor",
           "Seguimiento de avance de la evaluación a tutor",
           "Evaluación al desempeño docente por materia",
@@ -1075,8 +1075,8 @@ const modulos = [
       { id: "cuestionarios-estudiantes", 
         titulo: "Cuestionarios Estudiantes",
         descripcion:"La aplicación de diferentes cuestionarios a estudiantes permite conocer la situación actual de los estudiantes y egresados. Actualmente, se aplican cuatro tipos de cuestionarios, uno está enfocado a conocer psicológicamente a los estudiantes de nuevo ingreso y otro a egresados para conocer su situación laboral. Además de dos test que ayudan a conocer el porcentaje aproximado de sus preferencias profesionales y el estilo de aprendizaje de cada uno de ellos. El objetivo es brindar apoyo en caso de ser necesario y también para fines estadísticos.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Cuestionario psicopedagógico",
           "Consulta de resultados de cuestionario psicopedagógico",
           "Estudio de egresados",
@@ -1094,8 +1094,8 @@ const modulos = [
       { id: "encuestas", 
         titulo: "Encuestas",
         descripcion:"Permite la aplicación de diferentes encuestas para fines estadísticos, medir el grado de satisfacción de estudiantes y/o egresados sobre los servicios que brinda la universidad, así como el proceso de estadía. La cuarta encuesta a empleadores permite a la Coordinación de Seguimiento de Egresados conocer la opinión de los empleadores respecto a los egresados que laboran en sus empresas o negocios.",
-        imagen:"/Datos.png",
-        features: [
+        
+        funciones: [
           "Encuesta de satisfacción de egresados",
           "Seguimiento de encuesta de satisfacción de egresados",
           "Encuesta de satisfacción de servicios",
@@ -1126,8 +1126,8 @@ const modulos = [
         id: "pat-areas",
         titulo: "PAT Áreas",
         descripcion: "Este submódulo brinda las herramientas para que cada área de la institución calendarice y registre las actividades que realizará durante el ejercicio fiscal, asigne y justifique los recursos que empleará para la ejecución de cada una de ellas. Durante el ejercicio fiscal, evaluará las actividades que registró y subirá evidencias que demuestren su realización. También podrá consultar los programas de trabajo de otros ejercicios fiscales y el avance del cumplimiento de actividades institucionales y del área.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro",
           "Recurso",
           "Justificación",
@@ -1149,8 +1149,8 @@ const modulos = [
         id: "pat-administrador",
         titulo: "PAT Administrador",
         descripcion: "A través de estas herramientas, la Dirección de Planeación y Evaluación valida el programa anual de trabajo de cada área. Durante el ejercicio fiscal, consulta las evidencias y la evaluación de cada actividad, asigna a los responsables del proceso por área y registra el calendario de evaluación. La Subdirección de Recursos Financieros asigna, valida y aplica cambios al presupuesto, además de consultar informes y la justificación de los recursos utilizados.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Validación programación",
           "Validación finanzas",
           "Evaluación",
@@ -1185,8 +1185,8 @@ const modulos = [
         id: "eventos-de-registro",
         titulo: "Eventos de Registro",
         descripcion: "Esta herramienta permite que el área encargada de evaluar el Programa Anual de Trabajo administre los eventos de registro en los módulos de información. Puede dar de alta los eventos de cada ejercicio fiscal y actualizar las fechas de inicio y/o fin según se requiera.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Administración de eventos de registro"
         ],
         imagenes: [
@@ -1198,8 +1198,8 @@ const modulos = [
         id: "gestion-de-usuarios",
         titulo: "Gestión de Usuarios",
         descripcion: "A través de este submódulo, el área encargada de evaluar el Programa Operativo Anual y los usuarios administradores del sistema habilitan o deshabilitan el acceso de los usuarios a los módulos de información por tipo de registro y/o seguimiento. Además, pueden consultar la lista de módulos asignados a un usuario en específico.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Gestión de usuarios de módulos de registro"
         ],
         imagenes: [
@@ -1210,8 +1210,8 @@ const modulos = [
         id: "gestion-de-modulos",
         titulo: "Gestión de Módulos",
         descripcion: "Este submódulo permite que el área encargada de evaluar el Programa Operativo Anual y los usuarios administradores del sistema cambien de mes la información registrada en caso de haberse capturado en el mes incorrecto.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Gestión de módulos de registro"
         ],
         imagenes: [
@@ -1222,8 +1222,8 @@ const modulos = [
         id: "modulos-de-registro",
         titulo: "Módulos de Registro",
         descripcion: "Este submódulo brinda las herramientas para el registro en los módulos de información: se descarga y llena una plantilla en Excel por registro, se carga el archivo a la plataforma para guardar los datos y, una vez guardados, se suben las evidencias correspondientes. Posteriormente, el registro se puede alinear a una actividad del Programa Operativo Anual, si así se desea. También es posible consultar información registrada en otros ejercicios fiscales y meses.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Descargar plantilla",
           "Cargar archivo",
           "Cargar evidencia",
@@ -1243,8 +1243,8 @@ const modulos = [
         id: "repositorio-de-archivos",
         titulo: "Repositorio de Archivos",
         descripcion: "Esta herramienta brinda a las áreas de la institución un respaldo de los archivos de Excel que cargan en los registros de información, los cuales están ordenados por ejercicio fiscal, mes y tipo de registro. Pueden descargar estos archivos en caso de extravío, eliminación accidental o fallos en su equipo de cómputo.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Descargar archivos"
         ],
         imagenes: [
@@ -1264,8 +1264,8 @@ const modulos = [
         id: "tramites-de-finanzas",
         titulo: "Trámites de Finanzas",
         descripcion: "Este conjunto de herramientas permite el registro de trámites referentes a comisiones institucionales, así como la carga de evidencias que sustenten el desarrollo y aplicación de recursos. Los responsables de área y el Departamento de Programación y Contabilidad validarán los trámites, consultarán evidencias y registrarán los comentarios pertinentes.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de trámites",
           "Validación de trámite",
           "Validación área presupuestaria",
@@ -1294,8 +1294,8 @@ const modulos = [
         id: "control-ingresos-propios",
         titulo: "Control Ingresos Propios",
         descripcion: "Esta herramienta permite la administración de conceptos de pago, el registro y la consulta de los pagos de los estudiantes y del personal externo que corresponden a ingresos propios de la universidad. Se generan y descargan reportes por tipo y categoría.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de pagos de estudiantes",
           "Registro de pagos de aspirantes",
           "Registro de pagos de trabajadores y externos",
@@ -1328,8 +1328,8 @@ const modulos = [
         id: "prontuario-institucional",
         titulo: "Prontuario Institucional",
         descripcion: "Esta herramienta permite la consulta histórica de los indicadores por eje de la universidad, representados de forma tabular y gráfica. Además, los indicadores se pueden exportar en un archivo de Excel e imprimir.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Estadística básica",
           "Capital humano",
           "Proceso administrativo",
@@ -1367,8 +1367,8 @@ const modulos = [
         id: "planeacion-academica",
         titulo: "Planeación Académica",
         descripcion: "Este módulo permite que, cada cuatrimestre, las Direcciones de Carrera realicen una propuesta de asignación de carga horaria del personal docente y laboratorista a su cargo. La Secretaría Académica consulta y valida previamente la propuesta, y el Departamento de Personal aprueba la asignación definitiva para el período escolar correspondiente.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de planeación cuatrimetral",
           "Validación de planeación de dirección de Carrera",
           "Validación de planeación final"
@@ -1391,8 +1391,8 @@ const modulos = [
         id: "informe-de-resultados",
         titulo: "Informe de Resultados",
         descripcion: "Esta herramienta genera un informe de resultados por período escolar y personal docente sobre sus evaluaciones de desempeño personal, docente y tutor. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, y se representa de forma tabular y gráfica.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Consultar informe de resultados",
           "Imprimir informe de resultados"
         ],
@@ -1405,8 +1405,8 @@ const modulos = [
         id: "evaluacion-integral-del-docente",
         titulo: "Evaluación Integral del Docente",
         descripcion: "Esta herramienta genera un informe de evaluación integral del docente por período escolar y personal docente sobre sus evaluaciones de desempeño personal, docente, tutor y entre pares académicos. Cada evaluación se desglosa por apartado o pregunta y valor obtenido, y se representa de forma tabular y gráfica.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Consultar evaluación integral del docente",
           "Imprimir evaluación integral del docente"
         ],
@@ -1428,8 +1428,8 @@ const modulos = [
         id: "comunicacion-interna",
         titulo: "Comunicación Interna",
         descripcion: "Permite al personal de la institución intercambiar mensajes entre sí a través de una herramienta de mensajería en la plataforma. También administra los eventos de la universidad, que los usuarios visualizan en la página principal de su sesión mostrando nombre, tipo, fecha, hora y lugar.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Mensajería",
           "Registro de notificaciones"
         ],
@@ -1445,8 +1445,8 @@ const modulos = [
         id: "desarrollo-de-software",
         titulo: "Desarrollo de Software",
         descripcion: "Permite informar a la comunidad universitaria sobre los proyectos de desarrollo de software que el equipo libera mensualmente y/o por integrante.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Registro de proyectos",
           "Consulta de liberaciones"
         ],
@@ -1468,8 +1468,8 @@ const modulos = [
         id: "control-de-documentos",
         titulo: "Control de Documentos",
         descripcion: "A través de estas herramientas se registran los documentos y formatos de los procesos institucionales y del Sistema de Gestión Integral. Permite todo tipo de archivo; los documentos están disponibles para consulta o descarga y también se gestionan los que estarán habilitados durante el periodo de veda electoral.",
-        imagen: "/Datos.png",
-        features: [
+        
+        funciones: [
           "Control de documentos"
         ],
         imagenes: [

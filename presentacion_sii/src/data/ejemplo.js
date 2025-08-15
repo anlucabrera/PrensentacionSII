@@ -1,5 +1,5 @@
 const modulos = [
-    {
+  {
     id: Number,               // Identificador del módulo (0 = portada SII)
     nombre: String,           // Nombre del módulo
     background: String,       // Valor de estilo (color/gradiente)
@@ -10,8 +10,7 @@ const modulos = [
         id: String,           // Id único dentro del módulo (slug)
         titulo: String,       // Título de la herramienta
         descripcion: String,  // Descripción breve de la herramienta
-        imagen: String,       // imagen representativa de la herramienta
-        features: Array,      // lista de funciones (pueden ser strings u objetos con subitems)
+        funciones: Array,      // lista de funciones (pueden ser strings u objetos con subitems)
         imagenes: [String]    // galería de imágenes para el carrusel
         },
     ]
@@ -27,8 +26,7 @@ const modulos = [
         id: "plantilla-personal",                                    // Id único dentro del módulo (slug)
         titulo: "Plantilla Personal",                                // Título de la herramienta
         descripcion: "Este conjunto de herramientas permite",        // Descripción breve de la herramienta
-        imagen: "/Datos.png",
-        features: [                                                  // lista de funciones (pueden ser strings u objetos con subitems)
+        funciones: [                                                 // lista de funciones con solo strings
           "Activo",
           "Altas y bajas",
           "Configuración",
@@ -41,9 +39,8 @@ const modulos = [
       },
       { id: "seguimiento-estadía-técnica-academia",                  // Id único dentro del módulo (slug)
         titulo: "Seguimiento Estadía Técnica - Academia",            // Título de la herramienta
-        descripcion:"El Departamento de Servicios Escolares",        // Descripción breve de la herramienta     
-        imagen:"/Datos.png",                                         // lista de funciones (pueden ser strings u objetos con subitems)                                                           
-        features: [
+        descripcion:"El Departamento de Servicios Escolares",        // Descripción breve de la herramienta                                                                                                     
+        funciones: [                                                // lista de funciones con subitems)                         
           "Catálogos – Departamento de servicios escolares",
           "Gestor plantilla - Departamento de servicios escolares",
           {

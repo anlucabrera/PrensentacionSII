@@ -274,7 +274,7 @@ export default function ModuloHerramientaPage() {
                   Funciones
                 </motion.h3>
                 <ol className="list-decimal list-inside space-y-2 text-base sm:text-lg text-[#386641] columns-1 md:columns-2 gap-4 mb-10 sm:mb-6">
-                  {tool.features.map((f, i) => (
+                  {tool.funciones.map((f, i) => (
                     <motion.li
                       key={i}
                       className="break-inside-avoid"
