@@ -357,8 +357,9 @@ const modulos = [
           "Justificaciones de aperturas extemporáneas"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_1.jpg",
+          "/Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_2.jpg",
+          "/Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_3.jpg",
         ]
       },
       {
@@ -372,8 +373,8 @@ const modulos = [
           "Reinscripción"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/reinscripcion-autonoma/reinscripcionAutonoma_1.jpg",
+          "/Control_Escolar/reinscripcion-autonoma/reinscripcionAutonoma_2.jpg",
         ]
       },
       {
@@ -388,8 +389,9 @@ const modulos = [
           "Reportes"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/Control_Escolar/reincorporaciones/reincorporaciones_1.jpg",
+          "/Control_Escolar/reincorporaciones/reincorporaciones_2.jpg",
+          "/Control_Escolar/reincorporaciones/reincorporaciones_3.jpg",
         ]
       },
       {
