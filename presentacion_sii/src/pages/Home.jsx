@@ -1,10 +1,13 @@
-// src/pages/Home.jsx
+// Hooks de React
 import { useState, useEffect, useRef } from 'react';
+// Librería de animaciones
 import { motion, AnimatePresence } from 'framer-motion';
+// Navegación y rutas
 import { useNavigate, useLocation } from 'react-router-dom';
+// Datos de los módulos (imagenes, nombres, descripciones, etc.)
 import modulos from '../data/modulos';
 
-// Framer Motion Variants
+// Variantes para animaciones de contenedor (fade in/out con hijos)
 const containerVariants = {
   initial: { opacity: 0 },
   animate: {
@@ -14,12 +17,14 @@ const containerVariants = {
   exit: { opacity: 0, transition: { when: 'afterChildren' } },
 };
 
+// Variantes para animar slides (suben y bajan con opacidad)
 const slideVariants = {
   initial: { y: -100, opacity: 0 },
   animate: { y: 0, opacity: 1, transition: { duration: 1, ease: 'easeOut' } },
   exit: { y: 100, opacity: 0, transition: { duration: 0.8, ease: 'easeIn' } },
 };
 
+// Variantes para animar texto y botones
 const textVariants = {
   initial: { y: -20, opacity: 0 },
   animate: (custom) => ({
@@ -31,11 +36,11 @@ const textVariants = {
 };
 
 export default function Home() {
-  const navigate = useNavigate();
-  const location = useLocation();
-  const timerRef = useRef(null);
+  const navigate = useNavigate();     // Para cambiar de ruta
+  const location = useLocation();     // Para leer parámetros de la URL
+  const timerRef = useRef(null);      // Para controlar el autoplay
 
-  // Inicializa activeIndex desde el parámetro ?slide
+  // Lee el parámetro "?slide" de la URL (si existe) para empezar en cierto slide
   const initialSlideFromURL = (() => {
     const params = new URLSearchParams(location.search);
     const s = params.get('slide');
@@ -45,7 +50,7 @@ export default function Home() {
 
   const [activeIndex, setActiveIndex] = useState(initialSlideFromURL);
 
-  // Limpia el parámetro ?slide después de inicializar
+  // Una vez que lee "?slide", lo quita de la URL para mantenerla limpia
   useEffect(() => {
     const params = new URLSearchParams(location.search);
     if (params.has('slide')) {
@@ -53,21 +58,22 @@ export default function Home() {
     }
   }, [location.search, location.pathname, navigate]);
 
-  // Autoplay
+  // --- Autoplay del carrusel ---
   const startTimer = () => {
     if (timerRef.current) clearInterval(timerRef.current);
     timerRef.current = setInterval(() => {
-      setActiveIndex((i) => (i + 1) % modulos.length);
-    }, 20000);
+      setActiveIndex((i) => (i + 1) % modulos.length); // Avanza automáticamente
+    }, 20000); // cada 20 segundos
   };
 
   useEffect(() => {
     startTimer();
-    return () => clearInterval(timerRef.current);
+    return () => clearInterval(timerRef.current); // Limpieza
   }, []);
 
-  const slide = modulos[activeIndex];
+  const slide = modulos[activeIndex]; // Slide actual
 
+  // Funciones para cambiar manualmente de slide
   const handlePrev = (e) => {
     e.stopPropagation();
     setActiveIndex((i) => (i - 1 + modulos.length) % modulos.length);
@@ -86,6 +92,7 @@ export default function Home() {
     startTimer();
   };
 
+  // Botón que manda a "Módulos" o "Herramientas" según el slide
   const handleButtonClick = (e) => {
     e.stopPropagation();
     navigate(slide.id === 0 ? '/modulos' : `/modulo/${slide.id}`);
@@ -94,7 +101,7 @@ export default function Home() {
   // Paginación
   const total = modulos.length;
   const current = activeIndex;
-  const windowSize = 5;
+  const windowSize = 5; // muestra 5 botones máximo
   const half = Math.floor(windowSize / 2);
   let start = Math.max(1, current + 1 - half);
   let end = Math.min(total, current + 1 + half);
@@ -122,7 +129,7 @@ export default function Home() {
           animate="animate"
           exit="exit"
         >
-          {/* Imagen - fondo blanco SIEMPRE */}
+          {/* --- Lado Izquierdo: Imagen --- */}
           <motion.div
             className="relative w-full md:w-1/2 min-h-[50vh] md:min-h-screen bg-white flex items-stretch"
             variants={slideVariants}
@@ -153,7 +160,7 @@ export default function Home() {
             />
           </motion.div>
 
-          {/* Contenido - fondo verde, crece con el contenido en móvil */}
+           {/* --- Lado Derecho: Texto + Botón + Paginación --- */}
           <motion.div
             className="relative w-full md:w-1/2 flex-1 md:h-full flex flex-col bg-[#2f7d6b]"
             variants={slideVariants}

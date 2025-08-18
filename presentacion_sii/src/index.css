@@ -1,3 +1,6 @@
+/* Importa los estilos base de Tailwind (reset de CSS y estilos iniciales) */
 @tailwind base;
+/* Importa los componentes predefinidos de Tailwind (botones, formularios, etc.) */
 @tailwind components;
+/* Importa las utilidades de Tailwind (clases como flex, grid, text-center, p-4, etc.) */
 @tailwind utilities;

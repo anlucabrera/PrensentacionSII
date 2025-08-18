@@ -3,50 +3,65 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import modulos from "../data/modulos";
 
+// Página que muestra las herramientas de un módulo específico
 export default function ModuloHerramientaPage() {
+  // Obtenemos el parámetro de la URL (id del módulo)
   const { modId } = useParams();
   const navigate = useNavigate();
+  // Buscamos el módulo en la lista de módulos importados
   const module = modulos.find((m) => String(m.id) === modId);
+  // Si no existe el módulo, mostramos un mensaje de error
   if (!module) return <p className="p-6">⚠️ Módulo no encontrado</p>;
 
+  // Desestructuramos los datos del módulo
   const { nombre, herramientas } = module;
-  const [selectedIdx, setSelectedIdx] = useState(0);
-  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  const [showImageModal, setShowImageModal] = useState(false);
-  const [searchTerm, setSearchTerm] = useState("");
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  // Estados del componente
+  const [selectedIdx, setSelectedIdx] = useState(0);                // Índice de la herramienta seleccionada
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);        // Estado del menú lateral
+  const [showImageModal, setShowImageModal] = useState(false);      // Modal de imagen
+  const [searchTerm, setSearchTerm] = useState("");                 // Texto de búsqueda
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);    // Índice de la imagen actual en el carrusel
 
+  // Cuando cambia el módulo, reseteamos la herramienta seleccionada
   useEffect(() => {
     setSelectedIdx(0);
+    // Sidebar abierto en pantallas grandes (>=640px), cerrado en móviles
     setIsSidebarOpen(window.innerWidth >= 640);
   }, [modId]);
 
-  // <-- Nuevo: resetear índice de imagen cuando cambie la herramienta o el módulo
+   // Cuando se cambia de herramienta o módulo, reseteamos el índice de imagen
   useEffect(() => {
     setCurrentImageIndex(0);
   }, [selectedIdx, modId]);
 
+  // Filtrar herramientas según la búsqueda
   const filteredTools = herramientas.filter((t) =>
     t.titulo.toLowerCase().includes(searchTerm.toLowerCase())
   );
 
+  // Herramienta actualmente seleccionada
   const tool = herramientas[selectedIdx];
   if (!tool) return <p className="p-6">⚠️ Herramienta indefinida</p>;
 
+  // Alternar el sidebar
   const toggleSidebar = () => setIsSidebarOpen((v) => !v);
 
+  
+  // Variantes de animación para contenido
   const contentVariants = {
     enter: { opacity: 0, y: 30 },
     center: { opacity: 1, y: 0 },
     exit: { opacity: 0, y: -30 },
   };
 
+  // Cambiar de imagen en el carrusel
   const goToNextImage = () =>
     setCurrentImageIndex((i) => (i === tool.imagenes.length - 1 ? 0 : i + 1));
   const goToPrevImage = () =>
     setCurrentImageIndex((i) => (i === 0 ? tool.imagenes.length - 1 : i - 1));
 
   return (
+    // Contenedor principal con animación de entrada/salida
     <motion.div
       className="min-h-screen flex bg-[#F2E8CF] relative"
       initial={{ opacity: 0 }}
@@ -54,14 +69,14 @@ export default function ModuloHerramientaPage() {
       exit={{ opacity: 0 }}
       transition={{ duration: 0.5 }}
     >
-      {/* Sidebar */}
+      {/* Sidebar con lista de herramientas */}
       <motion.aside
         initial={{ x: "-100%" }}
         animate={{ x: isSidebarOpen ? 0 : "-100%" }}
         transition={{ type: "spring", stiffness: 200, damping: 25 }}
         className="fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col sm:p-8 p-4"
       >
-        {/* Contenedor del título y botón */}
+        {/* Encabezado del sidebar con título y botón de cierre */}
         <div className="flex items-center justify-between mb-4">
           <motion.h2
             className="text-2xl font-bold text-white font-playpen"
@@ -72,11 +87,13 @@ export default function ModuloHerramientaPage() {
             {nombre}
           </motion.h2>
 
+          {/* Botón para abrir/cerrar sidebar (solo móvil) */}
           <motion.button
             onClick={toggleSidebar}
             className="sm:hidden p-0 text-white rounded-md shadow hover:bg-[#d1e7a3] transition"
             whileHover={{ rotate: 90 }}
           >
+            {/* Ícono de "cerrar" */}
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -88,6 +105,7 @@ export default function ModuloHerramientaPage() {
           </motion.button>
         </div>
 
+        {/* Input para filtrar herramientas */}
         <motion.input
           type="text"
           placeholder="Buscar herramienta..."
@@ -98,6 +116,7 @@ export default function ModuloHerramientaPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
         />
+        {/* Lista de herramientas con animaciones */}
         <motion.div
           className="flex-1 overflow-y-auto scrollbar-thin scrollbar-thumb-[#6A994E] scrollbar-track-[#264326] scrollbar-thumb-rounded-xl scrollbar-track-rounded-xl hover:scrollbar-thumb-[#A7C957] transition-all duration-300"
           initial={{ opacity: 0 }}
@@ -131,7 +150,7 @@ export default function ModuloHerramientaPage() {
         </motion.div>
       </motion.aside>
 
-      {/* Overlay */}
+      {/* Fondo oscuro cuando el sidebar está abierto en móvil */}
       {isSidebarOpen && (
         <motion.div
           className="fixed inset-0 bg-black bg-opacity-50 z-30 sm:hidden"
@@ -142,7 +161,7 @@ export default function ModuloHerramientaPage() {
         />
       )}
 
-      {/* Main content */}
+      {/* Contenido principal */}
       <main className="flex-1 p-4 sm:p-8 overflow-auto flex justify-center items-center">
         <div className="w-full max-w-screen-sm sm:max-w-4xl flex justify-center items-center">
           <AnimatePresence mode="wait">
@@ -155,7 +174,7 @@ export default function ModuloHerramientaPage() {
               transition={{ duration: 0.3 }}
               className="bg-white rounded-3xl shadow-xl overflow-hidden mx-auto max-h-[91vh] w-full flex flex-col"
             >
-              {/* Header */}
+              {/* Header del contenido con título y menú móvil */}
               <div className="bg-[#2f7d6b] w-full flex items-center justify-center sm:justify-center py-2 sm:py-4 px-6 relative">
                 {/* Título */}
                 <motion.h1
@@ -166,7 +185,7 @@ export default function ModuloHerramientaPage() {
                 >
                   {tool.titulo}
                 </motion.h1>
-                {/* Botón menú solo en móvil */}
+                {/* Botón menú hamburguesa  solo en móvil */}
                 <button onClick={toggleSidebar} className="sm:hidden p-1 mr-1">
                   <motion.svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -184,9 +203,9 @@ export default function ModuloHerramientaPage() {
                 </button>
               </div>
 
-              {/* Body */}
+               {/* Body con carrusel, descripción y funciones */}
               <div className="p-6 overflow-y-auto flex flex-col sm:space-y-6">
-                {/* Carousel */}
+                {/* Carrusel de imágenes */}
                 <div
                   className="w-full max-w-3xl mx-auto my-4 flex flex-col items-center relative flex-shrink-0 mb-6"
                   style={{ minHeight: 230 }}
@@ -215,7 +234,7 @@ export default function ModuloHerramientaPage() {
                   )}
 
 
-                  {/* Imagen */}
+                  {/* Imagen actual */}
                   <div className="w-full flex justify-center items-center">
                     <AnimatePresence mode="wait">
                       <motion.img
@@ -255,6 +274,7 @@ export default function ModuloHerramientaPage() {
                   )}
                 </div>
 
+                {/* Descripción */}
                 <motion.p
                   className="font-montserrat text-gray-700 text-base sm:text-lg text-justify mb-2 sm:mb-4"
                   initial={{ opacity: 0 }}
