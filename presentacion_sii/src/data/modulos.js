@@ -224,7 +224,7 @@ const modulos = [
     nombre: "Sistema de Gestión Integral",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se registran los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-    imagen: "/Sistema_de_Gestión_Integral/SGI(2).jpg",
+    imagen: "/Sistema_de_Gestion_Integral/SGI(2).jpg",
     herramientas: [
       {
         id: "sistema-gestion-integral",
@@ -237,9 +237,9 @@ const modulos = [
           "Historial académico"
         ],
         imagenes: [
-          "/Sistema_de_Gestión_Integral/imagen_1.jpg",
-          "/Sistema_de_Gestión_Integral/imagen_2.jpg",
-          "/Sistema_de_Gestión_Integral/imagen_3.jpg"
+          "/Sistema_de_Gestion_Integral/imagen_1.jpg",
+          "/Sistema_de_Gestion_Integral/imagen_2.jpg",
+          "/Sistema_de_Gestion_Integral/imagen_3.jpg"
         ]
       }
     ]
@@ -478,7 +478,7 @@ const modulos = [
           "/Control_Escolar/registro-de-calificaciones/registroCalificaciones_6.jpg",
         ],
       },
-      { id: "asesorias-y-tutorías", 
+      { id: "asesorias-y-tutorias", 
         titulo: "Asesorías y Tutorías",
         descripcion:"Este conjunto de herramientas permite dar un seguimiento a las asesorías y tutorías. En este módulo se registran, consultan y dan seguimiento a las tutorías o asesorías individuales o grupales, así como al plan de acción tutorial. Las y los estudiantes pueden firmar de manera electrónica las tutorías y retroalimentar los acuerdos de las mismas.",
         
@@ -498,11 +498,11 @@ const modulos = [
           "Seguimiento a tutorías y asesorías (concentrados cuatrimestrales, consulta mensual y cuatrimestral)",
         ],
         imagenes: [
-          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_1.jpg",
-          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_2.jpg",
-          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_3.jpg",
-          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_4.jpg",
-          "/Control_Escolar/asesorias-y-tutorías/asesoriasTutorias_5.jpg", 
+          "/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_1.jpg",
+          "/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_2.jpg",
+          "/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_3.jpg",
+          "/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_4.jpg",
+          "/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_5.jpg", 
         ],
       },
       { id: "asistencias-universidad", 
@@ -554,7 +554,7 @@ const modulos = [
           "/Control_Escolar/bajas/bajas_5.jpg",
         ],
       },
-      { id: "análisis-de-logros-de-atributos", 
+      { id: "analisis-de-logros-de-atributos", 
         titulo: "Análisis de Logros de Atributos",
         descripcion:"Este módulo contiene herramientas que permiten al Personal Docente y Directores de Carrera mantener un mejor control sobre los resultados obtenidos por los estudiantes, mediante el registro de calificaciones, en comparación con las metas determinadas por el plan de estudio. Estas herramientas presentan la información de manera gráfica, para una mayor comprensión, y de igual manera, permiten el registro de acciones que ayuden a obtener un mayor cumplimiento por unidad y por materia.",
         
@@ -564,8 +564,8 @@ const modulos = [
           "Registro de análisis final de logro",
         ],
         imagenes: [
-          "/Control_Escolar/análisis-de-logros-de-atributos/analisisLogroAtributos_1.jpg",
-          "/Control_Escolar/análisis-de-logros-de-atributos/analisisLogroAtributos_2.jpg",
+          "/Control_Escolar/analisis-de-logros-de-atributos/analisisLogroAtributos_1.jpg",
+          "/Control_Escolar/analisis-de-logros-de-atributos/analisisLogroAtributos_2.jpg",
         ],
       },
       { id: "historial-de-movimientos", 
@@ -579,7 +579,7 @@ const modulos = [
           "/Control_Escolar/historial-de-movimientos/historialMovimientos_1.jpg",
         ],
       },
-      { id: "préstamo-de-documentos", 
+      { id: "prestamo-de-documentos", 
         titulo: "Préstamo de Documentos",
         descripcion:"A través de esta herramienta, el Departamento de Servicios Escolares puede registrar préstamos de documentación original a los estudiantes, lo que le permite tener un mejor control del archivo que tiene bajo resguardo del estudiante y los préstamos realizados.",
         
@@ -587,7 +587,7 @@ const modulos = [
           "Préstamo de documentos",
         ],
         imagenes: [
-          "/Control_Escolar/préstamo-de-documentos/prestamoDocumentos_1.jpg",
+          "/Control_Escolar/prestamo-de-documentos/prestamoDocumentos_1.jpg",
         ],
       },
       { id: "documentos-oficiales", 
@@ -616,7 +616,7 @@ const modulos = [
           "/Control_Escolar/suspencion-de-cuentas/suspensionCuentas_2.jpg",
         ],
       },
-      { id: "cédula-de-identificación", 
+      { id: "cedula-de-identificacion", 
         titulo: "Cédula de Identificación",
         descripcion:"Contiene datos personales y académicos de cada estudiante activo en la institución, que pueden ser consultados y retroalimentados por diferentes áreas, de acuerdo con los eventos que suceden a lo largo de su trayectoria escolar.",
         
@@ -624,8 +624,8 @@ const modulos = [
           "Consulta de cédula de identificación (tutor, área de psicopedagogía y departamento de servicios escolares)",
         ],
         imagenes: [
-          "/Control_Escolar/cédula-de-identificación/cedulaIdentificacion_1.jpg",
-          "/Control_Escolar/cédula-de-identificación/cedulaIdentificacion_2.jpg",
+          "/Control_Escolar/cedula-de-identificacion/cedulaIdentificacion_1.jpg",
+          "/Control_Escolar/cedula-de-identificacion/cedulaIdentificacion_2.jpg",
         ],
       },
       { id: "perfil-del-estudiante", 
@@ -659,7 +659,7 @@ const modulos = [
           "/Control_Escolar/seguro-facultativo/seguroFacultativo_3.jpg",
         ],
       },
-      { id: "expediente-clínico", 
+      { id: "expediente-clinico", 
         titulo: "Expediente Clínico",
         descripcion:"A través de esta herramienta se crea el expediente clínico de los estudiantes y del personal de la universidad, así como el registro de antecedentes heredo familiares, signos vitales y consultas médicas a las que acuda. Enfermería puede consultar y descargar un concentrado de expedientes registrados, así como generar el expediente individual en un archivo PDF.",
         
@@ -669,12 +669,12 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Control_Escolar/expediente-clínico/expedienteClinico_1.jpg", 
-          "/Control_Escolar/expediente-clínico/expedienteClinico_2.jpg",
-          "/Control_Escolar/expediente-clínico/expedienteClinico_3.jpg",
+          "/Control_Escolar/expediente-clinico/expedienteClinico_1.jpg", 
+          "/Control_Escolar/expediente-clinico/expedienteClinico_2.jpg",
+          "/Control_Escolar/expediente-clinico/expedienteClinico_3.jpg",
         ],
       },
-       { id: "reportes-académicos", 
+       { id: "reportes-academicos", 
         titulo: "Reportes Académicos",
         descripcion:"Este submódulo permite que las Direcciones de Carrera den seguimiento en tiempo real a los eventos escolares de planeación docente y consultar estudiantes con situación irregular; así mismo, los Departamentos de Servicios Escolares e Información y Estadística pueden consultar y descargar reportes de matrícula, aprovechamiento escolar, reprobación y deserción.",
         
@@ -690,13 +690,13 @@ const modulos = [
           "Deserción académica",
         ],
         imagenes: [
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_1.jpg", 
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_2.jpg",
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_3.jpg",
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_4.jpg",
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_5.jpg",
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_6.jpg",
-          "/Control_Escolar/reportes-académicos/reportesAcademicos_7.jpg",
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_1.jpg", 
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_2.jpg",
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_3.jpg",
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_4.jpg",
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_5.jpg",
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_6.jpg",
+          "/Control_Escolar/reportes-academicos/reportesAcademicos_7.jpg",
         ],
       },
        { id: "servicios-bibliotecarios", 
@@ -797,7 +797,7 @@ const modulos = [
           "/SinImagen.jpg"
         ],
       },
-      { id: "servicios-tecnológicos", 
+      { id: "servicios-tecnologicos", 
         titulo: "Servicios Tecnológicos",
         descripcion:"El Departamento de Servicios Tecnológicos y Educación Continua registra los estándares de certificación y los servicios tecnológicos disponibles por periodo escolar, brinda seguimiento a los registros de inscripción y solicitud, y administra a las y los solicitantes. Las y los estudiantes, personal de la institución, personas externas y las empresas pueden inscribirse a un servicio, solicitar un estándar o un nuevo servicio, cargar su documentación y dar seguimiento a sus registros.",
         
@@ -810,11 +810,11 @@ const modulos = [
           "Seguimiento – Estudiante, personal activo, persona o empresa.",
         ],
         imagenes: [
-          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_1.jpg", 
-          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_2.jpg",
-          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_3.jpg",
-          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_4.jpg",
-          "/Control_Escolar/servicios-tecnológicos/serviciosTecnologicos_5.jpg",
+          "/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_1.jpg", 
+          "/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_2.jpg",
+          "/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_3.jpg",
+          "/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_4.jpg",
+          "/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_5.jpg",
         ],
       },
       { id: "carta-responsiva-y-cursos-imms", 
@@ -837,7 +837,7 @@ const modulos = [
           "/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_5.jpg",
         ],
       },
-      { id: "solicitud-estudiantes-de-estadía", 
+      { id: "solicitud-estudiantes-de-estadia", 
         titulo: "Solicitud Estudiantes de Estadía",
         descripcion:"A través de esta herramienta, las empresas solicitan estudiantes para que realicen su proceso de estadía en ella, indicando el perfil deseado, número de estudiantes y nombre del proyecto a realizar. La Coordinación de Estadías Institucional consulta y valida las solicitudes correspondientes.",
         
@@ -848,15 +848,15 @@ const modulos = [
           "Seguimiento de solicitudes – Coordinación de estadías",
         ],
         imagenes: [
-          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_1.jpg", 
-          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_2.jpg",
-          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_3.jpg",
-          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_4.jpg",
-          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_5.jpg",
-          "/Control_Escolar/solicitud-estudiantes-de-estadía/solicitudEstudiantesEstadia_6.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_1.jpg", 
+          "/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_2.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_3.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_4.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_5.jpg",
+          "/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_6.jpg",
         ],
       },
-      { id: "expedientes-de-estadías", 
+      { id: "expedientes-de-estadias", 
         titulo: "Expedientes de Estadía",
         descripcion:"Permite al Departamento de Servicios Escolares registrar los eventos de estadía y a las Direcciones de Carrera asignar coordinadores y asesores por cada proceso de estadía. El estudiante integra su expediente de terminación de estudios y sube la documentación de estadía, la cual será validada por las áreas correspondientes.",
         
@@ -874,19 +874,19 @@ const modulos = [
           "Descarga de formatos de estadía",
         ],
         imagenes: [
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_1.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_2.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_3.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_4.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_5.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_6.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_7.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_8.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_9.jpg",
-          "/Control_Escolar/expedientes-de-estadías/expedientesEstadia_10.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_1.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_2.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_3.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_4.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_5.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_6.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_7.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_8.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_9.jpg",
+          "/Control_Escolar/expedientes-de-estadias/expedientesEstadia_10.jpg",
         ],
       },
-      { id: "seguimiento-estadía-técnica-academia", 
+      { id: "seguimiento-estadia-tecnica-academia", 
         titulo: "Seguimiento Estadía Técnica - Academia",
         descripcion:"El Departamento de Servicios Escolares registra una plantilla de Seguimiento de Estadía Técnica que el Asesor Académico debe de realizar de acuerdo a los eventos de estadía de la generación y nivel educativo correspondiente. El estudiante puede revisar y agregar comentarios; el Coordinador de Estadía del Área Académica evalúa el seguimiento realizado e indica la situación correspondiente.",
 
@@ -906,15 +906,15 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_1.jpg",
-          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_2.jpg",
-          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_3.jpg",
-          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_4.jpg",
-          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_5.jpg",
-          "/Control_Escolar/seguimiento-estadía-técnica-academia/seguimientoEstTecAcademica_6.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_1.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_2.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_3.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_4.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_5.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_6.jpg",
         ],
       },
-      { id: "seguimiento-estadía-técnica-vinculación", 
+      { id: "", 
         titulo: "Seguimiento Estadía Técnica - Vinculación",
         descripcion:"El asesor académico de estadía registra el seguimiento de estadía técnica que realice con las empresas a las que estén asignados los estudiantes que tiene a su cargo; el estudiante puede registrar comentarios y validar la información. La Coordinación de Estadías Institucional y la Dirección de Extensión y Vinculación darán seguimiento a esta actividad, consultar y revisar los registros por programa educativo, asesor académico y estudiante.",
         
@@ -932,12 +932,12 @@ const modulos = [
           },
         ],
         imagenes: [
-          "/Control_Escolar/seguimiento-estadía-técnica-vinculación/seguimientoEstTecVinc_1.jpg", 
-          "/Control_Escolar/seguimiento-estadía-técnica-vinculación/seguimientoEstTecVinc_2.jpg",
-          "/Control_Escolar/seguimiento-estadía-técnica-vinculación/seguimientoEstTecVinc_3.jpg",
+          "/Control_Escolar//seguimientoEstTecVinc_1.jpg", 
+          "/Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_2.jpg",
+          "/Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_3.jpg",
         ],
       },
-      { id: "impresión-de-documentos", 
+      { id: "impresion-de-documentos", 
         titulo: "Impresión de Documentos",
         descripcion:"Por medio de esta herramienta, el Departamento de Servicios Escolares puede generar y descargar documentos de terminación de estudios (Acta de Exención de Examen Profesional, Constancia de Servicio Social y Certificado de Estudios) y documentos parciales (Constancia de Estudios, Boleta de Calificaciones, Certificado Parcial de Estudios y Constancia de Terminación de Estudios) según se requiera.",
         
@@ -946,14 +946,14 @@ const modulos = [
           "Documentos parciales",
         ],
         imagenes: [
-          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_1.jpg",
-          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_2.jpg",
-          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_3.jpg",
-          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_4.jpg",
-          "/Control_Escolar/impresión-de-documentos/impresionDocumentos_5.jpg", 
+          "/Control_Escolar/impresion-de-documentos/impresionDocumentos_1.jpg",
+          "/Control_Escolar/impresion-de-documentos/impresionDocumentos_2.jpg",
+          "/Control_Escolar/impresion-de-documentos/impresionDocumentos_3.jpg",
+          "/Control_Escolar/impresion-de-documentos/impresionDocumentos_4.jpg",
+          "/Control_Escolar/impresion-de-documentos/impresionDocumentos_5.jpg", 
         ],
       },
-      { id: "liberación-de-no-adeudo", 
+      { id: "liberacion-de-no-adeudo", 
         titulo: "Liberación de no Adeudo",
         descripcion:"Este módulo permite obtener un listado de estudiantes que han acreditado su estadía con el objetivo de verificar que estos no tengan algún adeudo con las áreas correspondientes; de ser el caso, dichas áreas podrán acreditar al egresado para que pueda imprimir su carta de no adeudo.",
         
@@ -975,11 +975,11 @@ const modulos = [
           "Consulta de carta de no adeudo para el estudiante.",
         ],
         imagenes: [
-          "/Control_Escolar/liberación-de-no-adeudo/liberacionNoAdeudo_1.jpg", 
-          "/Control_Escolar/liberación-de-no-adeudo/liberacionNoAdeudo_2.jpg",
+          "/Control_Escolar/liberacion-de-no-adeudo/liberacionNoAdeudo_1.jpg", 
+          "/Control_Escolar/liberacion-de-no-adeudo/liberacionNoAdeudo_2.jpg",
         ],
       },
-      { id: "expediente-de-titulación", 
+      { id: "expediente-de-titulacion", 
         titulo: "Expediente de Titulación",
         descripcion:"Permite registrar los eventos de integración de expediente de titulación; el estudiante y/o egresado integrará su expediente mediante la carga de su fotografía, la actualización y validación de sus datos personales, académicos y de contacto. El área encargada de Titulación puede consultar y dar seguimiento a los expedientes registrados, cargar documentos, dar de alta expedientes, registrar fechas de terminación, consultar reportes y descargar la información para subirla en el portal de la DGP – SEP.",
         
@@ -994,15 +994,15 @@ const modulos = [
           "Nota: herramienta para descarga del listado en un archivo de excel y las fotografías cargadas en el sistema en un archivo .zip.",
         ],
         imagenes: [
-          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_1.jpg", 
-          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_2.jpg",
-          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_3.jpg",
-          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_4.jpg",
-          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_5.jpg",
-          "/Control_Escolar/expediente-de-titulación/expedienteTitulacion_6.jpg",
+          "/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_1.jpg", 
+          "/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_2.jpg",
+          "/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_3.jpg",
+          "/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_4.jpg",
+          "/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_5.jpg",
+          "/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_6.jpg",
         ],
       },
-      { id: "título-electrónico", 
+      { id: "titulo-electronico", 
         titulo: "Título Electrónico",
         descripcion:"Permite dar seguimiento al proceso de titulación mediante la carga de los títulos electrónicos emitidos por DGP- SEP por parte de los egresados. El Área de Titulación puede consultar el listado de títulos registrados y cargar títulos de egresados, según se requiera.",
         
@@ -1012,11 +1012,11 @@ const modulos = [
           "Cargar título electrónico",
         ],
         imagenes: [
-          "/Control_Escolar/título-electrónico/tituloElectronico_1.jpg",
-          "/Control_Escolar/título-electrónico/tituloElectronico_2.jpg",
+          "/Control_Escolar/titulo-electronico/tituloElectronico_1.jpg",
+          "/Control_Escolar/titulo-electronico/tituloElectronico_2.jpg",
         ],
       },
-      { id: "servicio-social-terapia-física", 
+      { id: "servicio-social-terapia-fisica", 
         titulo: "Servicio Social Terapia Física",
         descripcion:"Permite a la Dirección del Área de Salud y al Coordinador de Servicio Social de Terapia Física registrar los ciclos de servicio social y sus eventos, validar fichas y dar seguimiento al servicio social del egresado, así como validar el proceso a la Dirección de Extensión y Vinculación para generar su Constancia de Acreditación de la Prestación de Servicio Social. Permite al egresado realizar su registro de ficha y cargar los archivos que integren su expediente, mismos que serán validados por las áreas correspondientes.",
         
@@ -1032,18 +1032,18 @@ const modulos = [
           "Formatos servicio social",
         ],
         imagenes: [
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_1.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_2.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_3.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_4.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_5.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_6.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_7.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_8.jpg",
-          "/Control_Escolar/servicio-social-terapia-física/servicioSocialTerapiaFisica_9.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_1.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_2.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_3.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_4.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_5.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_6.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_7.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_8.jpg",
+          "/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_9.jpg",
         ],
       },
-      { id: "gestión-de-bolsa-de-trabajo", 
+      { id: "gestion-de-bolsa-de-trabajo", 
         titulo: "Gestión de Bolsa de Trabajo",
         descripcion:"A través de esta herramienta, los estudiantes próximos a egresar y egresados cargan su Curriculum Vitae, registrarán y actualizarán sus datos personales y medios de comunicación en las fechas previamente establecidas. La Coordinación de Seguimiento de Egresados y Bolsa de Trabajo de la universidad validará los registros y descargará los archivos cargados de manera individual o masiva para que los estudiantes apliquen a las vacantes de trabajo ofertadas que estén disponibles.",
         
@@ -1052,9 +1052,9 @@ const modulos = [
           "Expediente para seguimiento de egresados y bolsa de trabajo",
         ],
         imagenes: [
-          "/Control_Escolar/gestión-de-bolsa-de-trabajo/gestionBolsaTrabajo_1.jpg", 
-          "/Control_Escolar/gestión-de-bolsa-de-trabajo/gestionBolsaTrabajo_2.jpg",
-          "/Control_Escolar/gestión-de-bolsa-de-trabajo/gestionBolsaTrabajo_3.jpg",
+          "/Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_1.jpg", 
+          "/Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_2.jpg",
+          "/Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_3.jpg",
         ],
       },
       { id: "evaluaciones-docente", 
@@ -1182,7 +1182,7 @@ const modulos = [
     nombre: "Módulos de Registro",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del Programa Operativo Anual. Además, brinda las herramientas para gestionar los módulos habilitados para las áreas y/o usuarios, y para cambiar de mes el registro en caso de ser requerido.",
-    imagen: "/Módulos_de_Registro/mod-registro4.jpg",
+    imagen: "/Modulos_de_Registro/mod-registro4.jpg",
     herramientas: [
       {
         id: "eventos-de-registro",
@@ -1193,8 +1193,8 @@ const modulos = [
           "Administración de eventos de registro"
         ],
         imagenes: [
-          "/Módulos_de_Registro/eventos-de-registro/eventosRegistro_1.jpg",
-          "/Módulos_de_Registro/eventos-de-registro/eventosRegistro_2.jpg",
+          "/Modulos_de_Registro/eventos-de-registro/eventosRegistro_1.jpg",
+          "/Modulos_de_Registro/eventos-de-registro/eventosRegistro_2.jpg",
         ]
       },
       {
@@ -1206,7 +1206,7 @@ const modulos = [
           "Gestión de usuarios de módulos de registro"
         ],
         imagenes: [
-          "/Módulos_de_Registro/gestion-de-usuarios/gestionUsuarios.jpg",
+          "/Modulos_de_Registro/gestion-de-usuarios/gestionUsuarios.jpg",
         ]
       },
       {
@@ -1218,7 +1218,7 @@ const modulos = [
           "Gestión de módulos de registro"
         ],
         imagenes: [
-          "/Módulos_de_Registro/gestion-de-modulos/gestionModulos.jpg",
+          "/Modulos_de_Registro/gestion-de-modulos/gestionModulos.jpg",
         ]
       },
       {
@@ -1234,12 +1234,12 @@ const modulos = [
           "Consultar información"
         ],
         imagenes: [
-          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_1.jpg",
-          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_2.jpg",
-          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_3.jpg",
-          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_4.jpg",
-          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_5.jpg",
-          "/Módulos_de_Registro/modulos-de-registro/modulosRegistro_6.jpg",
+          "/Modulos_de_Registro/modulos-de-registro/modulosRegistro_1.jpg",
+          "/Modulos_de_Registro/modulos-de-registro/modulosRegistro_2.jpg",
+          "/Modulos_de_Registro/modulos-de-registro/modulosRegistro_3.jpg",
+          "/Modulos_de_Registro/modulos-de-registro/modulosRegistro_4.jpg",
+          "/Modulos_de_Registro/modulos-de-registro/modulosRegistro_5.jpg",
+          "/Modulos_de_Registro/modulos-de-registro/modulosRegistro_6.jpg",
         ]
       },
       {
@@ -1251,7 +1251,7 @@ const modulos = [
           "Descargar archivos"
         ],
         imagenes: [
-          "/Módulos_de_Registro/repositorio-de-archivos/repositorioArchivos.jpg",
+          "/Modulos_de_Registro/repositorio-de-archivos/repositorioArchivos.jpg",
         ]
       }
     ]
@@ -1261,11 +1261,11 @@ const modulos = [
     nombre: "Trámites de Finanzas",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, el personal de la institución registra de manera electrónica los trámites de pago de viáticos, lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
-    imagen: "/Trámites de Finanzas/finanzas2.jpg",
+    imagen: "/Tramites_de_Finanzas/finanzas2.jpg",
     herramientas: [
       {
         id: "tramites-de-finanzas",
-        titulo: "Trámites de Finanzas",
+        titulo: "Tramites_de_Finanzas",
         descripcion: "Este conjunto de herramientas permite el registro de trámites referentes a comisiones institucionales, así como la carga de evidencias que sustenten el desarrollo y aplicación de recursos. Los responsables de área y el Departamento de Programación y Contabilidad validarán los trámites, consultarán evidencias y registrarán los comentarios pertinentes.",
         
         funciones: [
@@ -1275,13 +1275,13 @@ const modulos = [
           "Validación área de fiscalización y pagos"
         ],
         imagenes: [
-          "/Trámites de Finanzas/tramitesFinanzas_1.jpg",
-          "/Trámites de Finanzas/tramitesFinanzas_2.jpg",
-          "/Trámites de Finanzas/tramitesFinanzas_3.jpg",
-          "/Trámites de Finanzas/tramitesFinanzas_4.jpg",
-          "/Trámites de Finanzas/tramitesFinanzas_5.jpg",
-          "/Trámites de Finanzas/tramitesFinanzas_6.jpg",
-          "/Trámites de Finanzas/tramitesFinanzas_7.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_1.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_2.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_3.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_4.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_5.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_6.jpg",
+          "/Tramites_de_Finanzas/tramitesFinanzas_7.jpg",
         ]
       }
     ]
@@ -1425,7 +1425,7 @@ const modulos = [
     nombre: "Comunicación Interna",
     background: "#2f7d6b",
     descripcion: "Con el objetivo de mantener una comunicación confiable y segura entre el personal de la institución, se generaron herramientas que permiten el intercambio de mensajes y la administración y visualización de eventos de interés para toda la comunidad universitaria.",
-    imagen: "/Comunicación_Interna/comunicacion-interna3.jpg",
+    imagen: "/Comunicacion_Interna/comunicacion-interna3.jpg",
     herramientas: [
       {
         id: "comunicacion-interna",
@@ -1437,11 +1437,11 @@ const modulos = [
           "Registro de notificaciones"
         ],
         imagenes: [
-          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_1.jpg",
-          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_2.jpg",
-          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_3.jpg",
-          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_4.jpg",
-          "/Comunicación_Interna/comunicacion-interna/comunicacionInterna_5.jpg",
+          "/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_1.jpg",
+          "/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_2.jpg",
+          "/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_3.jpg",
+          "/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_4.jpg",
+          "/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_5.jpg",
         ]
       },
       {
@@ -1454,8 +1454,8 @@ const modulos = [
           "Consulta de liberaciones"
         ],
         imagenes: [
-          "/Comunicación_Interna/desarrollo-de-software/desarrolloSoftware_1.jpg",
-          "/Comunicación_Interna/desarrollo-de-software/desarrolloSoftware_2.jpg",
+          "/Comunicacion_Interna/desarrollo-de-software/desarrolloSoftware_1.jpg",
+          "/Comunicacion_Interna/desarrollo-de-software/desarrolloSoftware_2.jpg",
         ]
       }
     ]
