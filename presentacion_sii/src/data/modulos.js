@@ -92,8 +92,8 @@ const modulos = [
           "Consulta de registros de entradas y salidas"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/SinImagen.jpg",
+          "/SinImagen.jpg"
         ]
       },
       {
@@ -793,7 +793,8 @@ const modulos = [
           "Resultados encuesta de satisfacción - Coordinación de visitas industriales.",
         ],
         imagenes: [
-          "/Datos.png", "/image.png"
+          "/SinImagen.jpg", 
+          "/SinImagen.jpg"
         ],
       },
       { id: "servicios-tecnológicos", 
@@ -1376,8 +1377,8 @@ const modulos = [
           "Validación de planeación final"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/SinImagen.jpg",
+          "/SinImagen.jpg"
         ]
       }
     ]
@@ -1399,8 +1400,8 @@ const modulos = [
           "Imprimir informe de resultados"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/SinImagen.jpg",
+          "/SinImagen.jpg"
         ]
       },
       {
@@ -1413,8 +1414,8 @@ const modulos = [
           "Imprimir evaluación integral del docente"
         ],
         imagenes: [
-          "/Datos.png",
-          "/image.png"
+          "/SinImagen.jpg",
+          "/SinImagen.jpg"
         ]
       }
     ]
