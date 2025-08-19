@@ -1000,7 +1000,7 @@ const modulos = [
          `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_6.jpg`,
         ],
       },
-      { id: "título-electrónico", 
+      { id: "titulo-electronico", 
         titulo: "Título Electrónico",
         descripcion:"Permite dar seguimiento al proceso de titulación mediante la carga de los títulos electrónicos emitidos por DGP- SEP por parte de los egresados. El Área de Titulación puede consultar el listado de títulos registrados y cargar títulos de egresados, según se requiera.",
         
@@ -1010,8 +1010,8 @@ const modulos = [
           "Cargar título electrónico",
         ],
         imagenes: [
-         `${import.meta.env.BASE_URL}Control_Escolar/título-electrónico/tituloElectronico_1.jpg`,
-         `${import.meta.env.BASE_URL}Control_Escolar/título-electrónico/tituloElectronico_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/titulo-electronico/tituloElectronico_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/titulo-electronico/tituloElectronico_2.jpg`,
         ],
       },
       { id: "servicio-social-terapia-fisica", 
