@@ -44,7 +44,7 @@ function AppRoutes() {
 export default function App() {
   return (
     // BrowserRouter habilita la navegación con rutas en la aplicación
-    <BrowserRouter basename="/Presentacion_sii">
+    <BrowserRouter basename="/PresentacionSII">
       <AppRoutes />
     </BrowserRouter>
   );
