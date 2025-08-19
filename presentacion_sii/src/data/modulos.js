@@ -6,7 +6,7 @@ const modulos = [
     nombre: "Sistema Integral de Información",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
     descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
-    imagen: "/Presentacion_sii/SII(2).jpg",
+    imagen:`${import.meta.env.BASE_URL}SII(2).jpg`,
     herramientas: []
   },
   {
@@ -14,7 +14,7 @@ const modulos = [
     nombre: "Capital Humano",
     background: "#2f7d6b",
     descripcion: "Este módulo permite al Departamento de Personal administrar la plantilla laboral, así como consultar e integrar el currículum vitae del personal de la institución.",
-    imagen: "/Presentacion_sii/Capital_Humano/Cap-Humano(1).jpg",
+    imagen:`${import.meta.env.BASE_URL}Capital_Humano/Cap-Humano(1).jpg`,
     herramientas: [
       {
         id: "plantilla-personal",
@@ -30,8 +30,8 @@ const modulos = [
           "Reporte de registros"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/plantilla-personal/plantillaPersonal_1.jpg",
-          "/Presentacion_sii/Capital_Humano/plantilla-personal/plantillaPersonal_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/plantilla-personal/plantillaPersonal_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/plantilla-personal/plantillaPersonal_2.jpg`
         ]
       },
       {
@@ -45,8 +45,8 @@ const modulos = [
           "Historial académico"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/perfil-personal/perfilPersonal_1.jpg",
-          "/Presentacion_sii/Capital_Humano/perfil-personal/perfilPersonal_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/perfil-personal/perfilPersonal_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/perfil-personal/perfilPersonal_2.jpg`
         ]
       },
       {
@@ -63,8 +63,8 @@ const modulos = [
           "Producción profesional"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/curriculum-vitae/curriculumVitae_1.jpg",
-          "/Presentacion_sii/Capital_Humano/curriculum-vitae/curriculumVitae_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/curriculum-vitae/curriculumVitae_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/curriculum-vitae/curriculumVitae_2.jpg`
         ]
       },
       {
@@ -78,8 +78,8 @@ const modulos = [
           "Seguimiento de cuestionario de autodiagnóstico - estudiante"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/cuestionario-autodiagnostico/cuestionarioAutodiagnostico_1.jpg",
-          "/Presentacion_sii/Capital_Humano/cuestionario-autodiagnostico/cuestionarioAutodiagnostico_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/cuestionario-autodiagnostico/cuestionarioAutodiagnostico_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/cuestionario-autodiagnostico/cuestionarioAutodiagnostico_2.jpg`
         ]
       },
       {
@@ -92,7 +92,7 @@ const modulos = [
           "Consulta de registros de entradas y salidas"
         ],
         imagenes: [
-          "/Presentacion_sii/SinImagen.jpg",
+         `${import.meta.env.BASE_URL}SinImagen.jpg`,
         ]
       },
       {
@@ -109,8 +109,8 @@ const modulos = [
           "Reportes de incidencias"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/justificacion-incidencias/justificacionIncidencias_1.jpg",
-          "/Presentacion_sii/Capital_Humano/justificacion-incidencias/justificacionIncidencias_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/justificacion-incidencias/justificacionIncidencias_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/justificacion-incidencias/justificacionIncidencias_2.jpg`
         ]
       },
       {
@@ -124,8 +124,8 @@ const modulos = [
           "Organigrama operativo"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/funciones-y-organigramas/funcionesOrganigrama_1.jpg",
-          "/Presentacion_sii/Capital_Humano/funciones-y-organigramas/funcionesOrganigrama_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/funciones-y-organigramas/funcionesOrganigrama_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/funciones-y-organigramas/funcionesOrganigrama_2.jpg`
         ]
       },
       {
@@ -138,8 +138,8 @@ const modulos = [
           "Reporte de registros"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/herramientas-para-directivos/herramientasDirectivos_1.jpg",
-          "/Presentacion_sii/Capital_Humano/herramientas-para-directivos/herramientasDirectivos_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/herramientas-para-directivos/herramientasDirectivos_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/herramientas-para-directivos/herramientasDirectivos_2.jpg`
         ]
       },
       {
@@ -157,8 +157,8 @@ const modulos = [
           "Nominación y elección de miembros C.E.P.C.I"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/evaluaciones-a-personal/evaluacionesPersonal_1.jpg",
-          "/Presentacion_sii/Capital_Humano/evaluaciones-a-personal/evaluacionesPersonal_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/evaluaciones-a-personal/evaluacionesPersonal_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/evaluaciones-a-personal/evaluacionesPersonal_2.jpg`
         ]
       },
       {
@@ -174,8 +174,8 @@ const modulos = [
           "Descarga masiva de fotografías en un archivo ZIP"
         ],
         imagenes: [
-          "/Presentacion_sii/Capital_Humano/reportes-personal-activo/reportePersonalActivo_1.jpg",
-          "/Presentacion_sii/Capital_Humano/reportes-personal-activo/reportePersonalActivo_2.jpg"
+         `${import.meta.env.BASE_URL}Capital_Humano/reportes-personal-activo/reportePersonalActivo_1.jpg`,
+         `${import.meta.env.BASE_URL}Capital_Humano/reportes-personal-activo/reportePersonalActivo_2.jpg`
         ]
       }
     ]
@@ -185,7 +185,7 @@ const modulos = [
     nombre: "Documentos para Correspondencia",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, las áreas de la institución y el personal de apoyo registran los documentos expedidos con folio del área de Rectoría, quienes brindarán el seguimiento correspondiente. Los documentos registrados se pueden consultar y descargar en un reporte.",
-    imagen: "/Presentacion_sii/Documentos_para_Correspondencia//doc-correspondenci-2(2).jpg",
+    imagen:`${import.meta.env.BASE_URL}Documentos_para_Correspondencia//doc-correspondenci-2(2).jpg`,
     herramientas: [
       {
         id: "documentos-correspondencia",
@@ -211,9 +211,9 @@ const modulos = [
           "Seguimiento"
         ],
         imagenes: [
-          "/Presentacion_sii/Documentos_para_Correspondencia/imagen_1.jpg",
-          "/Presentacion_sii/Documentos_para_Correspondencia/imagen_2.jpg",
-          "/Presentacion_sii/Documentos_para_Correspondencia/imagen_3.jpg",
+         `${import.meta.env.BASE_URL}Documentos_para_Correspondencia/imagen_1.jpg`,
+         `${import.meta.env.BASE_URL}Documentos_para_Correspondencia/imagen_2.jpg`,
+         `${import.meta.env.BASE_URL}Documentos_para_Correspondencia/imagen_3.jpg`,
         ]
       }
     ]
@@ -223,7 +223,7 @@ const modulos = [
     nombre: "Sistema de Gestión Integral",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se registran los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
-    imagen: "/Presentacion_sii/Sistema_de_Gestion_Integral/SGI(2).jpg",
+    imagen:`${import.meta.env.BASE_URL}Sistema_de_Gestion_Integral/SGI(2).jpg`,
     herramientas: [
       {
         id: "sistema-gestion-integral",
@@ -236,9 +236,9 @@ const modulos = [
           "Historial académico"
         ],
         imagenes: [
-          "/Presentacion_sii/Sistema_de_Gestion_Integral/imagen_1.jpg",
-          "/Presentacion_sii/Sistema_de_Gestion_Integral/imagen_2.jpg",
-          "/Presentacion_sii/Sistema_de_Gestion_Integral/imagen_3.jpg"
+         `${import.meta.env.BASE_URL}Sistema_de_Gestion_Integral/imagen_1.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_de_Gestion_Integral/imagen_2.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_de_Gestion_Integral/imagen_3.jpg`
         ]
       }
     ]
@@ -248,7 +248,7 @@ const modulos = [
     nombre: "Control Escolar",
     background: "#2f7d6b",
     descripcion: "Este módulo brinda a las y los estudiantes y a las áreas de la universidad involucradas en su formación académica las herramientas necesarias para el control, consulta y seguimiento de las trayectorias académicas, desde el inicio del proceso de admisión hasta la conclusión de su titulación.",
-    imagen: "/Presentacion_sii/Control_Escolar/control-escolar-2v2.JPG",
+    imagen:`${import.meta.env.BASE_URL}Control_Escolar/control-escolar-2v2.jpg`,
     herramientas: [
       {
         id: "planes-de-estudio",
@@ -264,8 +264,8 @@ const modulos = [
           "Niveles de desempeño"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/planes-de-estudio/planesEstudio_1.jpg",
-          "/Presentacion_sii/Control_Escolar/planes-de-estudio/planesEstudio_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/planes-de-estudio/planesEstudio_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/planes-de-estudio/planesEstudio_2.jpg`,
         ]
       },
       {
@@ -285,9 +285,9 @@ const modulos = [
           "Categorías, evidencias e instrumentos de evaluación"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/administracion-de-catalogos/administracionCatalogos_1.jpg",
-          "/Presentacion_sii/Control_Escolar/administracion-de-catalogos/administracionCatalogos_2.jpg",
-          "/Presentacion_sii/Control_Escolar/administracion-de-catalogos/administracionCatalogos_3.jpg"
+         `${import.meta.env.BASE_URL}Control_Escolar/administracion-de-catalogos/administracionCatalogos_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/administracion-de-catalogos/administracionCatalogos_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/administracion-de-catalogos/administracionCatalogos_3.jpg`
         ]
       },
       {
@@ -300,8 +300,8 @@ const modulos = [
           "Aperturas extemporáneas"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/eventos-escolares/eventosEscolares_1.jpg",
-          "/Presentacion_sii/Control_Escolar/eventos-escolares/eventosEscolares_2.jpg"
+         `${import.meta.env.BASE_URL}Control_Escolar/eventos-escolares/eventosEscolares_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/eventos-escolares/eventosEscolares_2.jpg`
         ]
       },
       {
@@ -315,9 +315,9 @@ const modulos = [
           "Fusión de grupos"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/gestion-de-grupos/gestionGrupos_1.jpg",
-          "/Presentacion_sii/Control_Escolar/gestion-de-grupos/gestionGrupos_2.jpg",
-          "/Presentacion_sii/Control_Escolar/gestion-de-grupos/gestionGrupos_3.jpg"
+         `${import.meta.env.BASE_URL}Control_Escolar/gestion-de-grupos/gestionGrupos_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/gestion-de-grupos/gestionGrupos_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/gestion-de-grupos/gestionGrupos_3.jpg`
         ]
       },
       {
@@ -335,9 +335,9 @@ const modulos = [
           "Generación de cita aspirante"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/proceso-de-inscripcion/procesoInscripcion_1.jpg",
-          "/Presentacion_sii/Control_Escolar/proceso-de-inscripcion/procesoInscripcion_2.jpg",
-          "/Presentacion_sii/Control_Escolar/proceso-de-inscripcion/procesoInscripcion_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/proceso-de-inscripcion/procesoInscripcion_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/proceso-de-inscripcion/procesoInscripcion_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/proceso-de-inscripcion/procesoInscripcion_3.jpg`,
         ]
       },
       {
@@ -356,9 +356,9 @@ const modulos = [
           "Justificaciones de aperturas extemporáneas"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_1.jpg",
-          "/Presentacion_sii/Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_2.jpg",
-          "/Presentacion_sii/Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/inscripcion-a-ing-o-lic/inscripcionIngLic_3.jpg`,
         ]
       },
       {
@@ -372,8 +372,8 @@ const modulos = [
           "Reinscripción"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/reinscripcion-autonoma/reinscripcionAutonoma_1.jpg",
-          "/Presentacion_sii/Control_Escolar/reinscripcion-autonoma/reinscripcionAutonoma_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/reinscripcion-autonoma/reinscripcionAutonoma_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reinscripcion-autonoma/reinscripcionAutonoma_2.jpg`,
         ]
       },
       {
@@ -388,9 +388,9 @@ const modulos = [
           "Reportes"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/reincorporaciones/reincorporaciones_1.jpg",
-          "/Presentacion_sii/Control_Escolar/reincorporaciones/reincorporaciones_2.jpg",
-          "/Presentacion_sii/Control_Escolar/reincorporaciones/reincorporaciones_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/reincorporaciones/reincorporaciones_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reincorporaciones/reincorporaciones_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reincorporaciones/reincorporaciones_3.jpg`,
         ]
       },
       {
@@ -402,8 +402,8 @@ const modulos = [
           "Generación de credencial"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/credencializacion/credencializacion_1.jpg",
-          "/Presentacion_sii/Control_Escolar/credencializacion/credencializacion_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/credencializacion/credencializacion_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/credencializacion/credencializacion_2.jpg`,
         ]
       },
       {
@@ -415,8 +415,8 @@ const modulos = [
           "Registro de estudiantes de servicio social"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/estudiantes-servicio-social/estudiantesServicioSocial_1.jpg",
-          "/Presentacion_sii/Control_Escolar/estudiantes-servicio-social/estudiantesServicioSocial_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/estudiantes-servicio-social/estudiantesServicioSocial_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/estudiantes-servicio-social/estudiantesServicioSocial_2.jpg`,
         ]
       },
       {
@@ -428,8 +428,8 @@ const modulos = [
           "Registro de estudiantes de movilidad"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/estudiantes-movilidad/estudiantesMovilidad_1.jpg",
-          "/Presentacion_sii/Control_Escolar/estudiantes-movilidad/estudiantesMovilidad_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/estudiantes-movilidad/estudiantesMovilidad_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/estudiantes-movilidad/estudiantesMovilidad_2.jpg`,
         ]
       },
       {
@@ -446,11 +446,11 @@ const modulos = [
           "Imprimir planeación cuatrimestral"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_1.jpg",
-          "/Presentacion_sii/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_2.jpg",
-          "/Presentacion_sii/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_3.jpg",
-          "/Presentacion_sii/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_4.jpg",
-          "/Presentacion_sii/Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_5.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/planeacion-cuatrimestral/planeacionCuatrimestral_5.jpg`,
         ]
       },
       { id: "registro-de-calificaciones", 
@@ -469,12 +469,12 @@ const modulos = [
           "Acta final"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/registro-de-calificaciones/registroCalificaciones_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/registro-de-calificaciones/registroCalificaciones_2.jpg",
-          "/Presentacion_sii/Control_Escolar/registro-de-calificaciones/registroCalificaciones_3.jpg",
-          "/Presentacion_sii/Control_Escolar/registro-de-calificaciones/registroCalificaciones_4.jpg",
-          "/Presentacion_sii/Control_Escolar/registro-de-calificaciones/registroCalificaciones_5.jpg",
-          "/Presentacion_sii/Control_Escolar/registro-de-calificaciones/registroCalificaciones_6.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/registro-de-calificaciones/registroCalificaciones_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/registro-de-calificaciones/registroCalificaciones_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/registro-de-calificaciones/registroCalificaciones_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/registro-de-calificaciones/registroCalificaciones_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/registro-de-calificaciones/registroCalificaciones_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/registro-de-calificaciones/registroCalificaciones_6.jpg`,
         ],
       },
       { id: "asesorias-y-tutorias", 
@@ -497,11 +497,11 @@ const modulos = [
           "Seguimiento a tutorías y asesorías (concentrados cuatrimestrales, consulta mensual y cuatrimestral)",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_1.jpg",
-          "/Presentacion_sii/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_2.jpg",
-          "/Presentacion_sii/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_3.jpg",
-          "/Presentacion_sii/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_4.jpg",
-          "/Presentacion_sii/Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_5.jpg", 
+         `${import.meta.env.BASE_URL}Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/asesorias-y-tutorias/asesoriasTutorias_5.jpg`, 
         ],
       },
       { id: "asistencias-universidad", 
@@ -513,8 +513,8 @@ const modulos = [
           "Consulta de asistencias a la universidad",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/asistencias-universidad/asistenciasUniversidad_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/asistencias-universidad/asistenciasUniversidad_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/asistencias-universidad/asistenciasUniversidad_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/asistencias-universidad/asistenciasUniversidad_2.jpg`,
         ],
       },
       { id: "asistencias-clases", 
@@ -527,9 +527,9 @@ const modulos = [
           "Concentrado de asistencias",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/asistencias-clases/asistenciasClases_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/asistencias-clases/asistenciasClases_2.jpg",
-          "/Presentacion_sii/Control_Escolar/asistencias-clases/asistenciasClases_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/asistencias-clases/asistenciasClases_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/asistencias-clases/asistenciasClases_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/asistencias-clases/asistenciasClases_3.jpg`,
         ],
       },
       { id: "bajas", 
@@ -546,11 +546,11 @@ const modulos = [
           "Eliminar inscripción activa",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/bajas/bajas_1.jpg",
-          "/Presentacion_sii/Control_Escolar/bajas/bajas_2.jpg",
-          "/Presentacion_sii/Control_Escolar/bajas/bajas_3.jpg",
-          "/Presentacion_sii/Control_Escolar/bajas/bajas_4.jpg",
-          "/Presentacion_sii/Control_Escolar/bajas/bajas_5.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/bajas/bajas_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/bajas/bajas_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/bajas/bajas_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/bajas/bajas_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/bajas/bajas_5.jpg`,
         ],
       },
       { id: "analisis-de-logros-de-atributos", 
@@ -563,8 +563,8 @@ const modulos = [
           "Registro de análisis final de logro",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/analisis-de-logros-de-atributos/analisisLogroAtributos_1.jpg",
-          "/Presentacion_sii/Control_Escolar/analisis-de-logros-de-atributos/analisisLogroAtributos_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/analisis-de-logros-de-atributos/analisisLogroAtributos_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/analisis-de-logros-de-atributos/analisisLogroAtributos_2.jpg`,
         ],
       },
       { id: "historial-de-movimientos", 
@@ -575,7 +575,7 @@ const modulos = [
           "Historial de movimientos estudiante",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/historial-de-movimientos/historialMovimientos_1.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/historial-de-movimientos/historialMovimientos_1.jpg`,
         ],
       },
       { id: "prestamo-de-documentos", 
@@ -586,7 +586,7 @@ const modulos = [
           "Préstamo de documentos",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/prestamo-de-documentos/prestamoDocumentos_1.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/prestamo-de-documentos/prestamoDocumentos_1.jpg`,
         ],
       },
       { id: "documentos-oficiales", 
@@ -598,8 +598,8 @@ const modulos = [
           "Consulta de documentos oficiales",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/documentos-oficiales/documentosOficiales_1.jpg",
-          "/Presentacion_sii/Control_Escolar/documentos-oficiales/documentosOficiales_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/documentos-oficiales/documentosOficiales_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/documentos-oficiales/documentosOficiales_2.jpg`,
         ],
       },
       { id: "suspencion-de-cuentas", 
@@ -611,8 +611,8 @@ const modulos = [
           "Listado de estudiantes con cuenta suspendida - Dirección de área académica y tutor.",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/suspencion-de-cuentas/suspensionCuentas_1.jpg",
-          "/Presentacion_sii/Control_Escolar/suspencion-de-cuentas/suspensionCuentas_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/suspencion-de-cuentas/suspensionCuentas_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/suspencion-de-cuentas/suspensionCuentas_2.jpg`,
         ],
       },
       { id: "cedula-de-identificacion", 
@@ -623,8 +623,8 @@ const modulos = [
           "Consulta de cédula de identificación (tutor, área de psicopedagogía y departamento de servicios escolares)",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/cedula-de-identificacion/cedulaIdentificacion_1.jpg",
-          "/Presentacion_sii/Control_Escolar/cedula-de-identificacion/cedulaIdentificacion_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/cedula-de-identificacion/cedulaIdentificacion_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/cedula-de-identificacion/cedulaIdentificacion_2.jpg`,
         ],
       },
       { id: "perfil-del-estudiante", 
@@ -637,9 +637,9 @@ const modulos = [
           "Cambio de contraseña"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/perfil-del-estudiante/perfilEstudiante_1.jpg",
-          "/Presentacion_sii/Control_Escolar/perfil-del-estudiante/perfilEstudiante_2.jpg",
-          "/Presentacion_sii/Control_Escolar/perfil-del-estudiante/perfilEstudiante_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/perfil-del-estudiante/perfilEstudiante_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/perfil-del-estudiante/perfilEstudiante_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/perfil-del-estudiante/perfilEstudiante_3.jpg`,
         ],
       },
       { id: "seguro-facultativo", 
@@ -653,9 +653,9 @@ const modulos = [
           "Bloqueo de cuentas por seguro facultativo sin validar"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/seguro-facultativo/seguroFacultativo_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/seguro-facultativo/seguroFacultativo_2.jpg",
-          "/Presentacion_sii/Control_Escolar/seguro-facultativo/seguroFacultativo_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/seguro-facultativo/seguroFacultativo_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/seguro-facultativo/seguroFacultativo_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguro-facultativo/seguroFacultativo_3.jpg`,
         ],
       },
       { id: "expediente-clinico", 
@@ -668,9 +668,9 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/expediente-clinico/expedienteClinico_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/expediente-clinico/expedienteClinico_2.jpg",
-          "/Presentacion_sii/Control_Escolar/expediente-clinico/expedienteClinico_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-clinico/expedienteClinico_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-clinico/expedienteClinico_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-clinico/expedienteClinico_3.jpg`,
         ],
       },
        { id: "reportes-academicos", 
@@ -689,13 +689,13 @@ const modulos = [
           "Deserción académica",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_2.jpg",
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_3.jpg",
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_4.jpg",
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_5.jpg",
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_6.jpg",
-          "/Presentacion_sii/Control_Escolar/reportes-academicos/reportesAcademicos_7.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_6.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/reportes-academicos/reportesAcademicos_7.jpg`,
         ],
       },
        { id: "servicios-bibliotecarios", 
@@ -711,12 +711,12 @@ const modulos = [
           "Acceso a biblioteca",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_1.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_2.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_3.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_4.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_5.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_6.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-bibliotecarios/serviciosBibliotecarios_6.jpg`,
         ],
       },
       { id: "acceso-a-laboratotios", 
@@ -729,9 +729,9 @@ const modulos = [
           "Gestión de laboratorios",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_1.jpg",
-          "/Presentacion_sii/Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_2.jpg",
-          "/Presentacion_sii/Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/acceso-a-laboratotios/accesoLaboratorios_3.jpg`,
         ],
       },
       { id: "becas-institucionales", 
@@ -749,15 +749,15 @@ const modulos = [
           "Exportar a módulo de registro - Servicios estudiantiles"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_2.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_3.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_4.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_5.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_6.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_7.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_8.jpg",
-          "/Presentacion_sii/Control_Escolar/becas-institucionales/becasInstitucionales_9.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_6.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_7.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_8.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/becas-institucionales/becasInstitucionales_9.jpg`,
         ],
       },
       { id: "actividades-de-cede", 
@@ -771,10 +771,10 @@ const modulos = [
           "Actividades de formación ntegral – Estudiante",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/actividades-de-cede/actividadesCEDE_1.jpg",
-          "/Presentacion_sii/Control_Escolar/actividades-de-cede/actividadesCEDE_2.jpg",
-          "/Presentacion_sii/Control_Escolar/actividades-de-cede/actividadesCEDE_3.jpg",
-          "/Presentacion_sii/Control_Escolar/actividades-de-cede/actividadesCEDE_4.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/actividades-de-cede/actividadesCEDE_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/actividades-de-cede/actividadesCEDE_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/actividades-de-cede/actividadesCEDE_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/actividades-de-cede/actividadesCEDE_4.jpg`,
         ],
       },
       { id: "visitas-indrustiales", 
@@ -792,7 +792,7 @@ const modulos = [
           "Resultados encuesta de satisfacción - Coordinación de visitas industriales.",
         ],
         imagenes: [
-          "/Presentacion_sii/SinImagen.jpg", 
+         `${import.meta.env.BASE_URL}SinImagen.jpg`, 
         ],
       },
       { id: "servicios-tecnologicos", 
@@ -808,11 +808,11 @@ const modulos = [
           "Seguimiento – Estudiante, personal activo, persona o empresa.",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_2.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_3.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_4.jpg",
-          "/Presentacion_sii/Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_5.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicios-tecnologicos/serviciosTecnologicos_5.jpg`,
         ],
       },
       { id: "carta-responsiva-y-cursos-imms", 
@@ -828,11 +828,11 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_1.jpg",
-          "/Presentacion_sii/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_2.jpg",
-          "/Presentacion_sii/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_3.jpg",
-          "/Presentacion_sii/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_4.jpg",
-          "/Presentacion_sii/Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_5.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/carta-responsiva-y-cursos-imms/cartaResponsiva_5.jpg`,
         ],
       },
       { id: "solicitud-estudiantes-de-estadia", 
@@ -846,12 +846,12 @@ const modulos = [
           "Seguimiento de solicitudes – Coordinación de estadías",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_2.jpg",
-          "/Presentacion_sii/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_3.jpg",
-          "/Presentacion_sii/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_4.jpg",
-          "/Presentacion_sii/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_5.jpg",
-          "/Presentacion_sii/Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_6.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/solicitud-estudiantes-de-estadia/solicitudEstudiantesEstadia_6.jpg`,
         ],
       },
       { id: "expedientes-de-estadias", 
@@ -872,16 +872,16 @@ const modulos = [
           "Descarga de formatos de estadía",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_1.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_2.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_3.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_4.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_5.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_6.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_7.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_8.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_9.jpg",
-          "/Presentacion_sii/Control_Escolar/expedientes-de-estadias/expedientesEstadia_10.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_6.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_7.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_8.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_9.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expedientes-de-estadias/expedientesEstadia_10.jpg`,
         ],
       },
       { id: "seguimiento-estadia-tecnica-academia", 
@@ -904,12 +904,12 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_1.jpg",
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_2.jpg",
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_3.jpg",
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_4.jpg",
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_5.jpg",
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_6.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-academia/seguimientoEstTecAcademica_6.jpg`,
         ],
       },
       { id: "seguimiento-estadia-tecnica-vinculacion", 
@@ -930,9 +930,9 @@ const modulos = [
           },
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_2.jpg",
-          "/Presentacion_sii/Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/seguimiento-estadia-tecnica-vinculacion/seguimientoEstTecVinc_3.jpg`,
         ],
       },
       { id: "impresion-de-documentos", 
@@ -944,11 +944,11 @@ const modulos = [
           "Documentos parciales",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/impresion-de-documentos/impresionDocumentos_1.jpg",
-          "/Presentacion_sii/Control_Escolar/impresion-de-documentos/impresionDocumentos_2.jpg",
-          "/Presentacion_sii/Control_Escolar/impresion-de-documentos/impresionDocumentos_3.jpg",
-          "/Presentacion_sii/Control_Escolar/impresion-de-documentos/impresionDocumentos_4.jpg",
-          "/Presentacion_sii/Control_Escolar/impresion-de-documentos/impresionDocumentos_5.jpg", 
+         `${import.meta.env.BASE_URL}Control_Escolar/impresion-de-documentos/impresionDocumentos_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/impresion-de-documentos/impresionDocumentos_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/impresion-de-documentos/impresionDocumentos_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/impresion-de-documentos/impresionDocumentos_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/impresion-de-documentos/impresionDocumentos_5.jpg`, 
         ],
       },
       { id: "liberacion-de-no-adeudo", 
@@ -973,8 +973,8 @@ const modulos = [
           "Consulta de carta de no adeudo para el estudiante.",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/liberacion-de-no-adeudo/liberacionNoAdeudo_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/liberacion-de-no-adeudo/liberacionNoAdeudo_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/liberacion-de-no-adeudo/liberacionNoAdeudo_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/liberacion-de-no-adeudo/liberacionNoAdeudo_2.jpg`,
         ],
       },
       { id: "expediente-de-titulacion", 
@@ -992,12 +992,12 @@ const modulos = [
           "Nota: herramienta para descarga del listado en un archivo de excel y las fotografías cargadas en el sistema en un archivo .zip.",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_2.jpg",
-          "/Presentacion_sii/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_3.jpg",
-          "/Presentacion_sii/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_4.jpg",
-          "/Presentacion_sii/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_5.jpg",
-          "/Presentacion_sii/Control_Escolar/expediente-de-titulacion/expedienteTitulacion_6.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/expediente-de-titulacion/expedienteTitulacion_6.jpg`,
         ],
       },
       { id: "título-electrónico", 
@@ -1010,8 +1010,8 @@ const modulos = [
           "Cargar título electrónico",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/título-electrónico/tituloElectronico_1.jpg",
-          "/Presentacion_sii/Control_Escolar/título-electrónico/tituloElectronico_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/título-electrónico/tituloElectronico_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/título-electrónico/tituloElectronico_2.jpg`,
         ],
       },
       { id: "servicio-social-terapia-fisica", 
@@ -1030,15 +1030,15 @@ const modulos = [
           "Formatos servicio social",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_1.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_2.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_3.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_4.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_5.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_6.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_7.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_8.jpg",
-          "/Presentacion_sii/Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_9.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_5.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_6.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_7.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_8.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/servicio-social-terapia-fisica/servicioSocialTerapiaFisica_9.jpg`,
         ],
       },
       { id: "gestion-de-bolsa-de-trabajo", 
@@ -1050,9 +1050,9 @@ const modulos = [
           "Expediente para seguimiento de egresados y bolsa de trabajo",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_2.jpg",
-          "/Presentacion_sii/Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_3.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/gestion-de-bolsa-de-trabajo/gestionBolsaTrabajo_3.jpg`,
         ],
       },
       { id: "evaluaciones-docente", 
@@ -1067,10 +1067,10 @@ const modulos = [
           "Reportes",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/evaluaciones-docente/evaluacionDocente_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/evaluaciones-docente/evaluacionDocente_2.jpg",
-          "/Presentacion_sii/Control_Escolar/evaluaciones-docente/evaluacionDocente_3.jpg",
-          "/Presentacion_sii/Control_Escolar/evaluaciones-docente/evaluacionDocente_4.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/evaluaciones-docente/evaluacionDocente_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/evaluaciones-docente/evaluacionDocente_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/evaluaciones-docente/evaluacionDocente_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/evaluaciones-docente/evaluacionDocente_4.jpg`,
         ],
       },
       { id: "cuestionarios-estudiantes", 
@@ -1088,8 +1088,8 @@ const modulos = [
           "Seguimiento test de aprendizaje",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/cuestionarios-estudiantes/cuestionariosEstudiantes_1.jpg", 
-          "/Presentacion_sii/Control_Escolar/cuestionarios-estudiantes/cuestionariosEstudiantes_2.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/cuestionarios-estudiantes/cuestionariosEstudiantes_1.jpg`, 
+         `${import.meta.env.BASE_URL}Control_Escolar/cuestionarios-estudiantes/cuestionariosEstudiantes_2.jpg`,
         ],
       },
       { id: "encuestas", 
@@ -1107,11 +1107,11 @@ const modulos = [
           "Seguimiento a encuesta a empleadores",
         ],
         imagenes: [
-          "/Presentacion_sii/Control_Escolar/encuestas/encuestas_1.jpg",
-          "/Presentacion_sii/Control_Escolar/encuestas/encuestas_2.jpg",
-          "/Presentacion_sii/Control_Escolar/encuestas/encuestas_3.jpg",
-          "/Presentacion_sii/Control_Escolar/encuestas/encuestas_4.jpg",
-          "/Presentacion_sii/Control_Escolar/encuestas/encuestas_5.jpg",
+         `${import.meta.env.BASE_URL}Control_Escolar/encuestas/encuestas_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/encuestas/encuestas_2.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/encuestas/encuestas_3.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/encuestas/encuestas_4.jpg`,
+         `${import.meta.env.BASE_URL}Control_Escolar/encuestas/encuestas_5.jpg`,
         ],
       }
     ]
@@ -1121,7 +1121,7 @@ const modulos = [
     nombre: "Programa Anual de Trabajo",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, las áreas de la institución registran y evalúan el programa anual de trabajo que aplicarán durante el ejercicio fiscal, especificando las actividades y los recursos que emplearán para su cumplimiento. Proporciona a las áreas involucradas en el proceso las herramientas para dar seguimiento y validar, además de consultar el avance de cumplimiento de actividades institucionales y por área.",
-    imagen: "/Presentacion_sii/Programa_Anual_de_Trabajo/PAT.JPG",
+    imagen:`${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/PAT.jpg`,
     herramientas: [
       {
         id: "pat-areas",
@@ -1139,11 +1139,11 @@ const modulos = [
           "Estatus"
         ],
         imagenes: [
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-areas/patAreas_1.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-areas/patAreas_2.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-areas/patAreas_3.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-areas/patAreas_4.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-areas/patAreas_5.jpg",
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-areas/patAreas_1.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-areas/patAreas_2.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-areas/patAreas_3.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-areas/patAreas_4.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-areas/patAreas_5.jpg`,
         ]
       },
       {
@@ -1161,16 +1161,16 @@ const modulos = [
           "Administrador SREFI"
         ],
         imagenes: [
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_1.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_2.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_3.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_4.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_5.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_6.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_7.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_8.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_9.jpg",
-          "/Presentacion_sii/Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_10.jpg",     
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_1.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_2.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_3.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_4.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_5.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_6.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_7.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_8.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_9.jpg`,
+         `${import.meta.env.BASE_URL}Programa_Anual_de_Trabajo/pat-administrador/patAdministrador_10.jpg`,     
         ]
       }
     ]
@@ -1180,7 +1180,7 @@ const modulos = [
     nombre: "Módulos de Registro",
     background: "#2f7d6b",
     descripcion: "A través de este módulo se realiza el registro mensual de información de forma masiva de 45 diferentes tipos de formatos, utilizando una plantilla diseñada en Excel que cuenta con las validaciones pertinentes para disminuir la mayor cantidad de errores posibles en la captura. Los registros están relacionados con las actividades del Programa Operativo Anual. Además, brinda las herramientas para gestionar los módulos habilitados para las áreas y/o usuarios, y para cambiar de mes el registro en caso de ser requerido.",
-    imagen: "/Presentacion_sii/Modulos_de_Registro/mod-registro4.jpg",
+    imagen:`${import.meta.env.BASE_URL}Modulos_de_Registro/mod-registro4.jpg`,
     herramientas: [
       {
         id: "eventos-de-registro",
@@ -1191,8 +1191,8 @@ const modulos = [
           "Administración de eventos de registro"
         ],
         imagenes: [
-          "/Presentacion_sii/Modulos_de_Registro/eventos-de-registro/eventosRegistro_1.jpg",
-          "/Presentacion_sii/Modulos_de_Registro/eventos-de-registro/eventosRegistro_2.jpg",
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/eventos-de-registro/eventosRegistro_1.jpg`,
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/eventos-de-registro/eventosRegistro_2.jpg`,
         ]
       },
       {
@@ -1204,7 +1204,7 @@ const modulos = [
           "Gestión de usuarios de módulos de registro"
         ],
         imagenes: [
-          "/Presentacion_sii/Modulos_de_Registro/gestion-de-usuarios/gestionUsuarios.jpg",
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/gestion-de-usuarios/gestionUsuarios.jpg`,
         ]
       },
       {
@@ -1216,7 +1216,7 @@ const modulos = [
           "Gestión de módulos de registro"
         ],
         imagenes: [
-          "/Presentacion_sii/Modulos_de_Registro/gestion-de-modulos/gestionModulos.jpg",
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/gestion-de-modulos/gestionModulos.jpg`,
         ]
       },
       {
@@ -1232,12 +1232,12 @@ const modulos = [
           "Consultar información"
         ],
         imagenes: [
-          "/Presentacion_sii/Modulos_de_Registro/modulos-de-registro/modulosRegistro_1.jpg",
-          "/Presentacion_sii/Modulos_de_Registro/modulos-de-registro/modulosRegistro_2.jpg",
-          "/Presentacion_sii/Modulos_de_Registro/modulos-de-registro/modulosRegistro_3.jpg",
-          "/Presentacion_sii/Modulos_de_Registro/modulos-de-registro/modulosRegistro_4.jpg",
-          "/Presentacion_sii/Modulos_de_Registro/modulos-de-registro/modulosRegistro_5.jpg",
-          "/Presentacion_sii/Modulos_de_Registro/modulos-de-registro/modulosRegistro_6.jpg",
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/modulos-de-registro/modulosRegistro_1.jpg`,
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/modulos-de-registro/modulosRegistro_2.jpg`,
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/modulos-de-registro/modulosRegistro_3.jpg`,
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/modulos-de-registro/modulosRegistro_4.jpg`,
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/modulos-de-registro/modulosRegistro_5.jpg`,
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/modulos-de-registro/modulosRegistro_6.jpg`,
         ]
       },
       {
@@ -1249,7 +1249,7 @@ const modulos = [
           "Descargar archivos"
         ],
         imagenes: [
-          "/Presentacion_sii/Modulos_de_Registro/repositorio-de-archivos/repositorioArchivos.jpg",
+         `${import.meta.env.BASE_URL}Modulos_de_Registro/repositorio-de-archivos/repositorioArchivos.jpg`,
         ]
       }
     ]
@@ -1259,7 +1259,7 @@ const modulos = [
     nombre: "Tramites_de_Finanzas",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, el personal de la institución registra de manera electrónica los trámites de pago de viáticos, lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
-    imagen: "/Presentacion_sii/Tramites_de_Finanzas/finanzas2.jpg",
+    imagen:`${import.meta.env.BASE_URL}Tramites_de_Finanzas/finanzas2.jpg`,
     herramientas: [
       {
         id: "tramites-de-finanzas",
@@ -1273,13 +1273,13 @@ const modulos = [
           "Validación área de fiscalización y pagos"
         ],
         imagenes: [
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_1.jpg",
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_2.jpg",
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_3.jpg",
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_4.jpg",
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_5.jpg",
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_6.jpg",
-          "/Presentacion_sii/Tramites_de_Finanzas/tramitesFinanzas_7.jpg",
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_1.jpg`,
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_2.jpg`,
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_3.jpg`,
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_4.jpg`,
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_5.jpg`,
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_6.jpg`,
+         `${import.meta.env.BASE_URL}Tramites_de_Finanzas/tramitesFinanzas_7.jpg`,
         ]
       }
     ]
@@ -1289,7 +1289,7 @@ const modulos = [
     nombre: "Sistema para Control de Ingresos Propios",
     background: "#2f7d6b",
     descripcion: "El sistema permite que el personal designado de ingresos propios registre y controle los pagos realizados por las y los estudiantes de la universidad.",
-    imagen: "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/finanzas3.jpg",
+    imagen:`${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/finanzas3.jpg`,
     herramientas: [
       {
         id: "control-ingresos-propios",
@@ -1306,14 +1306,14 @@ const modulos = [
           "Reportes"
         ],
         imagenes: [
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_1.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_2.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_3.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_4.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_5.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_6.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_7.jpg",
-          "/Presentacion_sii/Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_8.jpg",
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_1.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_2.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_3.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_4.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_5.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_6.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_7.jpg`,
+         `${import.meta.env.BASE_URL}Sistema_para_Control_de_Ingresos_Propios/controlngresosPropios_8.jpg`,
         ]
       }
     ]
@@ -1323,7 +1323,7 @@ const modulos = [
     nombre: "Prontuario Institucional",
     background: "#2f7d6b",
     descripcion: "El sistema permite la consulta histórica de los indicadores por eje de la institución, representados de forma tabular y gráfica. Los datos se pueden exportar en un archivo de Excel e imprimir.",
-    imagen: "/Presentacion_sii/Prontuario_Institucional/prontuario.jpg",
+    imagen:`${import.meta.env.BASE_URL}Prontuario_Institucional/prontuario.jpg`,
     herramientas: [
       {
         id: "prontuario-institucional",
@@ -1338,21 +1338,21 @@ const modulos = [
           "Vinculación con enfoque global"
         ],
         imagenes: [
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_1.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_2.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_3.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_4.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_5.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_6.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_7.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_8.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_9.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_10.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_11.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_12.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_13.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_14.jpg",
-          "/Presentacion_sii/Prontuario_Institucional/prontuarioInstitucional_15.jpg",
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_1.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_2.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_3.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_4.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_5.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_6.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_7.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_8.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_9.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_10.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_11.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_12.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_13.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_14.jpg`,
+         `${import.meta.env.BASE_URL}Prontuario_Institucional/prontuarioInstitucional_15.jpg`,
         ]
       }
     ]
@@ -1362,7 +1362,7 @@ const modulos = [
     nombre: "Distribución de Horas",
     background: "#2f7d6b",
     descripcion: "En este módulo, el Departamento de Personal autoriza la asignación de cargas horarias cuatrimestrales del personal docente y laboratorista por las Direcciones de Carrera, mismas que son validadas por la Secretaría Académica. Se realiza con base en las horas y el perfil de contratación.",
-    imagen: "/Presentacion_sii/distribucion_Horas.JPG",
+    imagen:`${import.meta.env.BASE_URL}distribucion_Horas.jpg`,
     herramientas: [
       {
         id: "planeacion-academica",
@@ -1375,7 +1375,7 @@ const modulos = [
           "Validación de planeación final"
         ],
         imagenes: [
-          "/Presentacion_sii/SinImagen.jpg",
+         `${import.meta.env.BASE_URL}SinImagen.jpg`,
         ]
       }
     ]
@@ -1385,7 +1385,7 @@ const modulos = [
     nombre: "Informes Globales",
     background: "#2f7d6b",
     descripcion: "Este módulo permite generar un informe de resultados e informe integral del personal docente, que incluye los resultados de su evaluación de desempeño personal, docente, tutor y entre pares académicos.",
-    imagen: "/Presentacion_sii/prontuario2.jpg",
+    imagen:`${import.meta.env.BASE_URL}prontuario2.jpg`,
     herramientas: [
       {
         id: "informe-de-resultados",
@@ -1397,7 +1397,7 @@ const modulos = [
           "Imprimir informe de resultados"
         ],
         imagenes: [
-          "/Presentacion_sii/SinImagen.jpg",
+         `${import.meta.env.BASE_URL}SinImagen.jpg`,
         ]
       },
       {
@@ -1410,7 +1410,7 @@ const modulos = [
           "Imprimir evaluación integral del docente"
         ],
         imagenes: [
-          "/Presentacion_sii/SinImagen.jpg",
+         `${import.meta.env.BASE_URL}SinImagen.jpg`,
         ]
       }
     ]
@@ -1420,7 +1420,7 @@ const modulos = [
     nombre: "Comunicación Interna",
     background: "#2f7d6b",
     descripcion: "Con el objetivo de mantener una comunicación confiable y segura entre el personal de la institución, se generaron herramientas que permiten el intercambio de mensajes y la administración y visualización de eventos de interés para toda la comunidad universitaria.",
-    imagen: "/Presentacion_sii/Comunicacion_Interna/comunicacion-interna3.jpg",
+    imagen:`${import.meta.env.BASE_URL}Comunicacion_Interna/comunicacion-interna3.jpg`,
     herramientas: [
       {
         id: "comunicacion-interna",
@@ -1432,11 +1432,11 @@ const modulos = [
           "Registro de notificaciones"
         ],
         imagenes: [
-          "/Presentacion_sii/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_1.jpg",
-          "/Presentacion_sii/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_2.jpg",
-          "/Presentacion_sii/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_3.jpg",
-          "/Presentacion_sii/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_4.jpg",
-          "/Presentacion_sii/Comunicacion_Interna/comunicacion-interna/comunicacionInterna_5.jpg",
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/comunicacion-interna/comunicacionInterna_1.jpg`,
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/comunicacion-interna/comunicacionInterna_2.jpg`,
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/comunicacion-interna/comunicacionInterna_3.jpg`,
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/comunicacion-interna/comunicacionInterna_4.jpg`,
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/comunicacion-interna/comunicacionInterna_5.jpg`,
         ]
       },
       {
@@ -1449,8 +1449,8 @@ const modulos = [
           "Consulta de liberaciones"
         ],
         imagenes: [
-          "/Presentacion_sii/Comunicacion_Interna/desarrollo-de-software/desarrolloSoftware_1.jpg",
-          "/Presentacion_sii/Comunicacion_Interna/desarrollo-de-software/desarrolloSoftware_2.jpg",
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/desarrollo-de-software/desarrolloSoftware_1.jpg`,
+         `${import.meta.env.BASE_URL}Comunicacion_Interna/desarrollo-de-software/desarrolloSoftware_2.jpg`,
         ]
       }
     ]
@@ -1460,7 +1460,7 @@ const modulos = [
     nombre: "Control de Documentos",
     background: "#2f7d6b",
     descripcion: "Este módulo brinda herramientas para la administración de los documentos y formatos que se suben a la plataforma, los cuales están disponibles para que todo el personal los consulte o descargue.",
-    imagen: "/Presentacion_sii/Control_de_Documentos/control-doc.jpg",
+    imagen:`${import.meta.env.BASE_URL}Control_de_Documentos/control-doc.jpg`,
     herramientas: [
       {
         id: "control-de-documentos",
@@ -1471,8 +1471,8 @@ const modulos = [
           "Control de documentos"
         ],
         imagenes: [
-          "/Presentacion_sii/Control_de_Documentos/controlDocumentos_1.jpg",
-          "/Presentacion_sii/Control_de_Documentos/controlDocumentos_2.jpg",
+         `${import.meta.env.BASE_URL}Control_de_Documentos/controlDocumentos_1.jpg`,
+         `${import.meta.env.BASE_URL}Control_de_Documentos/controlDocumentos_2.jpg`,
         ]
       }
     ]

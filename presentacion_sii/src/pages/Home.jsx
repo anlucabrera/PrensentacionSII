@@ -137,7 +137,7 @@ export default function Home() {
             {/* Logos solo en móvil, sobre la imagen */}
             <div className="flex md:hidden absolute top-0 left-0 w-full justify-between px-4 py-2 z-20">
               <motion.img
-                src="/Presentacion_sii/Tigrillos.png"
+                src={`${import.meta.env.BASE_URL}Tigrillos.png`}
                 alt="Tigrillos Logo"
                 className="h-14 w-auto"
                 initial={{ opacity: 0, y: -20 }}
@@ -145,7 +145,7 @@ export default function Home() {
                 transition={{ duration: 0.5 }}
               />
               <motion.img
-                src="/Presentacion_sii/logoOficialUTXJSombra.png"
+                src={`${import.meta.env.BASE_URL}logoOficialUTXJSombra.png`}
                 alt="UTXJ Logo"
                 className="h-14 w-auto"
                 initial={{ opacity: 0, y: -20 }}
@@ -168,7 +168,7 @@ export default function Home() {
             {/* Desktop Logos */}
             <div className="hidden md:flex absolute top-0 right-0 w-full py-2 justify-between px-16 z-10">
               <motion.img
-                src="/Presentacion_sii/Tigrillos.png"
+                src={`${import.meta.env.BASE_URL}Tigrillos.png`}
                 alt="Tigrillos Logo"
                 className="h-28 w-auto"
                 initial={{ opacity: 0, y: -20 }}
@@ -176,7 +176,7 @@ export default function Home() {
                 transition={{ duration: 0.5 }}
               />
               <motion.img
-                src="/Presentacion_sii/logoOficialUTXJSombra.png"
+                src={`${import.meta.env.BASE_URL}logoOficialUTXJSombra.png`}
                 alt="UTXJ Logo"
                 className="h-28 w-auto"
                 initial={{ opacity: 0, y: -20 }}

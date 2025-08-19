@@ -260,7 +260,7 @@ export default function ModuloHerramientaPage() {
                         className="p-2 sm:absolute sm:top-1/2 sm:left-0 sm:-translate-y-1/2"
                         style={{ zIndex: 2 }}
                       >
-                        <img src="/Presentacion_sii/flecha-apunta-a-la-izquierda.png" alt="Anterior" className="h-10 w-10" />
+                        <img src={`${import.meta.env.BASE_URL}flecha-apunta-a-la-izquierda.png`} alt="Anterior" className="h-10 w-10" />
                       </button>
                       {/* Flecha derecha */}
                       <button
@@ -268,7 +268,7 @@ export default function ModuloHerramientaPage() {
                         className="p-2 sm:absolute sm:top-1/2 sm:right-0 sm:-translate-y-1/2"
                         style={{ zIndex: 2 }}
                       >
-                        <img src="/Presentacion_sii/flecha-apunta-a-la-derecha.png" alt="Siguiente" className="h-10 w-10" />
+                        <img src={`${import.meta.env.BASE_URL}flecha-apunta-a-la-derecha.png`} alt="Siguiente" className="h-10 w-10" />
                       </button>
                     </div>
                   )}
