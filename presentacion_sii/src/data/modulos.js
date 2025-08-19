@@ -1256,7 +1256,7 @@ const modulos = [
   },
   {
     id: 7,
-    nombre: "Tramites_de_Finanzas",
+    nombre: "Tramites de Finanzas",
     background: "#2f7d6b",
     descripcion: "A través de este módulo, el personal de la institución registra de manera electrónica los trámites de pago de viáticos, lo que optimiza el proceso de revisión y autorización al realizar el llenado de los formatos requeridos.",
     imagen:`${import.meta.env.BASE_URL}Tramites_de_Finanzas/finanzas2.jpg`,
