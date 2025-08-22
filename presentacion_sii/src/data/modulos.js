@@ -5,7 +5,7 @@ const modulos = [
     id: 0,
     nombre: "Sistema Integral de Información",
     background: "linear-gradient(135deg, #21584B 0%, #76B39D 100%)",
-    descripcion: "Es una plataforma en línea usada por estudiantes, aspirantes, docentes y personal administrativo para gestionar una amplia variedad de trámites y servicios académicos y administrativos.",
+    descripcion: "El Sistema Integral de Información (SII) está integrado por módulos que ayudan a controlar y gestionar el funcionamiento de los procesos más relevantes de la universidad, el cual está en constante crecimiento.",
     imagen:`${import.meta.env.BASE_URL}SII(2).jpg`,
     herramientas: []
   },
@@ -231,9 +231,11 @@ const modulos = [
         descripcion: "Este conjunto de herramientas permite el registro de los procesos institucionales de la universidad y sus responsables, la asignación de auditores institucionales, la administración de normas, así como el levantamiento, atención y seguimiento de acciones. También se registra el diagnóstico obtenido a partir de la evaluación de la aplicación de acciones para su solución.",
         
         funciones: [
-          "Ver datos personales",
-          "Actualizar contactos de emergencia",
-          "Historial académico"
+          "Administración  general",
+          "Registro de mejoras",
+          "Registro de acciones",
+          "Análisis de acciones",
+          "Evaluación de acciones",
         ],
         imagenes: [
          `${import.meta.env.BASE_URL}Sistema_de_Gestion_Integral/imagen_1.jpg`,
@@ -1263,7 +1265,7 @@ const modulos = [
     herramientas: [
       {
         id: "tramites-de-finanzas",
-        titulo: "Tramites_de_Finanzas",
+        titulo: "Tramites de Finanzas",
         descripcion: "Este conjunto de herramientas permite el registro de trámites referentes a comisiones institucionales, así como la carga de evidencias que sustenten el desarrollo y aplicación de recursos. Los responsables de área y el Departamento de Programación y Contabilidad validarán los trámites, consultarán evidencias y registrarán los comentarios pertinentes.",
         
         funciones: [

@@ -219,12 +219,6 @@ export default function Home() {
             {/* Paginación */}
             <div className="static md:absolute bottom-4 left-1/2 transform md:-translate-x-1/2 w-full md:w-auto flex justify-center pb-4 md:pb-0 z-10">
               <div className="bg-white bg-opacity-90 p-3 rounded-full shadow flex items-center space-x-2">
-                <button
-                  onClick={handlePrev}
-                  className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition"
-                >
-                  ←
-                </button>
                 {pages.map((p, idx) =>
                   p === '...' ? (
                     <span key={idx} className="px-2 text-gray-600">
@@ -244,14 +238,9 @@ export default function Home() {
                     </button>
                   )
                 )}
-                <button
-                  onClick={handleNext}
-                  className="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition"
-                >
-                  →
-                </button>
               </div>
             </div>
+
           </motion.div>
         </motion.div>
       </AnimatePresence>

@@ -1,3 +1,4 @@
+// src/pages/ModuloHerramientaPage.jsx
 import { useParams, useNavigate } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -8,13 +9,16 @@ export default function ModuloHerramientaPage() {
   // Obtenemos el parámetro de la URL (id del módulo)
   const { modId } = useParams();
   const navigate = useNavigate();
+
   // Buscamos el módulo en la lista de módulos importados
   const module = modulos.find((m) => String(m.id) === modId);
+
   // Si no existe el módulo, mostramos un mensaje de error
   if (!module) return <p className="p-6">⚠️ Módulo no encontrado</p>;
 
   // Desestructuramos los datos del módulo
   const { nombre, herramientas } = module;
+
   // Estados del componente
   const [selectedIdx, setSelectedIdx] = useState(0);                // Índice de la herramienta seleccionada
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);        // Estado del menú lateral
@@ -29,7 +33,7 @@ export default function ModuloHerramientaPage() {
     setIsSidebarOpen(window.innerWidth >= 640);
   }, [modId]);
 
-   // Cuando se cambia de herramienta o módulo, reseteamos el índice de imagen
+  // Cuando se cambia de herramienta o módulo, reseteamos el índice de imagen
   useEffect(() => {
     setCurrentImageIndex(0);
   }, [selectedIdx, modId]);
@@ -46,7 +50,6 @@ export default function ModuloHerramientaPage() {
   // Alternar el sidebar
   const toggleSidebar = () => setIsSidebarOpen((v) => !v);
 
-  
   // Variantes de animación para contenido
   const contentVariants = {
     enter: { opacity: 0, y: 30 },
@@ -60,6 +63,12 @@ export default function ModuloHerramientaPage() {
   const goToPrevImage = () =>
     setCurrentImageIndex((i) => (i === 0 ? tool.imagenes.length - 1 : i - 1));
 
+  // Navegar al slider del módulo actual en Home
+  const handleVolver = () => {
+    // Home lee ?slide y posiciona el carrusel en ese índice
+    navigate(`/?slide=${modId}`, { replace: true });
+  };
+
   return (
     // Contenedor principal con animación de entrada/salida
     <motion.div
@@ -69,6 +78,7 @@ export default function ModuloHerramientaPage() {
       exit={{ opacity: 0 }}
       transition={{ duration: 0.5 }}
     >
+      
       {/* Sidebar con lista de herramientas */}
       <motion.aside
         initial={{ x: "-100%" }}
@@ -76,24 +86,31 @@ export default function ModuloHerramientaPage() {
         transition={{ type: "spring", stiffness: 200, damping: 25 }}
         className="fixed top-0 left-0 h-screen z-40 bg-[#286a5b] w-3/4 max-w-xs sm:relative sm:translate-x-0 sm:w-1/4 sm:max-w-none flex flex-col sm:p-8 p-4"
       >
-        {/* Encabezado del sidebar con título y botón de cierre */}
-        <div className="flex items-center justify-between mb-4">
-          <motion.h2
-            className="text-2xl font-bold text-white font-playpen"
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-          >
-            {nombre}
-          </motion.h2>
+        {/* Botones Volver + Cerrar (solo en móvil) */}
+        <div className="flex items-center justify-between mb-4 sm:hidden">
+          {/* Botón Volver */}
+           <motion.button
+              onClick={handleVolver}
+              className="flex items-center gap-2 px-4 py-2 bg-orange-500 text-white rounded-full font-poppins font-semibold shadow hover:bg-orange-600 transition"
+              title="Volver al slider del módulo"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              <img
+                src={`${import.meta.env.BASE_URL}icons8-regreso-64.png`}
+                alt="Volver"
+                className="h-6 w-6 object-contain"
+              />
+              <span className="font-poppins">Regresar</span>
+            </motion.button>
 
-          {/* Botón para abrir/cerrar sidebar (solo móvil) */}
+          {/* Botón Cerrar sidebar */}
           <motion.button
             onClick={toggleSidebar}
-            className="sm:hidden p-0 text-white rounded-md shadow hover:bg-[#d1e7a3] transition"
+            className="p-1 text-white rounded-md shadow hover:bg-[#d1e7a3] transition"
             whileHover={{ rotate: 90 }}
+            aria-label="Cerrar menú lateral"
           >
-            {/* Ícono de "cerrar" */}
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -104,6 +121,37 @@ export default function ModuloHerramientaPage() {
             </svg>
           </motion.button>
         </div>
+
+        {/* Botón Volver en desktop */}
+        <div className="hidden sm:block mb-4">
+         <motion.button
+            onClick={handleVolver}
+            className="flex items-center gap-2 px-4 py-2 bg-orange-500 text-white rounded-full font-poppins font-semibold shadow hover:bg-orange-600 transition"
+            title="Volver al slider del módulo"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            <img
+              src={`${import.meta.env.BASE_URL}icons8-regreso-64.png`}
+              alt="Volver"
+              className="h-6 w-6 object-contain"
+            />
+            <span>Regresar</span>
+          </motion.button>
+        </div>
+
+        {/* Encabezado del sidebar en todas las pantallas */}
+        <div className="flex items-center mb-4">
+          <motion.h2
+            className="text-lg sm:text-2xl font-bold text-white font-playpen"
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+          >
+            {nombre}
+          </motion.h2>
+        </div>
+
 
         {/* Input para filtrar herramientas */}
         <motion.input
@@ -116,6 +164,7 @@ export default function ModuloHerramientaPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
         />
+
         {/* Lista de herramientas con animaciones */}
         <motion.div
           className="flex-1 overflow-y-auto scrollbar-thin scrollbar-thumb-[#6A994E] scrollbar-track-[#264326] scrollbar-thumb-rounded-xl scrollbar-track-rounded-xl hover:scrollbar-thumb-[#A7C957] transition-all duration-300"
@@ -149,6 +198,7 @@ export default function ModuloHerramientaPage() {
           </ul>
         </motion.div>
       </motion.aside>
+
 
       {/* Fondo oscuro cuando el sidebar está abierto en móvil */}
       {isSidebarOpen && (
@@ -185,6 +235,7 @@ export default function ModuloHerramientaPage() {
                 >
                   {tool.titulo}
                 </motion.h1>
+
                 {/* Botón menú hamburguesa  solo en móvil */}
                 <button onClick={toggleSidebar} className="sm:hidden p-1 mr-1">
                   <motion.svg
@@ -203,7 +254,7 @@ export default function ModuloHerramientaPage() {
                 </button>
               </div>
 
-               {/* Body con carrusel, descripción y funciones */}
+              {/* Body con carrusel, descripción y funciones */}
               <div className="p-6 overflow-y-auto flex flex-col sm:space-y-6">
                 {/* Carrusel de imágenes */}
                 <div
@@ -219,11 +270,11 @@ export default function ModuloHerramientaPage() {
                       transition={{ duration: 0.25 }}
                       className="
                         absolute
-                        top-0         /* móvil: un poco más arriba */
-                        right-0       /* móvil: separación estándar desde la derecha */
-                        sm:top-0      /* escritorio: más abajo (ajusta si quieres) */
-                        sm:right-0    /* escritorio: más hacia la derecha para no tapar la imagen */
-                        md:right-1   /* pantallas más grandes: aún más a la derecha */
+                        top-0
+                        right-0
+                        sm:top-0
+                        sm:right-0
+                        md:right-1
                         bg-black bg-opacity-60 text-white text-sm px-3 py-1 rounded-md
                         z-30 select-none shadow-lg pointer-events-none
                       "
@@ -232,7 +283,6 @@ export default function ModuloHerramientaPage() {
                       {currentImageIndex + 1}/{tool.imagenes.length}
                     </motion.div>
                   )}
-
 
                   {/* Imagen actual */}
                   <div className="w-full flex justify-center items-center">
@@ -260,7 +310,11 @@ export default function ModuloHerramientaPage() {
                         className="p-2 sm:absolute sm:top-1/2 sm:left-0 sm:-translate-y-1/2"
                         style={{ zIndex: 2 }}
                       >
-                        <img src={`${import.meta.env.BASE_URL}flecha-apunta-a-la-izquierda.png`} alt="Anterior" className="h-10 w-10" />
+                        <img
+                          src={`${import.meta.env.BASE_URL}flecha-apunta-a-la-izquierda.png`}
+                          alt="Anterior"
+                          className="h-10 w-10"
+                        />
                       </button>
                       {/* Flecha derecha */}
                       <button
@@ -268,7 +322,11 @@ export default function ModuloHerramientaPage() {
                         className="p-2 sm:absolute sm:top-1/2 sm:right-0 sm:-translate-y-1/2"
                         style={{ zIndex: 2 }}
                       >
-                        <img src={`${import.meta.env.BASE_URL}flecha-apunta-a-la-derecha.png`} alt="Siguiente" className="h-10 w-10" />
+                        <img
+                          src={`${import.meta.env.BASE_URL}flecha-apunta-a-la-derecha.png`}
+                          alt="Siguiente"
+                          className="h-10 w-10"
+                        />
                       </button>
                     </div>
                   )}
