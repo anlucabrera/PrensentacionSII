@@ -780,7 +780,7 @@ const modulos = [
         ],
       },
       { id: "visitas-indrustiales", 
-        titulo: "Visitas Indrustiales",
+        titulo: "Visitas Industriales",
         descripcion:"A través de esta herramienta, la Coordinación de Visitas Industriales registra las visitas programadas; el Área Académica complementa, indica el personal docente responsable y grupos que asistirán. El estudiante carga la carta responsiva y los documentos solicitados, los cuales son validados por la Coordinación. Posteriormente, para los estudiantes que asistieron a la visita industrial, se les habilita la encuesta de satisfacción correspondiente.",
         
         funciones: [

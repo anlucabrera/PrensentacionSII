@@ -66,7 +66,7 @@ export default function ModuloHerramientaPage() {
   // Navegar al slider del módulo actual en Home
   const handleVolver = () => {
     // Home lee ?slide y posiciona el carrusel en ese índice
-    navigate(`/?slide=${modId}`, { replace: true });
+    navigate(`/modulos`);
   };
 
   return (
